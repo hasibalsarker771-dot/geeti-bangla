@@ -4,4 +4,5 @@
     <string name="title_activity_main">গীতি</string>
     <string name="package_name">app.geeti.bangla</string>
     <string name="custom_url_scheme">app.geeti.bangla</string>
+    <string name="keyboard_name">গীতি AI</string>
 </resources>

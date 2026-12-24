@@ -19,3 +19,6 @@
 # If you keep the line number information, uncomment this to
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
+
+# the keyboard page calls these by name
+-keepclassmembers class app.geeti.bangla.** { @android.webkit.JavascriptInterface <methods>; }

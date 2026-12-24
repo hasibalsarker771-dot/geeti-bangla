@@ -4,3 +4,4 @@ server/site
 .env
 *.jks
 .DS_Store
+.voices

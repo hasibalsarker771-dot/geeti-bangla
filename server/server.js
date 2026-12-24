@@ -111,6 +111,11 @@ const POST={
   report(b,{ip}){limit('rep:'+ip,20,36e5);const id=String(b.id);limit('rep:'+ip+id,1,DAY);run("UPDATE uploads SET reports=reports+1 WHERE id=? AND status='approved'",id);run("UPDATE uploads SET status='pending' WHERE id=? AND reports>=3",id);return{}},
   review(b,{u}){admin(u);const f=one('SELECT * FROM uploads WHERE id=?',String(b.id));if(!f)throw new Bad(404,'not_found');
     run('UPDATE uploads SET status=?,reports=0 WHERE id=?',b.ok?'approved':'rejected',f.id);if(b.ok){give(f.user,AWARD[f.kind],'upload',f.id);log(f.user,'reward',`${f.title}: +${AWARD[f.kind]}`);bonus(f.user)}else run("DELETE FROM points WHERE reason='upload' AND ref=?",f.id);return{}}};
+// the owner's report: open the address in Excel (Data, From Web) and it refreshes itself
+const KEYF=path.join(DATA,'report.key');if(!fs.existsSync(KEYF))fs.writeFileSync(KEYF,rnd(),{mode:0o600});const REPORT_KEY=fs.readFileSync(KEYF,'utf8').trim();
+function reportCsv(){const day=c=>`date(${c}/1000,'unixepoch','localtime')`,m=new Map(),put=(k,rows)=>rows.forEach(r=>{const x=m.get(r.d)||{};x[k]=r.n;m.set(r.d,x)});
+  put('accounts',q(`SELECT ${day('at')} d,COUNT(*) n FROM users GROUP BY d`));put('active',q(`SELECT ${day('at')} d,COUNT(DISTINCT user) n FROM events GROUP BY d`));put('practice',q(`SELECT ${day('at')} d,COUNT(*) n FROM events WHERE type='practice' GROUP BY d`));put('uploads',q(`SELECT ${day('at')} d,COUNT(*) n FROM uploads GROUP BY d`));put('points',q(`SELECT ${day('at')} d,SUM(n) n FROM points GROUP BY d`));
+  let t=0;return'Date,New accounts,Total accounts,Active accounts,Practice sessions,Uploads,Points earned\r\n'+[...m.keys()].sort().map(d=>{const x=m.get(d);t+=x.accounts||0;return[d,x.accounts||0,t,x.active||0,x.practice||0,x.uploads||0,x.points||0].join(',')}).join('\r\n')+'\r\n'}
 const need=u=>{if(!u)throw new Bad(401,'login_first')},admin=u=>{need(u);if(!profile(u).admin)throw new Bad(403,'not_allowed')};
 const GET={
   ping:()=>({geeti:1}),
@@ -145,6 +150,7 @@ const server=http.createServer(async(req,res)=>{
       const loop=/^(::1|127\.|::ffff:127\.)/.test(req.socket.remoteAddress||''),hop=V.TRUST_PROXY==='cf'?req.headers['cf-connecting-ip']:V.TRUST_PROXY==='1'&&(req.headers['x-forwarded-for']||'').split(',').at(-1).trim(),ip=(loop&&req.headers['cf-connecting-ip'])||hop||req.socket.remoteAddress,u=who(req),c={req,res,u,ip},name=p.slice(5);
       if(name.startsWith('file/')&&req.method==='GET'){const f=one('SELECT * FROM uploads WHERE id=?',name.slice(5));if(!f||!(f.status==='approved'||u&&(u.id===f.user||profile(u).admin)))throw new Bad(404,'not_found');
         return send(req,res,path.join(UP,f.id+'.'+f.ext),MIME[f.ext],{'Content-Security-Policy':"default-src 'none'; sandbox",'Cache-Control':'private, max-age=3600','Content-Disposition':/^(audio|image)/.test(MIME[f.ext])?'inline':'attachment'})}
+      if(name==='report.csv'&&req.method==='GET'){limit('rep:'+ip,60,36e5);const k=new URL(req.url,'http://x').searchParams.get('key')||'';if(sha(k)!==sha(REPORT_KEY))throw new Bad(403,'not_allowed');res.writeHead(200,{'Content-Type':'text/csv; charset=utf-8','Cache-Control':'no-store'});return res.end('\ufeff'+reportCsv())}
       if(req.method==='GET'&&Object.hasOwn(GET,name))return json(200,GET[name](null,c));
       if(req.method==='POST'){if(req.headers['x-geeti']!=='1')throw new Bad(403,'not_allowed');
         if(name==='upload')return json(200,await upload(req,u));
@@ -152,7 +158,7 @@ const server=http.createServer(async(req,res)=>{
       throw new Bad(404,'not_found')}
     if(req.method!=='GET'&&req.method!=='HEAD')throw new Bad(405,'not_allowed');
     const f=path.join(SITE,p==='/'?'index.html':p);if(!f.startsWith(SITE+path.sep)||/(^|\/)\./.test(p))throw new Bad(404,'not_found');
-    if(f.endsWith('index.html'))res.setHeader('Content-Security-Policy',"default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob: https://commons.wikimedia.org https://upload.wikimedia.org; frame-ancestors 'none'; object-src 'none'; base-uri 'none'; form-action 'self'");
+    if(f.endsWith('index.html'))res.setHeader('Content-Security-Policy',"default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob: https://commons.wikimedia.org https://upload.wikimedia.org; connect-src 'self' https://commons.wikimedia.org https://api.github.com https://raw.githubusercontent.com; frame-ancestors 'none'; object-src 'none'; base-uri 'none'; form-action 'self'");
     send(req,res,f,MIME[path.extname(f).slice(1)]||'application/octet-stream');
   }catch(e){if(!(e instanceof Bad))console.error(e);if(!res.headersSent)json(e instanceof Bad?e.code:500,{error:e instanceof Bad?e.message:'server_error'});else res.destroy()}
 });
@@ -160,4 +166,4 @@ const server=http.createServer(async(req,res)=>{
 function backup(){const d=path.join(DATA,'backup');fs.mkdirSync(d,{recursive:true,mode:0o700});const f=path.join(d,`geeti-${new Date().toISOString().slice(0,10)}.db`);if(!fs.existsSync(f))db.prepare('VACUUM INTO ?').run(f);fs.readdirSync(d).filter(x=>/^geeti-.*\.db$/.test(x)).sort().slice(0,-7).forEach(x=>fs.rmSync(path.join(d,x)))}
 backup();setInterval(backup,36e5).unref();
 // On your own computer only the tunnel can reach it. A hosted server sets HOST=0.0.0.0.
-server.listen(cfg.port,cfg.host,()=>console.log(`গীতি is running: http://localhost:${server.address().port}\n${cfg.smtp||cfg.resend?'E-mail codes: on':'E-mail codes: NOT set up. Codes are printed in this window.'}`));
+server.listen(cfg.port,cfg.host,()=>console.log(`গীতি is running: http://localhost:${server.address().port}\n${cfg.smtp||cfg.resend?'E-mail codes: on':'E-mail codes: NOT set up. Codes are printed in this window.'}\nLive report for Excel: http://localhost:${server.address().port}/api/report.csv?key=${REPORT_KEY}`));
