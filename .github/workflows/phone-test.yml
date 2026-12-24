@@ -1,6 +1,6 @@
 # Installs the newest geeti.apk on a virtual phone, opens it, turns the keyboard on and types with it.
 name: Phone test
-on: {workflow_dispatch: {}, workflow_run: {workflows: [Android app], types: [completed]}}
+on: {workflow_dispatch: {}}
 permissions: {contents: write}
 jobs:
   phone:
