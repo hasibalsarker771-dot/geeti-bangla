@@ -1,0 +1,5 @@
+data
+*.command
+setup.js
+DEPLOY.md
+.env

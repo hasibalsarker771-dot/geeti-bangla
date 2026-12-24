@@ -1,0 +1,20 @@
+{
+ "name": "geeti-mobile",
+ "version": "1.0.0",
+ "private": true,
+ "description": "Geeti for Android and iPhone",
+ "scripts": {
+  "sync": "node set-server.js && cap sync",
+  "android": "cap open android",
+  "ios": "cap open ios",
+  "sync:android": "node set-server.js && cap sync android"
+ },
+ "dependencies": {
+  "@capacitor/android": "^9.2.1",
+  "@capacitor/core": "^9.2.1",
+  "@capacitor/ios": "^9.2.1"
+ },
+ "devDependencies": {
+  "@capacitor/cli": "^9.2.1"
+ }
+}

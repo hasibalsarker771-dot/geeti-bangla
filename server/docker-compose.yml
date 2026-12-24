@@ -1,0 +1,13 @@
+services:
+  geeti:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    volumes: [geeti-data:/data]
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports: ["80:80","443:443"]
+    command: caddy reverse-proxy --from ${DOMAIN} --to geeti:8080
+    volumes: [caddy-data:/data]
+volumes: {geeti-data: {}, caddy-data: {}}

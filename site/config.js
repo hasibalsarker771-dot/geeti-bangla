@@ -1,0 +1,6 @@
+// The address of your গীতি server, for example 'https://app.example.com'. Leave blank when this site is opened from the server itself.
+window.GEETI_API='';
+// Shown on the privacy page. Fill this in before you publish.
+window.GEETI_CONTACT='';
+// Address of the Android file, for the download button. The GitHub workflow fills this in.
+window.GEETI_APK='';

@@ -1,0 +1,6 @@
+node_modules/
+server/data/
+server/site
+.env
+*.jks
+.DS_Store

@@ -1,0 +1,14 @@
+# One-click hosting with log-in on render.com. A paid plan is needed: accounts live on the disk below.
+services:
+  - type: web
+    name: geeti
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/ping
+    disk: {name: geeti-data, mountPath: /data, sizeGB: 5}
+    envVars:
+      - {key: TRUST_PROXY, value: cf}
+      - {key: ADMIN_EMAIL, sync: false}
+      - {key: SMTP_USER, sync: false}
+      - {key: SMTP_PASS, sync: false}
+      - {key: APP_ORIGINS, sync: false}

@@ -1,0 +1,11 @@
+# Once a week, checks that every address in the directory still opens.
+name: Check links
+on: {schedule: [{cron: '23 3 * * 1'}], workflow_dispatch: {}}
+permissions: {contents: read}
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: lycheeverse/lychee-action@v2
+        with: {args: '--no-progress --include "^https?://" --accept 200..=206,403,429 site/world.js', fail: true}
