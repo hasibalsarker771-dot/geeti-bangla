@@ -4,3 +4,6 @@ window.GEETI_API='';
 window.GEETI_CONTACT='';
 // Address of the Android file, for the download button. The GitHub workflow fills this in.
 window.GEETI_APK='';
+// The GitHub repository and public address. The workflow fills these in.
+window.GEETI_REPO='';
+window.GEETI_SITE='';

@@ -1,4 +1,4 @@
-গীতি: Learn Bengali and its Dialects
+গীতি: Learn Bangla
 
 PUT IT ONLINE
 Log in to netlify.com first, then drag this unzipped folder onto https://app.netlify.com/drop. Logged in, the link is open to everyone. Visitors never need a Netlify account. If a visitor sees a password or log-in page, open the project in Netlify, claim it, and switch off password protection.

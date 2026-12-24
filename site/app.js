@@ -25,7 +25,7 @@ const title=(t,p)=>{if(typeof ui!=='undefined'&&ui==='bn'){const m=/\(([^)]*[\u0
 const h2=t=>main.append(h('h2',{},t));
 const btn=(t,fn,c='')=>h('button',{class:'btn '+c,onclick:fn},t);
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
-const speed=()=>{const s=h('select',{'aria-label':'Audio speed'},...[[0.7,'Slow'],[0.85,'Relaxed'],[1,'Normal']].map(([v,n])=>h('option',{value:v},'Speed: '+n)));s.value=rate;s.onchange=()=>{rate=+s.value;store.set('rate',rate)};main.append(s)};
+let speed=()=>{const s=h('select',{'aria-label':'Audio speed'},...[[0.7,'Slow'],[0.85,'Relaxed'],[1,'Normal']].map(([v,n])=>h('option',{value:v},'Speed: '+n)));s.value=rate;s.onchange=()=>{rate=+s.value;store.set('rate',rate)};main.append(s)};
 
 const PIC={},put=(k,v)=>k.split(' ').forEach((w,i)=>PIC[w]=v.split(' ')[i]);
 put('অজগর আম ইলিশ ঈগল উট ঊষা ঋতু একতারা ঐক্য ওল ঔষধ','🐍 🥭 🐟 🦅 🐪 🌅 🍂 🪕 🤝 🍠 💊');
@@ -87,12 +87,12 @@ quiz(){title('Listening quiz','Listen, then pick what you heard. 10 questions.')
       box.replaceChildren(h('h2',{},`Question ${i+1} of ${qs.length}`),btn('Play sound',()=>say(q[0])),grid(cards),next);say(q[0])};
     ask()}}
 ,
-voice(){title('Voice','The built-in voice is computer-made. For a truly human sound, use your device voice or record a real speaker.');
-  h2('1. Choose a voice');const s=h('select',{'aria-label':'Voice'}),info=small('');
-  const fill=()=>{const v=bnVoices();s.replaceChildren(h('option',{value:''},'গীতি built-in voice'),...v.map(x=>h('option',{value:x.voiceURI},x.name)));s.value=store.get('voice','');if(!s.value)s.value='';info.textContent=v.length?'Device voices found. Try each and keep the best; "Natural" or "Google" voices usually sound most human.':'No Bangla voice found on this device. Android: add Bangla in Text-to-speech settings. Windows: open in Microsoft Edge.'};
+voice(){title(T('কণ্ঠ','Voice'),T('একক শব্দে মাতৃভাষীর রেকর্ডিং, বাক্যে কম্পিউটার কণ্ঠ।','Single words use recordings of native speakers. Sentences use a computer voice.'));h2(T('গীতির কণ্ঠ','Voices in গীতি'));main.append(voicePick(),btn(T('বাক্যে শুনুন','Hear a sentence'),()=>say('আমি আমার গ্রামকে ভালোবাসি।'),'alt'));
+  h2('Or use a voice from your device');const s=h('select',{'aria-label':'Voice'}),info=small('');
+  const fill=()=>{const v=bnVoices();s.replaceChildren(h('option',{value:''},'The voice chosen above'),...v.map(x=>h('option',{value:x.voiceURI},x.name)));s.value=store.get('voice','');if(!s.value)s.value='';info.textContent=v.length?'Device voices found. Try each and keep the best; "Natural" or "Google" voices usually sound most human.':'No Bangla voice found on this device. Android: add Bangla in Text-to-speech settings. Windows: open in Microsoft Edge.'};
   s.onchange=()=>{store.set('voice',s.value);say('আপনি কেমন আছেন?')};if(window.speechSynthesis)speechSynthesis.onvoiceschanged=()=>{if(s.isConnected)fill()};fill();
   main.append(s,' ',btn('Test',()=>say('আপনি কেমন আছেন?')),info);
-  h2('2. Record a human voice');main.append(h('p',{},'Ask a native speaker to record items. Their recording replaces the computer voice on this device. Export the file and put it in the app folder as voices.js to give everyone that voice.'));
+  h2('Record your own voice');main.append(h('p',{},'Ask a native speaker to record items. Their recording replaces the computer voice on this device. Export the file and put it in the app folder as voices.js to give everyone that voice.'));
   const list=Object.keys(AUDIO),p=h('select',{'aria-label':'Item'},...list.map((t,i)=>h('option',{value:i},t))),st=small(''),cur=()=>list[p.value];
   const count=()=>st.textContent=`${Object.keys(mine).length} of ${list.length} recorded`;count();
   const saved=b=>{keep(cur(),b);setTimeout(count,400)};
@@ -161,7 +161,7 @@ function home(){title('Learn Bengali, from অ to conversation','Choose a unit. 
   main.append(h('p',{},`${heard.size} of ${Object.keys(AUDIO).length} sounds heard · Best quiz: ${store.get('best',0)}/10`));
   for(const[tab,[name,subs]]of Object.entries(TABS)){if(tab==='voice')continue;h2(name);main.append(grid(subs.map(s=>h('a',{class:'card',href:`#${tab}-${s.id}`},h('b',{},s.name),s.items.length?meter(s.items):small('Open')))))}}
 function route(){let[t,s]=location.hash.slice(1).split('-');if(!TABS[t])t='home';queue++;player.pause();window.speechSynthesis?.cancel();
-  const cur_=k=>k===t?{'aria-current':'page'}:{};$('#nav').replaceChildren(...Object.entries(TABS).filter(([k])=>!['uploads','voice','me'].includes(k)).map(([k,v])=>h('a',{href:'#'+k,...cur_(k)},v[0])));
+  const cur_=k=>k===t?{'aria-current':'page'}:{};$('#nav').replaceChildren(...Object.entries(TABS).filter(([k])=>!['uploads','voice','me','card','report'].includes(k)).map(([k,v])=>h('a',{href:'#'+k,...cur_(k)},v[0])));
   $('#dock').replaceChildren(...[['home','house','Home'],['learn','book-open'],['practice','pencil-line'],['library','library'],['me','user-round','Profile']].map(([k,i,n])=>h('a',{href:'#'+k,...cur_(k)},ico(i),n||TABS[k][0])));document.body.dataset.page=t;
   const side=$('#side');main.replaceChildren();side.replaceChildren();
   const subs=TABS[t]?.[1],cur=subs&&(subs.find(x=>x.id===s)||subs[0]);
