@@ -1,0 +1,20 @@
+# Every hour: saves the day's anonymous counts, so there is a history.
+name: Counts
+on: {schedule: [{cron: '17 * * * *'}], workflow_dispatch: {}, push: {branches: [main], paths: ['tools/count.py', '.github/workflows/count.yml']}}
+permissions: {contents: write}
+concurrency: {group: count}
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    env: {GH_TOKEN: '${{ github.token }}', REPO: '${{ github.repository }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make the counters once
+        run: |
+          gh release view counters -R "$REPO" >/dev/null 2>&1 && exit 0
+          mkdir c && for n in k7 m2 q4 t9 w3; do echo ok > "c/$n.txt"; done
+          gh release create counters c/*.txt -R "$REPO" --latest=false --prerelease --title "Files the site needs" --notes "Please do not delete."
+      - run: python tools/count.py
+      - name: Save
+        run: |
+          cd out && git init -q -b history && git add . && git -c user.name=geeti -c user.email=geeti@users.noreply.github.com commit -qm "Update" && git push -qf "https://x-access-token:$GH_TOKEN@github.com/$REPO.git" history
