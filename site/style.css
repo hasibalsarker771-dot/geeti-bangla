@@ -273,3 +273,4 @@ body.kid .fine{font-size:.95rem}
 .mapinfo{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;border-top:3px solid var(--sun);padding-top:10px}
 .mapinfo b{font:400 1.5rem/1.4 var(--serif)}.mapinfo span{color:var(--soft)}
 .time .yr{display:block;font:400 1.05rem/1.5 var(--sans);color:var(--ink)}
+.cards2{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:0}.cards2 .card{border-top:4px solid var(--sun);margin:0 -1px -1px 0}.cards2 b{font:400 1.3rem/1.4 var(--serif);display:block;margin-bottom:4px}.cards2 p{margin:0;max-width:none}
