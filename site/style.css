@@ -273,3 +273,29 @@ body.kid .fine{font-size:.95rem}
 .mapinfo b{font:400 1.5rem/1.4 var(--serif)}.mapinfo span{color:var(--soft)}
 .time .yr{display:block;font:400 1.05rem/1.5 var(--sans);color:var(--ink)}
 .cards2{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:0}.cards2 .card{border-top:4px solid var(--sun);margin:0 -1px -1px 0}.cards2 b{font:400 1.3rem/1.4 var(--serif);display:block;margin-bottom:4px}.cards2 p{margin:0;max-width:none}
+
+/* the writers' register: a ledger, not a grid of cards */
+.eraband{display:flex;align-items:center;gap:14px;margin:30px 0 10px}
+.eraband b{font-family:var(--serif);font-size:1.05rem;letter-spacing:.01em;white-space:nowrap}
+.eraband i{flex:1;height:0;border-top:1.5px solid var(--line);transform:rotate(-.12deg)}
+.wlist{display:grid;gap:0}
+.wrow{display:grid;grid-template-columns:minmax(9rem,auto) 7.5rem 1fr;gap:10px 16px;align-items:baseline;
+  padding:11px 6px;border-bottom:1px dotted var(--line);text-decoration:none;color:inherit}
+.wrow:hover,.wrow:focus-visible{background:var(--mist);outline:none}
+.wrow b{font-family:var(--serif);font-size:1.08rem}
+.wrow .wyr{font-variant-numeric:tabular-nums;color:var(--soft);font-size:.9rem}
+.wrow small{color:var(--soft)}
+@media(max-width:620px){.wrow{grid-template-columns:1fr auto;row-gap:2px}.wrow small{grid-column:1/-1}}
+.whead{margin:14px 0 6px;padding-bottom:12px;border-bottom:2.5px solid var(--ink)}
+.whead h1{margin:0 0 4px;font-family:var(--serif);line-height:1.15}
+.wmeta{margin:0;color:var(--soft);font-variant-numeric:tabular-nums}
+.wlife{max-width:34rem}
+.wlife p{font-size:1.04rem;line-height:1.85}
+.wworks{display:grid;gap:0;max-width:34rem;border-top:1px solid var(--line)}
+.wwork{display:grid;grid-template-columns:4.2rem 1fr auto;gap:12px;align-items:baseline;padding:9px 4px;border-bottom:1px dotted var(--line)}
+.wwork .wy{font-variant-numeric:tabular-nums;color:var(--soft);font-size:.9rem;text-align:right}
+.wwork a{font-family:var(--serif);font-size:1.04rem}
+.wwork small{color:var(--green)}
+.wgo{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin:22px 0 8px}
+.wgo a{font-weight:600}
+.wgo small{color:var(--soft);flex-basis:100%}
