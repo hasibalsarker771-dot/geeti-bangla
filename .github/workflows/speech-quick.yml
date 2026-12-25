@@ -1,0 +1,20 @@
+name: Speech quick trial
+on: {workflow_dispatch: {}, push: {branches: [main], paths: ['tools/speech/omni_quick.py']}}
+permissions: {contents: write}
+jobs:
+  try:
+    strategy: {fail-fast: false, matrix: {include: [{os: ubuntu-latest, dev: cpu}, {os: macos-latest, dev: mps}, {os: macos-latest, dev: cpu}]}}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: |
+          if [ "$RUNNER_OS" = Linux ]; then pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu; else pip install -q torch==2.8.0 torchaudio==2.8.0; fi
+          pip install -q omnivoice soundfile
+      - run: python tools/speech/omni_quick.py ${{ matrix.dev }}
+        timeout-minutes: 25
+      - if: always()
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: zip -q quick-${{ matrix.os }}-${{ matrix.dev }}.zip out/* && gh release upload speech-trial quick-*.zip --clobber
