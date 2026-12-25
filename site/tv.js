@@ -4,8 +4,8 @@ let SONGS=null;
 const needSongs=async()=>{if(SONGS)return SONGS;await lazy('songs.js');SONGS=SONG_ROWS.split('\n').map(l=>{const[id,bn,en,a,s,len,city,era,kind,out]=l.split('|');return{id,bn,en,a:a===''?-1:+a,s:s===''?-1:+s,len:+len,city,era,kind,out:!!out}});SONG_ROWS=null;return SONGS};
 // match names across scripts by their consonants: লালন finds Lalon
 const SKB={'ক':'k','খ':'k','গ':'g','ঘ':'g','ঙ':'n','চ':'c','ছ':'c','জ':'j','ঝ':'j','ঞ':'n','ট':'t','ঠ':'t','ড':'d','ঢ':'d','ণ':'n','ত':'t','থ':'t','দ':'d','ধ':'d','ন':'n','প':'p','ফ':'f','ব':'b','ভ':'b','ম':'m','য':'j','র':'r','ল':'l','শ':'s','ষ':'s','স':'s','হ':'h','ড়':'r','ঢ়':'r','ৎ':'t','ং':'n'};
-const skel=w=>{w=w.normalize('NFC').toLowerCase();const o=/[\u0980-\u09ff]/.test(w)?w.replace(/ড়/g,'ড়').replace(/ঢ়/g,'ঢ়').replace(/য়/g,'').replace(/্য/g,'').split('').map(c=>SKB[c]||'').join(''):w.replace(/[^a-z]/g,'').replace(/ng/g,'n').replace(/([kgcjtdbs])h/g,'$1').replace(/ph/g,'f').replace(/v/g,'b').replace(/z/g,'j').replace(/x/g,'ks').replace(/c(?!$)/g,'c').replace(/[aeiouwyq]/g,'');return o.replace(/(.)\1+/g,'$1')};
-const skelHas=(q,s)=>{const k=q.split(/\s+/).map(skel).filter(Boolean);if(!k.length||k.join('').length<3)return false;const l=s.split(/[\s,]+/).map(skel);return k.every(x=>l.includes(x))};
+const songSkel=w=>{w=w.normalize('NFC').toLowerCase();const o=/[\u0980-\u09ff]/.test(w)?w.replace(/ড়/g,'ড়').replace(/ঢ়/g,'ঢ়').replace(/য়/g,'').replace(/্য/g,'').split('').map(c=>SKB[c]||'').join(''):w.replace(/[^a-z]/g,'').replace(/ng/g,'n').replace(/([kgcjtdbs])h/g,'$1').replace(/ph/g,'f').replace(/v/g,'b').replace(/z/g,'j').replace(/x/g,'ks').replace(/c(?!$)/g,'c').replace(/[aeiouwyq]/g,'');return o.replace(/(.)\1+/g,'$1')};
+const songSkelHas=(q,s)=>{const k=q.split(/\s+/).map(songSkel).filter(Boolean);if(!k.length||k.join('').length<3)return false;const l=s.split(/[\s,]+/).map(songSkel);return k.every(x=>l.includes(x))};
 const songBy=x=>x.a>=0?T(SONG_ARTISTS[x.a][0],SONG_ARTISTS[x.a][1]):x.s>=0?SONG_LABELS[x.s][0]:'',songName=x=>x.bn||x.en||songBy(x);
 const mmss=n=>n>=3600?`${n/3600|0}:${String(n/60%60|0).padStart(2,'0')}:${String(n%60).padStart(2,'0')}`:`${n/60|0}:${String(n%60).padStart(2,'0')}`,num=n=>ui==='bn'?Number(n).toLocaleString('bn-BD'):Number(n).toLocaleString('en');
 // shelves are cassettes: [id, bn, en, line bn, line en, colour, object, test]
@@ -35,7 +35,7 @@ async function songsPage(){title(T('গানের ভাণ্ডার','The 
   try{all=await needSongs()}catch{out.append(h('p',{},T('গানের তালিকা নামানো গেল না। ইন্টারনেট দেখে আবার খুলুন।','The song list did not load. Check your connection and open the page again.')));return}
   if(!set.isConnected)return;const s=store.get('tape',{t:'db',a:-1});let q='',n=40,fav=new Set(store.get('songfav',[]));
   const show=()=>{const t=TAPES.find(t=>t[0]===s.t),f=q.normalize('NFC').toLowerCase().trim(),words=f.split(/\s+/).filter(Boolean),base=f?all:s.t==='fav'?all.filter(x=>fav.has(x.id)):all.filter(t?t[7]:()=>true),
-     hay=x=>(x.bn+' '+x.en+' '+(x.a>=0?SONG_ARTISTS[x.a].slice(0,2).join(' '):'')).toLowerCase(),l=base.filter(x=>f?words.every(w=>hay(x).includes(w))||skelHas(f,hay(x)):s.a<0||x.a===s.a);
+     hay=x=>(x.bn+' '+x.en+' '+(x.a>=0?SONG_ARTISTS[x.a].slice(0,2).join(' '):'')).toLowerCase(),l=base.filter(x=>f?words.every(w=>hay(x).includes(w))||songSkelHas(f,hay(x)):s.a<0||x.a===s.a);
     [...wall.children].forEach((b,i)=>b.setAttribute('aria-pressed',String(!f&&TAPES[i][0]===s.t)));
     const arts=[...new Set(base.map(x=>x.a))].filter(a=>a>=0).map(a=>[a,base.filter(x=>x.a===a).length]).sort((a,b)=>b[1]-a[1]);
     list.replaceChildren(h('p',{class:'fine'},T(`${num(l.length)}টি গান`,`${num(l.length)} songs`)),
