@@ -14,7 +14,7 @@ const FILM={0:['tour.mp4','দুই মিনিটে পুরো গীত�
 function tourPage(kid){kid=kid?1:0;main.replaceChildren();const f=FILM[kid];
   title(T(kid?'কীভাবে চলে':'গীতি কীভাবে ব্যবহার করবেন',kid?'How it works':'How to use গীতি'),T(kid?'ছোট একটা ভিডিও, তারপর নিজে চালিয়ে দেখো।':'দুই মিনিটের একটি ভিডিও, তারপর ছয়টি ধাপ। প্রতিটি ধাপ থেকে সরাসরি সেই পাতায় যাওয়া যায়।',kid?'A short film, then try it yourself.':'A two-minute film, then six steps. Each step takes you straight to that page.'));
   main.append(h('div',{class:'kids-switch'},h('a',{class:'kbtn'+(kid?' big':''),href:'#kids-tour'},T('ছোটদের জন্য','For children')),h('a',{class:'kbtn'+(kid?'':' big'),href:'#tour'},T('সবার জন্য','For everyone'))));
-  const v=h('video',{class:'film',controls:'',preload:'metadata',playsinline:'',poster:f[0].replace('.mp4','.jpg')},h('source',{src:'film/'+f[0],type:'video/mp4'}),T('এই ব্রাউজারে ভিডিও চলে না। ফাইলটি নামিয়ে দেখুন।','This browser cannot play the film. Download it instead.'));
+  const v=h('video',{class:'film',controls:'',preload:'metadata',playsinline:'',poster:'film/'+f[0].replace('.mp4','.jpg')},h('source',{src:'film/'+f[0],type:'video/mp4'}),T('এই ব্রাউজারে ভিডিও চলে না। ফাইলটি নামিয়ে দেখুন।','This browser cannot play the film. Download it instead.'));
   main.append(h('figure',{class:'filmbox'},v,h('figcaption',{},T(f[1],f[2])+' · ',h('a',{href:'film/'+f[0],download:''},T('নামিয়ে নিন','Download')))));
   main.append(h('ol',{class:'steps'},...TOURS[kid].map(([ob,c,bn,en,db,de,to],i)=>{const li=h('li',{style:'--c:'+c}),art=h('div',{class:'sart'});art.innerHTML=objSvg(ob);
     return h('li',{style:'--c:'+c},art,h('div',{},h('b',{},`${num(i+1)}. `+T(bn,en)),h('p',{},T(db,de)),h('a',{class:'btn',href:'#'+to},T('এখানে যান','Take me there'))))})));

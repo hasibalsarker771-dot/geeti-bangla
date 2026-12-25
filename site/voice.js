@@ -4,7 +4,8 @@ const WHO={H:['তাহমিদ, বাংলাদেশ','Tahmid, Bangladesh
 const nfc=t=>t.normalize('NFC');
 window.CLIPS={};const clipWait={};
 const CHUNK=60;
-const myLine=()=>({l:'l',m:'m',w:'w'})[store.get('reader','l')]||'l';
+const haveV=()=>(window.HAVEV&&window.HAVEV.length?window.HAVEV:['l']);
+const myLine=()=>{const v=store.get('reader','l');return haveV().includes(v)?v:haveV()[0]};
 function clip(v,t){if(!(t in LINES))return Promise.reject();const i=LINES[t];const k=v+'-'+(i/CHUNK|0);
   return(clipWait[k]=clipWait[k]||new Promise((ok,no)=>{const s=document.createElement('script');s.src=`voice/${k}.js`;s.onload=ok;s.onerror=()=>{delete clipWait[k];no()};document.head.append(s)})).then(()=>'data:audio/mpeg;base64,'+CLIPS[k][i%CHUNK])}
 const humans=t=>{const s=HUMAN[nfc(t)]||'',r=[];for(let i=0;i<s.length;i+=3)r.push([s[i],s.slice(i+1,i+3)]);return r};
@@ -32,4 +33,4 @@ say=async function(t,el){const id=++sayId;player.pause();quiet(el);const off=()=
   const ws=nfc(t).match(/[\u0980-\u09ff\u200c\u200d]+/g)||[],us=await Promise.all(ws.slice(0,14).map(w=>w in LINES?clip(myLine(),w).catch(()=>wordUrl(w)):wordUrl(w)));
   for(const u of us){if(id!==sayId)return;if(u)try{el?.classList.add('playing');await playUrl(u,el,id)}catch{}}off()};
 speed=()=>{const s=h('select',{'aria-label':'Audio speed'},...[[0.7,T('ধীরে','Slow')],[0.85,T('একটু ধীরে','Relaxed')],[1,T('স্বাভাবিক','Normal')]].map(([v,n])=>h('option',{value:v},T('গতি: ','Speed: ')+n)));s.value=rate;s.onchange=()=>{rate=+s.value;store.set('rate',rate)};main.append(h('div',{class:'tools'},voicePick(),s))};
-function voicePick(){const pick=(O,k,d,name,test)=>{const s=h('select',{'aria-label':name},...Object.entries(O).map(([k,n])=>h('option',{value:k},T(...n))));s.value=store.get(k,d);if(!s.value)s.value=d;s.onchange=()=>{store.set(k,s.value);say(test)};return s};return h('span',{class:'pick2'},pick(SPEAKERS,'speaker','bd',T('শব্দের কণ্ঠ','Voice for words'),'নদী'),pick(READERS,'reader','l',T('বাক্যের কণ্ঠ','Voice for sentences'),'আপনি কেমন আছেন?'))}
+function voicePick(){const pick=(O,k,d,name,test)=>{const s=h('select',{'aria-label':name},...Object.entries(O).map(([k,n])=>h('option',{value:k},T(...n))));s.value=store.get(k,d);if(!s.value)s.value=d;s.onchange=()=>{store.set(k,s.value);say(test)};return s};const RD=Object.fromEntries(Object.entries(READERS).filter(([k])=>haveV().includes(k)));return h('span',{class:'pick2'},pick(SPEAKERS,'speaker','bd',T('শব্দের কণ্ঠ','Voice for words'),'নদী'),Object.keys(RD).length>1?pick(RD,'reader',haveV()[0],T('বাক্যের কণ্ঠ','Voice for sentences'),'আপনি কেমন আছেন?'):'')}
