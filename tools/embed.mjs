@@ -1,0 +1,4 @@
+// One-off: which songs do their owners allow to be played on other sites? Uses YouTube's public oEmbed answer.
+import fs from 'node:fs';const w={};new Function('window',fs.readFileSync('site/songs.js','utf8'))(w);
+const q=w.SONG_ROWS.split('\n').map(l=>l.slice(0,11)),out={};const run=async()=>{while(q.length){const id=q.pop();for(let a=0;a<4;a++){try{const r=await fetch('https://www.youtube.com/oembed?format=json&url='+encodeURIComponent('https://www.youtube.com/watch?v='+id),{signal:AbortSignal.timeout(15000)});if(r.status===429||r.status>=500){await new Promise(r=>setTimeout(r,4000*(a+1)));continue}out[id]=r.status;break}catch{}}await new Promise(r=>setTimeout(r,60))}};
+await Promise.all([...Array(10)].map(run));const c={};for(const s of Object.values(out))c[s]=(c[s]||0)+1;console.log(c);fs.writeFileSync('embed.json',JSON.stringify(Object.entries(out).filter(x=>x[1]!==200)));
