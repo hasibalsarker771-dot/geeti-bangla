@@ -1,10 +1,10 @@
 // ---------- voices: words by native speakers, sentences in one natural voice ----------
-const SPEAKERS={bd:['শব্দ: বাংলাদেশের মানুষ','Words: people from Bangladesh'],wb:['শব্দ: পশ্চিমবঙ্গের মানুষ','Words: people from West Bengal']},READERS={w:['বাক্য: নারী কণ্ঠ','Sentences: a woman'],m:['বাক্য: পুরুষ কণ্ঠ','Sentences: a man']};
+const SPEAKERS={bd:['শব্দ: বাংলাদেশের মানুষ','Words: people from Bangladesh'],wb:['শব্দ: পশ্চিমবঙ্গের মানুষ','Words: people from West Bengal']},READERS={l:['বাক্য: লাবণ্য','Sentences: Labonno'],w:['বাক্য: নারী কণ্ঠ','Sentences: a second woman'],m:['বাক্য: পুরুষ কণ্ঠ','Sentences: a man']};
 const WHO={H:['তাহমিদ, বাংলাদেশ','Tahmid, Bangladesh'],Y:['ইয়াহিয়া, বাংলাদেশ','Yahya, Bangladesh'],P:['সিমুম সাইফুল্লাহ প্রিয়','Symoum Syfullah Priyo'],K:['শাকিল হোসেন','Shakil Hosen'],G:['গল্পদত্ত','Galpadattya'],A:['ঐশিক রেহমান','Aishik Rehman'],T:['টিটো দত্ত, কলকাতা','Titodutta, Kolkata'],S:['সুমিতা রায় দত্ত','Sumita Roy Dutta']};
 const nfc=t=>t.normalize('NFC');
 window.CLIPS={};const clipWait={};
 const CHUNK=60;
-const myLine=()=>store.get('reader','w')==='m'?'m':'w';
+const myLine=()=>({l:'l',m:'m',w:'w'})[store.get('reader','l')]||'l';
 function clip(v,t){if(!(t in LINES))return Promise.reject();const i=LINES[t];const k=v+'-'+(i/CHUNK|0);
   return(clipWait[k]=clipWait[k]||new Promise((ok,no)=>{const s=document.createElement('script');s.src=`voice/${k}.js`;s.onload=ok;s.onerror=()=>{delete clipWait[k];no()};document.head.append(s)})).then(()=>'data:audio/mpeg;base64,'+CLIPS[k][i%CHUNK])}
 const humans=t=>{const s=HUMAN[nfc(t)]||'',r=[];for(let i=0;i<s.length;i+=3)r.push([s[i],s.slice(i+1,i+3)]);return r};
@@ -13,7 +13,7 @@ function humanUrl(t,[k,f]){const n=`LL-Q9610_(ben)-${SPK[k]}-${nfc(t)}.wav`.repl
 const myVoice=()=>SPEAKERS[store.get('speaker','bd')]?store.get('speaker','bd'):'bd';
 function voicesFor(t){const v=myVoice(),h=humans(t),west=h.filter(x=>x[0]==='T'),bd=h.filter(x=>x[0]!=='T'),out=[];
   if(v==='bd'||v==='wb')(v==='bd'?[...bd,...west]:[...west,...bd]).slice(0,2).forEach(x=>out.push(()=>Promise.resolve(humanUrl(t,x))));
-  if(t in LINES)for(const x of myLine()==='w'?['w','m']:['m','w'])out.push(()=>clip(x,t));return out}
+  if(t in LINES)for(const x of[myLine(),...['l','w','m'].filter(v=>v!==myLine())])out.push(()=>clip(x,t));return out}
 let sayId=0;
 function playUrl(u,el,id){return new Promise((ok,no)=>{if(id!==sayId)return ok();player.pause();let late;
   const end=()=>{clearTimeout(late);el?.classList.remove('playing');ok()},bad=()=>{clearTimeout(late);player.onended=player.onerror=player.onplaying=null;no()};
@@ -32,4 +32,4 @@ say=async function(t,el){const id=++sayId;player.pause();quiet(el);const off=()=
   const ws=nfc(t).match(/[\u0980-\u09ff\u200c\u200d]+/g)||[],us=await Promise.all(ws.slice(0,14).map(w=>w in LINES?clip(myLine(),w).catch(()=>wordUrl(w)):wordUrl(w)));
   for(const u of us){if(id!==sayId)return;if(u)try{el?.classList.add('playing');await playUrl(u,el,id)}catch{}}off()};
 speed=()=>{const s=h('select',{'aria-label':'Audio speed'},...[[0.7,T('ধীরে','Slow')],[0.85,T('একটু ধীরে','Relaxed')],[1,T('স্বাভাবিক','Normal')]].map(([v,n])=>h('option',{value:v},T('গতি: ','Speed: ')+n)));s.value=rate;s.onchange=()=>{rate=+s.value;store.set('rate',rate)};main.append(h('div',{class:'tools'},voicePick(),s))};
-function voicePick(){const pick=(O,k,d,name,test)=>{const s=h('select',{'aria-label':name},...Object.entries(O).map(([k,n])=>h('option',{value:k},T(...n))));s.value=store.get(k,d);if(!s.value)s.value=d;s.onchange=()=>{store.set(k,s.value);say(test)};return s};return h('span',{class:'pick2'},pick(SPEAKERS,'speaker','bd',T('শব্দের কণ্ঠ','Voice for words'),'নদী'),pick(READERS,'reader','w',T('বাক্যের কণ্ঠ','Voice for sentences'),'আপনি কেমন আছেন?'))}
+function voicePick(){const pick=(O,k,d,name,test)=>{const s=h('select',{'aria-label':name},...Object.entries(O).map(([k,n])=>h('option',{value:k},T(...n))));s.value=store.get(k,d);if(!s.value)s.value=d;s.onchange=()=>{store.set(k,s.value);say(test)};return s};return h('span',{class:'pick2'},pick(SPEAKERS,'speaker','bd',T('শব্দের কণ্ঠ','Voice for words'),'নদী'),pick(READERS,'reader','l',T('বাক্যের কণ্ঠ','Voice for sentences'),'আপনি কেমন আছেন?'))}
