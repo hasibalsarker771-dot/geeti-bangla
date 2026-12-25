@@ -12,9 +12,17 @@ const humans=t=>{const s=HUMAN[nfc(t)]||'',r=[];for(let i=0;i<s.length;i+=3)r.pu
 function humanUrl(t,[k,f]){const n=`LL-Q9610_(ben)-${SPK[k]}-${nfc(t)}.wav`.replace(/ /g,'_'),e=encodeURIComponent(n);
   return window.HAVE&&HAVE[k+f+nfc(t)]?'human/'+HAVE[k+f+nfc(t)]:`https://upload.wikimedia.org/wikipedia/commons/transcoded/${f[0]}/${f}/${e}/${e}.mp3`}
 const myVoice=()=>SPEAKERS[store.get('speaker','bd')]?store.get('speaker','bd'):'bd';
+// Labonno reads everything she has. Words she has not read fall to the native speakers,
+// women first, so one voice carries as far as it can.
+const FEM='S';
 function voicesFor(t){const v=myVoice(),h=humans(t),west=h.filter(x=>x[0]==='T'),bd=h.filter(x=>x[0]!=='T'),out=[];
-  if(v==='bd'||v==='wb')(v==='bd'?[...bd,...west]:[...west,...bd]).slice(0,2).forEach(x=>out.push(()=>Promise.resolve(humanUrl(t,x))));
-  if(t in LINES)for(const x of[myLine(),...['l','w','m'].filter(v=>v!==myLine())])out.push(()=>clip(x,t));return out}
+  const one=nfc(t).replace(/[^\u0980-\u09ff]/g,'').length<2;// a letter on its own is best from a person
+  if(!one&&t in LINES)for(const x of[myLine(),...['l','w','m'].filter(v=>v!==myLine())])out.push(()=>clip(x,t));
+  if(v==='bd'||v==='wb'){const l=v==='bd'?[...bd,...west]:[...west,...bd];
+    const she=l.filter(x=>x[0]===FEM),he=l.filter(x=>x[0]!==FEM);
+    [...she,...he].slice(0,2).forEach(x=>out.push(()=>Promise.resolve(humanUrl(t,x))))}
+  if(one&&t in LINES)for(const x of[myLine(),...['l','w','m'].filter(v=>v!==myLine())])out.push(()=>clip(x,t));
+  return out}
 let sayId=0;
 function playUrl(u,el,id){return new Promise((ok,no)=>{if(id!==sayId)return ok();player.pause();let late;
   const end=()=>{clearTimeout(late);el?.classList.remove('playing');ok()},bad=()=>{clearTimeout(late);player.onended=player.onerror=player.onplaying=null;no()};
@@ -24,7 +32,7 @@ const quiet=el=>{document.querySelectorAll('.playing').forEach(e=>e.classList.re
 // play one exact address (used by the pronunciation page)
 function playOne(u,el){const id=++sayId;window.speechSynthesis?.cancel();quiet(el);return playUrl(u,el,id).catch(()=>el?.classList.remove('playing'))}
 // one word: a recording in the site, else one found on Commons this minute
-const live={};async function wordUrl(w){const l=humans(w);if(l.length){const v=myVoice(),p=v==='wb'?[...l.filter(x=>x[0]==='T'),...l]:[...l.filter(x=>x[0]!=='T'),...l];return humanUrl(w,p[0])}if(!(w in live))live[w]=findHumans(w).then(r=>r[0]?.url||null).catch(()=>{delete live[w];return null});return live[w]}
+const live={};async function wordUrl(w){const l=humans(w);if(l.length){const v=myVoice(),p=v==='wb'?[...l.filter(x=>x[0]==='T'),...l]:[...l.filter(x=>x[0]!=='T'),...l];const q=[...p.filter(x=>x[0]===FEM),...p];return humanUrl(w,q[0])}if(!(w in live))live[w]=findHumans(w).then(r=>r[0]?.url||null).catch(()=>{delete live[w];return null});return live[w]}
 say=async function(t,el){const id=++sayId;player.pause();quiet(el);const off=()=>el?.classList.remove('playing');
   if(t in AUDIO||mine[t]){heard.add(t);store.set('heard',[...heard])}
   const own=mine[t]||(window.VOICES||{})[t];
