@@ -1,0 +1,14 @@
+# Runs only by hand, or when the song list script changes.
+name: Song list
+on: {workflow_dispatch: {}, push: {branches: [main], paths: ['tools/songs.mjs']}}
+permissions: {contents: write}
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node tools/songs.mjs
+      - env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          gh release view speech-trial >/dev/null 2>&1 || gh release create speech-trial --latest=false --prerelease --title "Work files" --notes "Files used while building."
+          gh release upload speech-trial songs-raw.json --clobber
