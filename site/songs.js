@@ -7,13 +7,10 @@ WuvaeNNnSM0||Majhrate Chad Jodi|2||266|D|80|
 K2PKot2owv4||No Money !|4||272|D|80|
 OSOCwlIiNd0|||5||429|D|80|f
 jsKeD_H4eJk|ভবঘুরে ২০২২||43||298|D|00|
-agYzgxruck0||Ei Obelay|38||383|D|00|
 8v_PvRUWxuQ||Amar Prithibi|39||218|D|00|
-wgOKYj05tzM||Obhoy|37||429|D|00|
 t-_SbDuqxQc||Kobe|41||264|D|00|
 mOnGAQHbrK4||HARIYE JAO|42||363|D|00|
 oyFFq0yMZJU|আহারে জীবন|Ahare Jibon|44||302|D|00|
-a3-HFoJJPzk||BEHULA|45||267|D|00|
 9Oa_mWpckns||E Hawa|60||356|D|10|c
 LAr9uM4DiAc|পিঠা পুলির গান|Pitha Puli’r Gaan|61||398|D|10|
 -ph4mykFp9I||Epitaph|62||404|D|10|
@@ -22,9 +19,7 @@ DZrTFdUcWHY||Je Shohore Ami Nei|64||311|D|10|
 HTJuRf5jEyQ||Tamak pata|59||300|D|10|
 fnyuOYsi200||Ami Akash Pathabo|65||244|D|10|
 LtnTx_kDALU||Nodi|32||249|D|00|
-BYkNJOkbWSM||Bhalo Lage Na|47||372|D|00|
 296Gi_nnbho|বলতে বলতে চলতে চলতে|Bolte Bolte Cholte Cholte|66||233|D|10|
-XOgZo66gKQA||Ami Tomakei Boley Debo|34||323|D|00|
 LyRWbnUYg2E|তুমি যে আমার কবিতা|TUMI JE AMAR KOBITA|26||252|D|80|
 C6zTNU8WFqU|ও প্রিয়া তুমি কোথায়||33||3389|D|00|
 n7jJaVe0yQ0|রুপবানে নাচে কোমর দুলাইয়া|Rupbane Nache Komor Dulaiya|48||220|D|00|
@@ -34,22 +29,11 @@ GQB1x9RtH1s|কথা একটাই|Kotha Ektai|68||284|D|10|
 9c1NIrAqXe4||Bulbuli|58||347|D|10|
 JD2yAFGajA8||Shono Shudhijon|72||432|K|80|
 uxE7HQFcM6M||Hallabol|74||341|K|80|
-QrU4pVHHeMQ|পুরোনো চাঁদ|Purono Chand|75||308|K|80|
 0mh8Lcb8VqU||Daniken|85||389|K|00|
 MeVJp8F75Gw|তোমার অসীমে|Tomaro Awsheeme|87||323|K|10|r
 wtUiYLU3Knc||Dhee|84||521|K|00|
-u9J1gNcCmqY|নেশা|Nesha|71|0|337|D|10|
-INKynJviuRA|জানরে তুই|Jaan Re Tui||0|325|D|10|
-xZ9tQ8W2MgE|পাগল তোর জন্য|Pagol Tor Jonno|50|0|331|D|00|
-C-0vOChcjHo|আলো|Alo|55|0|275|D|00|
-1occB0n7xzw|খুঁজে খুঁজে|Khuje Khuje|51|0|342|D|00|
-vn59ovjjE98|তুমি এমন কোন কথা|Tumi Emon Kono Kotha|76|0|325|K|80|
--aZZTRCu74o|বাপুরাম সাপুড়ে|Bapuram Sapure|36|0|279|D|00|
-Z8k4zeSVhd0|ও সাথী রে|O Sathi Re|17|0|309|D|80|c
 FI-dmXy-EiU||Dhurbotara|52|0|288|D|00|
 nJT--MlnCBk|আহারে|Aha Re|69|0|248|D|10|
-64xMJPR349U|তোরে পুতুলের মতো|Tore Putuler Moto|15|0|305|D|80|
-Xk3po1LKXdE||Mora Nodi|9|0|324|D|80|f
 3c3UTW3Po6w|কন্যা কোন গ্রামে ঘর|Konna Kon Grame Ghor|56|1|273|D|00|
 i3PD9RmK_m0|কাল সারারাত ছিল|Kal Sararat Chilo|21|1|287|D|80|
 f3UyYcku12I|বেইমান এমনও আছে|Beiman Emono Ache||1|371|D|10|
@@ -66,12 +50,7 @@ kpDQtJdOWUU|ইন্দুবালা|Indubala|57|2|249|D|00|
 S6REC5SKe44|সোয়া চাঁন পাখি|Shua Chan Pakhi|31|2|302|D|80|
 _v_Rxp6XlCc|পিরিতের বাজার|Piritir Bazar|18|2|7402|D|80|
 sCKFkMhNQgs||Mon Pajore||3|326|D|10|
-vI0Rydd0veE|এতো কাছে আছো তুমি|Eto Kache||4|306|D|10|
-CzMLuLwuZ00|অভিযোগ|Avijog|70|4|299|D|10|
-JDcy4ftXL8o|আমারে ছাড়িয়া|Amare Chariya|54|4|285|D|00|
-YTybrzpBcj0|বুক চিন চিন করছে|Buk Chin Chin Korche||5|121|D|10|
 fIK5YXadxnc||Bhulini Tomay||6|324|D|10|
-2vLG8RGTfMw|কি হলে কি হতো|Ki Hole Ki Hoto|35|6|267|D|00|
 PT_zI44DdoU|তোমার দিল কি দয়া হয়না|Tomar Dil Ki||7|274|D|80|c
 ITUQMMkzmiE|তুই যদি আমার হইতিরে|Tui Jodi Amar|24|7|275|D|80|c
 EAD65k4SS0E|একটাই কথা আছে|Ektai Kotha|77|7|365|K|80|c
@@ -83,15 +62,8 @@ _DKjY1eTFws|শুধু তোমারি জন্য|Shudhu Tomari Jonyo|88|
 UpxTJXxTJJ0|হে সখা|Hey Shokha|91|8|369|K|10|r
 6yVLR77dr7M|নদী ভরা ঢেউ|Nodi Bhora Dheu|82|8|234|K|00|c
 1kgHdX3E_30|বালা নাচো তো দেখি|Bala Nacho To Dekhi (Sohag Chand)|90|9|266|K|10|
-TrQir7HQYs8|চাঁদ কেন আসে না|Raghab Chatterjee||9|382|K|60|
-rfGFIr6DdiI|তোমারই চলার পথে|Tomari Chalar Pathe|97|9|352|K|60|
-fDwio7IO0Z0|আয় খুকু আয়|Aay Khuku Aay (Kate Na Samoy)|92|9|315|K|60|
-prqgk6RJPDE|আমি যে কে তোমার|Ami Je Ke Tomar|94|9|329|K|60|
-uYaVDIjZp1o|খুব জানতে ইচ্ছা করে|Khub Jante Ichchha Kare|93|9|229|K|60|
 DIAxr_Eals8|মঙ্গল দীপ জ্বেলে|Mangal Deep Jwele|96|9|333|K|60|
 oy9XAjtxoc0||Agantuk|81|9|264|K|80|
-FvspAIXgKDw|মধুমালতী ডাকে আয়||95|9|205|K|60|
-PWB7bRhxYOE|এই মোম জোছনায় অঙ্গ ভিজিয়ে||98|9|220|K|60|
 LkUqqoKB4rM|তুমি যাকে ভালোবাসো|Tumi Jake Bhalobasho (Female)||10|288|K|10|
 xlElO06nQy8||Dugga Elo||11|151|K|10|
 B2kmrxWPqv0||Bin Tere||12|182|K|00|c
@@ -105,15 +77,11 @@ uVSAOgPBtms|আমিতো পারিনি|Amito Parini|29|1|277|D|80|
 6mO3Iu7Iwrk|বাংলা নামের দেশটা||6|1|280|D|80|
 iaSLMOqyoE0|সখি তোরা|Shokhi Tora|25|2|275|D|80|
 HDW_WIXsKhM|শ্রাবণ এলে|Srabon Ale|30|2|208|D|80|
-AEsPRhHRcIM|চাঁদ খুজে খুজে|Chad Khuje Khuje|53|0|250|D|00|
 7-JxkfdShWM||Jodi Na Petam Ami|78|13|247|K|80|
-V1Zxe0u71tI|বসে আছি|Boshe Achi|3|0|407|D|80|
-NQoYoTQlmGE||Amar Proticchobi|40|0|232|D|00|
 RphoRn99XNU||Abar Melay|8|0|299|D|80|
 uO3BTsga1-4|বুকের জমিন|Buker Jomin|14|1|3560|D|80|
 X10OucHpbv4|আনন্দ চোখ|Anondo Chokh|12|1|371|D|80|
 CIsNYA4ZMuo||Jatismar|73|9|282|K|80|
-3WUXLeRbCew||Halud Pakhi|83|9|376|K|00|
 s7bFF8t7g_U||Banasri Sengupta|99|13|802|K|60|c
 pVWPfWyaSjc||Rabindranath Tagore|80|9|246|K|80|r
 uNC69VGJvBQ||Aguner Parashmoni|79|9|301|K|80|
@@ -139,9 +107,7 @@ ue8N8-wozQw||Anath|63||311|D|10|
 HOFy71OO9aY|নিজের জন্য|Nijer Jonno|59||302|D|10|
 mv-UDsmIprg||AvoidRafa- Koshto|65||359|D|10|
 RLrrKHPQC6M||Obujhpona|32||330|D|00|
-IEBD9gNOQGs||Tumi Je Ki Amar|47||341|D|00|
 ZAEcrESkzk0||Fire Asho Na|66||280|D|10|
-AyF-P9Rma-E||Pori|34||324|D|00|
 0qMVFvEir7I||Oi Jhinuk photo shagor belae|26||218|D|80|
 GmjhBEm-gdo|আয় খুকু আয়|Asif Akbar & Rayna|33||371|D|00|
 G1NXTJuAcvw|দোলা দে রে|Dola De Re|48||280|D|00|
@@ -155,15 +121,12 @@ EDR0AlVkf-U||Eto Kharap Shomoy|75||434|K|80|
 zBBJBom5PzA||Ghreena|85||460|K|00|
 vmDUa8sBEHQ||Aisi Raaton|87||218|K|10|
 iI_MQ_kGTMQ||Danda Tudung Tudung Dhichkeo|84||231|K|00|
-8CrT1k634Xs|পুরান জেলখানা|Puran Jailkhana|71|0|278|D|10|
-nIJKzG14avU|আমি মানে তুমি|Ami Mane Tumi||0|286|D|10|
 0exAVBWwZWw|পরানের পরান রে তুই|Poraner Poran|50|1|322|D|00|
 kHfGcbonRuM|আমি সেই সুতো|Ami Sei Shuto|55|0|237|D|00|
 aeut4kEtemg|বলোনা কোথায় তুমি|Bolona Kothay Tumi|51|2|290|D|00|
 ui_NjQIwHKY|সজনী|Sojoni|76|1|271|K|80|
 ZgxT99Ka-Ro|কে বাঁশী বাজায় রে|Ke Bashi Bajay Re|36|0|284|D|00|
 Fdceg-BswVY||Shopner Thikana|17|0|264|D|80|c
-h8AXJC_dHWk|হৃদয়ের লেনাদেনা|Hridoyer Lenadena|52|0|262|D|00|
 F9Dl-1V4NYc|সাদা|Shada|69|0|316|D|10|
 YVz7wkzFSQs|কান্নার রোল|Kannar Rol|15|1|241|D|80|
 p81zmO3JE6k|বিধি তুমি বলে দাও|Shakib Khan, Shabnur & Amin Khan|9|7|317|D|80|c
@@ -183,11 +146,8 @@ zHazr8FHHZg|নদীর ওপারে বন্ধুর বাড়ী|Nodi
 LuAQ6yh4A7Q|পূবালী বাতাসে|Pubali Batashe|31|2|441|D|80|
 U95pDFWzDIY|এমন নাচ নাচিয়া|Emon Nach Nachia|18|7|326|D|80|c
 K0WLbIZiNOA||Ek Mutho Shopno||3|325|D|10|
-Z748r1LgNmQ|একুল ওকুল|Ekul Okul||4|338|D|10|
 zari70_ppQw|অভিমান|Oviman|70|4|218|D|10|
-zt2zgo1v1VU|এই বুকেতে|Ei Bukete|54|4|297|D|00|
 HnXDcpUAiAQ||Eto Prem Eto Maya||5|333|D|10|
-oJcfdIJ36xE|ডুবে ডুবে|Dube Dube||6|311|D|10|
 QgLutoYb7Kw||Dur Isharay|35|3|215|D|00|c
 gGidNmGxYrQ|ভালোবাসা ছাড়া জানি|Bhalobasa Chara Jani||7|275|D|80|c
 pQZIXPHHbPg|মানুষ বাঁচার জন্য|Manush Bachar|24|7|305|D|80|c
@@ -201,11 +161,7 @@ JAP_Acr8jUM|তোমাকে চাই|Tomake Chai|88|8|273|K|10|c
 4z1_OJ9j1P0|ওরম তাকিও না|Orom Takio Na|82|9|281|K|00|
 NfrxSSpfjTY||Tumi Jake Bhalobaso (Female)|90|10|337|K|10|
 x3LBeUljDHo||Beder Meye Josna||9|2540|K|60|
-Zd1XuAvWukQ|তুমি কত যে দূরে|Tumi Kato Je Dure|97|9|381|K|60|
 QFeYiQ2X1pc||Ami Dur Hote Tomarei Dekhechhi|92|9|202|K|60|
-5wOmqB5PAko|সেই রাতে রাত ছিল পূর্ণিমা|Sei Raate Raat Chhilo Purnima|94|9|255|K|60|
-TkOnJtnV-Po|কতদিন দেখিনি তোমায়|Katodin Dekhini Tomay|93|9|213|K|60|
-Wjj-mpWQ3V4|প্রিয়তম, কি লিখি তোমায়|Priyotamo Ki Likhi Tomay|96|9|234|K|60|
 nUt-A0tVrjM||Sakale Uthiya Ami|81|9|224|K|80|
 55148ftuI6o||Ghum Ghum Chand Jhikimiki Tara|95|9|219|K|60|
 p_VqMhn_co0|তখন তোমার একুশ বছর|Takhon Tomar Ekush Bachhar|98|9|215|K|60|
@@ -219,17 +175,13 @@ RUsRkHaE_dA||Jeno kichu Mone Korona|101|13|182|K|60|
 G7S_ll-8iEo||Chhaya Shoriri|11|0|1786|D|80|
 9lCD1wNNvI8|রাখি|Rakhi|27|1|357|D|80|
 r-dUTKhtb84|দিল কি দয়া|Dil Ki Doya|29|1|343|D|80|
-xNjjhT0UuE0|গুরুরে|Gurure|6|0|206|D|80|
 PONG76gRD_A||Amar Mon Kemon Kore|30|3|196|D|80|c
-n-dDOZDBHds||Haat Dhorechhi Hatchi Pothe|53|0|175|D|00|
 uB2rhjulY4Q||Purnota|3||360|D|80|
 VHJHxZXlHic||Shomadhi Shohor|40|0|296|D|00|
-8vDCQ1fO1Ns|পারওয়ারদিগার|Parwardigar|8|0|373|D|80|
 LKZhzDFWYr8|এলোমেলো বাসর|Elomelo Bashor|14|2|200|D|80|
 B8UajLREPBY||Sera Dash Kabir Suman|73|9|2114|K|80|
 titbL4cRgtU||Tumi Bojho Ami Bujhi|83|9|245|K|00|
 W-a9vVSBcp4||Tarun Banerjee|99|9|227|K|60|
-SxiGJnetbSY|শ্রীকান্ত আচার্যর সেরা ৫০টি গান|50 Songs Of Srikanto Acharya|80|9|12793|K|80|
 AOTVP016pUw||Chhelebela Mane|79|9|244|K|80|
 48x_uWY53VE||BOKA|0||185|D|80|
 3atMkj4XMPI||Chand Tara|1||298|D|80|
@@ -247,18 +199,14 @@ KdURvuVydnI||Sritir Chera Pata|45||242|D|00|
 Hov0C1qPheM||Maya Cycle|60||261|D|10|
 u-Q1H8H8e0M||Dana Vanga Pakhi’r gaan|61||585|D|10|
 Y2J1W2_FqsA||Shurjer Ondhokar|62||417|D|10|
-5EewqTj_C98||Manush-1|63||310|D|10|
 hOzyQN0X3es||Gondho Khuje Pai|64||320|D|10|
 asFPrC2RudI||Shey Amare|59||363|D|10|
 M2M8dTzgE7Q|||65||244|D|10|
 n-RLxwUwo2A||Alingone|32||321|D|00|
-F7S_9kNPBoE||Bhalobasha Eki Nesha|47||313|D|00|
 eB1I5yeYl6g||Bolo Sathiya|66||367|D|10|
-i8UVSrcQvMY|||34||380|D|00|
 ra_acZmmNyk|||26||349|D|80|
 CDbGOQqmCUU||Bhalobashle Kadte Hoy|33||319|D|00|
 xoKbhYenKxg|নাচো|NACHO|48||326|D|00|
-IIswm5ms6FE||Selfie|49||286|D|00|
 yxz4FQCtXgA|জ্বালা জ্বালা|JALA JALA|67||207|D|10|
 Nz_kquFoFDE|মীনা||68||130|D|10|
 sqJ2QhjBQaw||Long Distance Love|58||286|D|10|
@@ -268,16 +216,11 @@ JQTEaqKJivM|সঙ্গী|Shongi|75||534|K|80|
 syLSbO5CQHk||Janla|85||394|K|00|
 iR1cRH3EEVo||Mrigonabhi|87||299|K|10|
 gyHwyHijp24||Sorbonash|84||381|K|00|
-5XzSQxtd70Y|কাঁচের জানলা|Kancher Janla|71|0|259|D|10|
-nuXFBa6ZSaU|ঘুম পাড়ানি বন্ধু|Ghum Parani Bondhu||0|309|D|10|
-RPOrgwGde40|ভালোবাসো বলেই|Valobasho Bolei|50|1|378|D|00|
 24GngnukIFY|কে তুমি|Ke Tumi|55|0|293|D|00|
 Q9o183pnOs8|প্রিয়তমা|Priyotoma|51|2|372|D|00|
 r-6hFGEEMko|আমি বড় একা|Atik Hasan|76|1|3215|K|80|
-okjWEVarG1c|নুপুর ২|Nupur 2|36|0|330|D|00|
 IUQDR4C6QUY|জন্ম আমার ধন্য হলো|Jonmo Amar Dhonno Holo|17|1|373|D|80|
 rRnNwNUARDI|কেউ প্রেম করে|Keu Prem Kore|52|1|315|D|00|
-tNYs40KzY5I|তুইতো আমার সব|Tuito Amar Sob|69|1|275|D|10|
 4QfugCvNUHc|ও ডাক্তার|O Daktar|15|1|291|D|80|
 ivo9g13NoMc|এই বুকেতে কষ্ট আছে|Ei Bukete Kosto|9|7|271|D|80|c
 LGuX8XS1hSk|কদম আলী|Kodom Ali|56|1|245|D|00|
@@ -296,14 +239,11 @@ tXeQfr1lmbU|বাড়ির পাশে মধুমতি|Modhumoti|57|3|20
 9DrfCIloEVQ|মাটির দেহ|Matir Deho|31|2|3561|D|80|
 MbM_2QQh6pg|ওরে ও দুষ্ট পানি|Ore O Dushto Pani|18|7|289|D|80|c
 dK-wkO-UoNI|আগুন শুধু জ্বালায় পোড়ায়|Ful Diona Kobore||3|248|D|10|
-PPGFmsiI5w4|এক জীবন ২|Ek Jibon 2||4|319|D|10|
 X_ctDbVknLk||Icche Kore|70|5|216|D|10|
-OgAeDSShyF4|প্রেমের পোকা|Premer Poka|54|5|215|D|00|
 u6KBpmTyT_k|চাঁদের খোপা|Chader Khopa||5|356|D|10|
 SW7cuO4GQoc|ভুলিয়া না যাইও|Bhuliya Na Jaiyo||6|346|D|10|
 MO2RQe2Mfws|আমার হৃদয় একটা আয়না|Amar Hridoy Ekta Ayna||7|304|D|80|c
 1g_i6sY7JQw|বড় ব্যথা এই বুকে|Boro Betha Ei Buke|24|1|4078|D|80|
-LrSOte02B5Y||Aalap|77|9|144|K|80|c
 JRmnnf5nHFk|চোখ বুঝিলেই দুনিয়া আন্ধার|Chokh Bujilei Duniya Andhar|19|7|257|D|80|c
 LxUz3rlV7ss|এই গান|Ei Gaan||8|350|K|00|c
 EFHzD7LcoRU||Mone Rekho Amar E Gaan|89|8|308|K|10|c
@@ -313,11 +253,7 @@ w-c48ouIJ_g||O Piya Re Piya|88|8|279|K|10|c
 oMoKS6OwwAU||Soumitra Ray|82|9|214|K|00|
 YXG0AW4eidI|কালো জলে কুচলা তলে Full Song|Kalo Jole Kuchla Tole|90|10|312|K|10|f
 cVzqGTuG-BY|মন মাঝি রে|Mon Majhi Re||9|384|K|60|
-bQkc9yHHF5k|তোলো ছিন্নবীণা|R.D.Burman|97|9|322|K|60|
-jMcMDKX04xM|অলির কথা শুনে বকুল হাসে||92|9|190|K|60|
-E58YBAUOKXE|ওপারে থাকবো আমি|Opare Thakbo Ami|94|9|227|K|60|
 kvadzdVaTtg|কফি হাউসের সেই আড্ডাটা|Coffee Houser Sei Addata Aaj Aar Nei|93|9|408|K|60|
-3ZKo575FzTc||Romance|96|9|2442|K|60|
 WnQyUOWdWZs||Best of Lopamudra Mitra|81|9|2706|K|80|
 J9y3bHLT_5g||Sabuj Sabuj Gache|95|13|132|K|60|c
 ZCjH6-44tRo|পুরানো সেই দিনের কথা|Purano Sei Diner Kotha||10|202|K|10|r
@@ -334,11 +270,8 @@ t8IAiQL0ZDU|আমি নিঃস্ব হয়ে গেছি|Ami Nissho Ho
 RDG5hkM1JLw||Ei Amake Keno|30|3|261|D|80|
 CqMfh-GMxm4||Alo Phota|53|0|285|D|00|
 CLUL2eO9o9w||Rupkotha|3||398|D|80|
-PF2JHekIQD8|বৈশাখী ম্যাশআপ ২০২৩|Millon Mahmood|8|0|233|D|80|
 LGjdwRCF5wU|আমার ভালবাসা|Amar Bhalobasha|14|2|3622|D|80|
 JZ1CReueASQ||Sumaner Gaan Tomake Chai|73|9|384|K|80|
-2xDMy2s2MuQ||Sei Je Halud Pakhi|83|9|2862|K|00|
-f2aqH6KYng0||Vande Mataram|80|9|509|K|80|
 c08LUevoqIE||Saradin Bristi Bristi Bristi|79|9|245|K|80|
 o4KDFIa7wko|মেঘ বলেছে যাব যাব||0||214|D|80|
 uU-zB0QTqJE||Piyashi Mon|1||283|D|80|
@@ -361,7 +294,6 @@ cMSAwdu0U5A||Shopnoghum|64||275|D|10|
 pbaIh61gWEo|সতেরো পৃষ্ঠা|17 prishtha|59||314|D|10|
 86XiuLtCTFE||Har Kala|65||332|D|10|
 wNh666jHmr8||Tumihina|32||259|D|00|
-HGryfC_Ux7U||Ajo Aki|47||334|D|00|
 Ae1bdatK_co||Bhalobashi Bole Jao|66||247|D|10|
 gwalwFIS4LE|তোর প্রেমেতে অন্ধ|Tor Premetey Andho|34||323|D|00|
 tWpK_mooQ8I|Chowa Ki Jai Barale Hat- ছোঁয়া কি যায় বাড়ালে হাত||26||232|D|80|
@@ -377,10 +309,7 @@ kFINBGs-JMw||Ei Duniya|75||404|K|80|
 t9wCUF6GtL8||Chnadnite Unmaad Ekjon|85||374|K|00|
 8C8ZyYnqOZs||PIKU Sarod Theme|87||105|K|10|
 a9ZCTh7OaTk||Swadhinata|84||232|K|00|
-WimtIPHDySU|কান্না|Kanna|71|0|346|D|10|
-2BjYPFBh4Zc|ভাঙ্গা তরী ছেঁড়া পাল|Bhanga Tori Chera Pal||0|268|D|10|
 M4f8V4kMQac|নাম কি তোমার|Naam Ki Tomar|50|2|283|D|00|
-gK7nKuzmlWU|প্রেমাতাল|Prematal|55|0|275|D|00|
 vTr7Bl9P9ls|সহেনা যাতনা|Sohena Jatona|51|2|267|D|00|
 mjDrghC1Gmc|এ জীবন তোমাকে দিলাম|E Jibon Tomake Dilam|76|7|384|K|80|c
 gYV1Xvwr0lg|ধোঁয়া|Dhoa|36|6|279|D|00|
@@ -388,7 +317,6 @@ nXMclrMv9qQ|কেউতো জানেনা|Keuto Janena|17|7|251|D|80|c
 FXzkZxiscgM|নিঃশ্বাস আমার তুমি|Nisshash Amar Tumi|52|7|272|D|00|c
 UIyRzMvn5Cs|মিছে মায়ার শহরে|Miche Mayar Shohore|69|1|315|D|10|
 N_pWIzT6E0I|ভিটা নাইরে মাটি নাইরে|Vita Naire Mati Naire|15|7|311|D|80|c
-1keDd4x9DAk|নামাজ হইলো না|Namaz Hoilona|9|0|355|D|80|
 anGAzbCJOCU|বন্ধু আমার পানের দোকানদার|Bondhu Amar Paner Dokandar|56|1|259|D|00|
 C2oqFUjxsJ4|বংশি বাজায় কে|Bongshi Bajay Ke|21|2|221|D|80|
 A0KUX1W2-Y8|মনে কর পৃথিবীতে|Mone Koro Prithibite||1|258|D||
@@ -404,10 +332,7 @@ b0SBKtfwGFg|অপরুপে|Oporupe|46|2|292|D|00|
 QZKS3T351Kc|অল্পনা বয়সের সখিনা ছেরি|Olpona Boyoshe Sokhina Cheri|57|3|233|D|00|
 AImohLvT58A||Amar Gaye Joto Dukkho Soi|31|3|272|D|80|c
 yY8FFO79YU0|জ্বালাইয়া প্রেমের বাত্তি|Jalaiya Premer Batti|18|7|332|D|80|c
-7achxB35mPc|আইলারে নয়া দামান|Ailare Noya Daman||3|219|D|10|
-zKOF-qc2EOw|নাম্বার ওয়ান শাকিব খান|Number One Shakib Khan||4|9056|D|10|c
 a--Q2w68Kzc|আমার ফুল তুমি|Amar Ful Tumi|54|5|300|D|00|
-jTlt7udTjXA|যদি আমি না থাকি|Jodi Ami Na Thaki||5|273|D|10|
 h7TETlFakN0|চাঁদ বদনে|Chaad Bodone||6|241|D|10|
 2ik9v-sFX5c|তুমি হবে বউগো|Tumi Hobe Bougo||7|347|D|80|c
 chGe7dJlpMs|যে ভুল করেছি আমি|Je Vul Korechi Ami|24|1|3453|D|80|
@@ -420,11 +345,7 @@ X9QejTqoI5w||Parbona Ami Charte Toke|88|8|328|K|10|c
 cKXlgusLPmk|সরি|Michael|91|10|195|K|10|
 d-zCnLNhktI||Bhador Ashin Mase|82|9|252|K|00|
 cQemBjckfYA||Tumi Jake Bhalobasho|90|10|305|K|10|
-KNVCJt4FkhU|মনে পড়ে রুবি রায়|Mone Pore Ruby Roy||9|216|K|60|
 3J8jhqwwKHk||Gauriprasanna Mazumder|97|9|215|K|60|
-gYhv6BMwg9I|মুছে যাওয়া দিনগুলি|Muchhe Jaoa Dinguli|92|9|206|K|60|c
-YnvW9WTEdfw|নয়ন সরসী কেন ভরেছে জলে||94|9|223|K|60|
-4QnPnh25mDg|শাওন রাতে যদি|Shaon Raate Jodi|93|9|286|K|60|
 UcAstFF9qqw||Bujhbe Na Keu Bujhbe Na|96|9|301|K|60|c
 yUMJiUYPG_A||Dhadhina Natina|81|9|285|K|80|
 DlKr06Mi0Pk|ফাগুন হাওয়ায় হাওয়ায়|Bhalobashar Bari||10|162|K|10|r
@@ -433,17 +354,14 @@ gPDACXiXKQ8||Pal Tule De||11|253|K|10|
 IMnOVFmVghA|বাংলা লোকসংগীত|Ekdin Pakhi Ure Jabe|102|13|2713|K|60|f
 zLV4ETyKUCU|১৪ টি বাংলা লোকসঙ্গীত|Mon Majhi Re||13|4469|K|60|f
 RxSS1Bzj7yI|মনে পড়ে তোমাকে|Mone Pore Tomake|28|1|3689|D|80|
-RIreqrD2pvo|কাহার মাঝে|Kahaar Maajhe|11|0|287|D|80|
 NACJkKXS3OQ|আসমান জামিন|Asman Jamin|27|1|1742|D|80|
 F-hUQZk2gac|কত যে চোখের জল|Koto Je Chokher Jol|29|1|299|D|80|
 HZ6SdNaLqHw|পুড়ে যাচ্ছি|Pure Jachche|6|1|2880|D|80|
 Umw4r34PSUc|ক্লান্তি আমার|Klanti Amar|30|3|283|D|80|r
 Qh_sxMN9UH8||Obak Bhalobasha|3||440|D|80|
-JcbavZWNtYA|গীতি মিছিল|Geeti Michil|8|0|436|D|80|
 lV5ojhKz3Os||Gaanola|73|9|3221|K|80|
 MYgTWbjFHiU||Hallozen|83|9|394|K|00|
 IWsEjt97T5Y||Chirosakha|80|9|225|K|80|
-HBBXV5y8PT8||Best of Indranil Sen|79|9|2246|K|80|
 sMjuu2Vt5l8|নিঃস্বঙ্গতা|Nisshongota|0||355|D|80|
 tgUY1NQ30zw||Chaad Tara|1||263|D|80|
 eRfigwGPQz0||Kal Shararat|2||330|D|80|
@@ -465,14 +383,10 @@ qP7ygsqn4tI||Bidroho|64||302|D|10|
 4rZwI2doNAs||Ashes- Kemon Acho|59||348|D|10|
 LXV39-s9tHE||Cholo Arekbar Uri|65||284|D|10|
 HYWREG-S-rc||Anmona Mon|32||263|D|00|
-oGSjRk57Ksk||Bhebe Bhebe (Piano Version)|47||257|D|00|
 FZs1llmDDZs||Parbo Na Tomake Charte|66||335|D|10|
-o7p86MpJ58U|জানালার গ্লাস|Janalar Glass|34||296|D|00|
 jyzZ6_TrNzM|ঐ ফাগুন বুঝি চ’লে যায়|OI FAGUN BUJHI CHOLE JAE|26||250|D|80|
 7bAbb7ywuy4||Tumi Kotha Rakhoni- (2002)|33||3368|D|00|
 vkHGs-z83vw|ডিসকো বান্দর|Disco Bandor|48||304|D|00|
-m3N_zUHlLxY||Priyo Jai Jai|49||257|D|00|n
-LOxUChIGqic||Morey Jak|67||256|D|10|
 ZpM26z39WvA||Joy Hobei Hobe|68||377|D|10|
 O8yq399dsyk||Deora|58||228|D|10|
 u4wCURhCXNE||Ajaana UDonto bostu ba Aw-Oo-Baw (1978)|72||386|K|80|
@@ -481,10 +395,7 @@ m7QpplD4Ayg||Bondhu Bikash|75||426|K|80|
 6ITbdif6nVQ||Stobdho Jibon|85||385|K|00|
 Y-ZrNtozZFc||July|87||333|K|10|
 v57V5uirxmY||Elo Re Elo Re Holi|84||331|K|00|
-Q8eoeJaISYs|অতীত|Otit|71|0|256|D|10|
-vJex2uKGt7w|বন্ধুরে তোর বুকের ভেতর|Bondhure Tor Buker Vitor||0|331|D|10|
 sXHtt8TucyI|দলিল|Dolil|50|2|290|D|00|
-2xzQPHMw2YQ|ঈর্ষা|Irsha|55|0|314|D|00|
 vy4r6kuphkE|মনের একলা ঘরে|Moner Ekla Ghore|51|2|287|D|00|
 hj2mQUAyN0c|এ জীবন কেন এত রং বদলায়|E Jibon Keno Ato Rang Bodlay|76|7|277|K|80|c
 qKT994rSMKU|লোকে বলে|Loke Boley|36|8|195|D|00|c
@@ -499,7 +410,6 @@ GttjJKxzOW8|কোনবা পথে নিতাইগঞ্জে যাই|D
 LNpzCSGy5_s|ভুল সবই ভুল|Vul Sobi Vul|16|2|335|D|80|
 ySXALEPyNls|কি যে যন্ত্রনা আমার বুকে|Ki Je Jontrona Amar Buke|7|1|3161|D|80|
 -jr-QTSe_tQ|তোমাকে ছেড়ে আমি|Tomake Chere Ami|22|7|254|D|80|c
-ceZnk8pklFw|মা থাকে ঐ পারে|Maa Thake Oi Pare|13|0|353|D|80|
 q3QseiEtytQ|মায়ের একধার দুধের দাম|Mayer Ekdhar Dudher Dam|20|7|284|D|80|c
 6Ovb4pbPu24|বিদায়|Biday|10|1|310|D|80|
 qYwD5pOxEmk|ভালোবাসা বহুরূপী|Bhalobasha Bohurupi|23|1|252|D|80|
@@ -507,11 +417,7 @@ fcGv-CSIJE8|একটা ছিল সোনার কন্যা|Ekta Chilo So
 35Dq_-HBkho|এলো বৈশাখ|Julee|46|2|251|D|00|
 kLzlWZu0KsQ|হীরামন পাখি|Hiramon Pakhi|57|5|262|D|00|
 SVOdt7IDoPw||Ogo Vabi Jan|31|3|174|D|80|c
-XPE4n9-GNuI||Akash Ke Proshno Koro|18|0|302|D|80|
 a3RQ0WRdtyQ||Nai Kichu Ar||3|228|D|10|
-kgDip8Fmfy8|না বলা কথা|Na Bola Kotha||4|303|D|10|
-GxqAMS9KjVY|তোমার নামে|Tomar Naame|54|5|273|D|00|
--SGxozq6vqU|কোন দুঃখ নাইরে বন্ধু|Kono Dukkho Naire Bondhu||5|340|D|10|
 DS1fazSjvgg||Poran Pakhi||6|246|D|10|
 -DSzTb3NfTc|কি ছিলে আমার|Ki Chile Amar||7|299|D|80|c
 IPNbOXQOoyc|কলঙ্কের মানচিত্র||24|1|276|D|80|
@@ -525,11 +431,7 @@ e3QHl98WJG4|ফিরিয়ে দিও না গো রাই|Phiriye Dio 
 QokvUcpFjXA||Surojit Chatterjee, Sanjoy|82|9|220|K|00|
 -o4U-jxT9fg|তুমি যাকে ভালোবাসো|Tumi Jake Bhalobasho (Female)|90|10|306|K|10|
 3bC2suUlS3w|বসন্ত বহিলো|Ankita Bhattacharya||9|216|K|60|
-feYZ47AmYL8|আছে গৌর নিতাই নদীয়াতে|Achhe Gour Nitai Nadiate|97|9|292|K|60|
-rq83KNByIEU|আমায় প্রশ্ন করে নীল ধ্রুবতারা||92|9|206|K|60|
-oPbE5UHDqJo|কিছু কথা ছিল চোখে|Kichhu Katha Chhilo Chokhe|94|9|338|K|60|
 QZGte8vy9vQ||Tui Ki Amar Putul Putul|93|9|362|K|60|
-jiyvv8DW-tg||Ami Je Ke Tomar|96|9|341|K|60|c
 5xBtJLX1uYE||Aay Ke Jabi Aay|81|9|243|K|80|
 JrcqCpFjE7Q|আজ বাজে মন মাঝে|Durga Sohay||10|217|K|10|
 mB5AKzmBl1Q||Milon Hobe Koto Dine||11|327|K|10|f
@@ -558,7 +460,6 @@ Nfv8hPTaR4k||Dukkho Bilash  -Artcell|37||381|D|00|
 414zcqEnX7c||Bir|41||403|D|00|
 wOVnIBc21vA||Bhenge Felo|42||191|D|00|
 QK4KTb8MeaM|খাজনা|Khajna|44||318|D|00|
-cA8fmhB-v1k||BIBIYA|45||196|D|00|
 4PfqGQ0wWxw||Chena Ochena|60||323|D|10|
 -cSFlt39u_8|সুয়া যাও||61||486|D|10|
 rqAZ3Z9Nbf0||Hyena Express|62||380|D|10|
@@ -567,9 +468,7 @@ xEF1M6WjJVE||Ajker Din|64||292|D|10|
 PoQFP-sb-uQ|উড়ে যাওয়া পাখির চোখে|Urey Jawa Pakhir Chokhe|59||284|D|10|
 x1x54MgStxQ|আবার|Abar|65||315|D|10|
 C7wPB_PHpRo||Brishti Jodi Ar Na Thame Aj|32||303|D|00|
-tdJVyKwUzyg||Lokkhishona (Unplugged Version)|47||265|D|00|
 PXNErcYIw_Q||Mon Golbe Na|66||260|D|10|
-ffrehUCwJVw||SHYAM KALIA|34||292|D|00|
 rx98SdCxlEg||Gaaner shooting a jaa holo|26||247|D|80|
 _x6FuLWQSSk||Bethar Agun|33||313|D|00|
 Zx4of5umwHs||MILA-ognipurush|48||249|D|00|
@@ -583,13 +482,9 @@ i6w1-FWZVbE||ABIRAM|75||421|K|80|
 krTB4Mf7RI8||Gaaner Jonmo|85||461|K|00|
 sUDrOI9hthg||Ekhane Tomar Kotha|87||266|K|10|
 WB4JePCpOGw||Bhari Megh Tobu Brishti Nei|84||166|K|00|
-oa7DFnrkV5I|কার বুকেতে হাসো|Kar Bukete Haso|71|5|292|D|10|
-1HTGhDZE4No|তোর লাগিরে|Tor Lagi Re||0|310|D|10|
 aDowpMcH6VQ|মুঠোয় ভরা স্বপ্ন|Muthoy Bhora Shopno|50|2|281|D|00|
-iss_85SWLYA|প্রেম তুমি|Prem Tumi|55|4|351|D|00|
 c6PkhDu_-HQ|তুমি আমার|Tumi Amar|51|3|327|D|00|
 v_KvGegak6s|এ জীবন তোমাকে দিলাম|E Jibon Tomake|76|7|388|K|80|c
-Wof0oWc6Ng8|আকাশ|Akash|36|0|303|D|00|
 rhEaXq6hqUE|গীতিময় সেইদিন চিরদিন||17|7|264|D|80|c
 -YjJRWFjS4o|যায় দিন যায় একাকী|Jay Din Jay Ekaki|52|7|308|D|00|c
 3NdXYZygETE|আবার|Abar|69|2|271|D|10|
@@ -608,12 +503,7 @@ WHGSGn5w-l4|সর্বনাশী|Shorbonashi|23|1|270|D|80|
 XZCQKJO9fvc|দুলাভাই দুলাভাই|Dulavai Dulavai||2|301|D|10|
 mz2_UkJZ3Cg|হাওয়া দিলে|Haowa Dile|57|5|272|D|00|
 1e3MnmivQtk|সোয়া চাঁন পাখি|Shoya Chan Pakhi|31|3|308|D|80|c
-KSqOYWr3D-w|চাঁদের সাথে আমি দেবোনা|Chander Sathe Ami Debona|18|0|284|D|80|c
 PJUbBzqG2qs|একটা ছিলো সোনার কন্যা|Ekta Chilo Sonar Konna||3|261|D|10|
-XDqNYxQMKJ8|চোখটা থেকে মুখটা|Chokhta Theke Mukhta||4|306|D|10|
-NMM7eyKyZ1M|আমার মনটারে|Amar Montare|54|0|257|D|00|
-Vi-x-6vF1rI|বিধি তুমি বলে দাও|Bidhi Tumi Bole Dao||5|130|D|10|
-5f47oSORx8Q||Konna Re||6|368|D|10|
 eiN6QUB2R9I|ভালোবাসতে গিয়ে আমি|Bhalobaste Giye Ami||7|388|D|80|c
 cA6OxePx_0A|মায়া ভিক্ষা করি|Maya Vikkha Kori|24|1|264|D|80|
 ZPyqgBQE6D0||Melody King Bappi Lahiri|77|9|4541|K|80|
@@ -625,9 +515,7 @@ rN7hG9oBhu8|চোখের জলে|Chokher Jole|86|8|317|K|00|c
 OqQSr9dwhDA|শূন্যে শুরু|Shunye Shuru|91|9|253|K|10|
 g3GSFYaorDw||Chayanika Band Er Gaan|82|9|250|K|00|
 9BCE-VXad7g||Tiring Biring|90|11|210|K|10|
-ZHdhCYzMGuE||Achena Atithi||9|2039|K|60|c
 D0diLyPspDY|ফিরে এলাম দূরে গিয়ে|Phire Elam Dure Giye|97|9|259|K|60|
-_ODEC90bLiU||Weekend Classics Radio Show|92|9|2870|K|60|
 nryrK9xjgU8||Aaj Ei Dintake|94|9|288|K|60|
 vpbqV-wFkA8|বাংলা গান|Abar Habe To Dekha With|93|9|212|K|60|
 q0XM-31W4_U|ওঠো ওঠো সূর্যাই রে|Otho Otho Surjai Re Jhiki Miki Diya|96|13|302|K|60|
@@ -666,9 +554,7 @@ V5RVdKt9-a8||Laal Shobujer Ghran|64||303|D|10|
 2Vh1D3_NcQM|ছারপোকা|Charpoka|59||250|D|10|
 ZgKWJ3BH0b4||Odbhuture Tumi|65||359|D|10|
 rMn8czTnakY||Tumi Je Amar Thikana (Reprise Version)|32||274|D|00|
-dH1J5-zi8is||Hridoy Khan feat Sami|47||357|D|00|
 Pu--qQBsnOg||Sokhi Mon Bujhla Na|66||212|D|10|
-D3Yom39agt8||Agun lagaiya dilo koney|34||242|D|00|
 xO4Xd2YBJoo|তুমি চোখ রেখেছ বলে|TUMI CHOKH REKHECHO BOLE|26||222|D|80|
 MmA2VN9fKfs||Tumie Shukhi How- (2002)|33||3459|D|00|
 D9RWv6tg26I||MILA-shuknopatar nupur|48||302|D|00|
@@ -683,15 +569,12 @@ J-HXSS6h74I||Aami Tomaay Bhalobashi|85||330|K|00|
 243yZyQN75Y|জীবন মরণের সীমানা ছাড়ায়ে|Jibono Moroner|87||257|K|10|r
 I4VgKoqce30||TE AMO MESSI (LOVE YOU MESSI )|84||166|K|00|
 cZMcBlTPKTs|বেঈমান ২|Beiman 2|71|5|287|D|10|
-mXwpEwqc4pg|মাটি হবোরে|Mati Hobore||0|320|D|10|
 PWNe4cmi_L8|মনের অজান্তে|Moner Ojante|50|2|277|D|00|
-m4aOh6Or6dQ|ভালো আছি|Bhalo Achi|55|5|284|D|00|
 _vPw8L3nz3E||Ek Jibon|51|3|281|D|00|
 GRpSzshYblY|তোমরা আসবে তো|Tomra Asbe To|76|9|326|K|80|
 i63sRUmgYBA||Tumi Ki Shara Dibe|36|0|231|D|00|
 SdeTRV5OcIg|হায়রে কপাল মন্দ|Hayre Kopal Mondo|17|7|219|D|80|c
 4_7GHZkDxPs|একাকী যখন|Ekaki Jokon|52|1|270|D|00|
-ZsZ5aKVSQas||Amito Emoni|69|2|324|D|10|
 UZCsP2uhmdw|চন্দনা গো|Chandana Go|15|0|245|D|80|
 V6F261emiOg||Full Audio Album|9|1|3150|D|80|
 4_yxQdMrMoM|রঙ্গিন সিনেমা|Rongin Cinema|56|1|238|D|00|c
@@ -708,7 +591,6 @@ e22y48EzUZg|মনটা আমার|Monta Amar||2|330|D|10|
 OhAfkfYgckc|তুমি থাকো আসমানে|TUMI THAKO ASMANE|57|5|209|D|00|
 a6lD5lplZBA||Eker Sathe Ek Mile Je|31|3|239|D|80|c
 4uM9BTDjqcI||Sona Bou||3|217|D|10|
-IhnqEwFSJRg|বউ এনে দে|Bou Ene De||4|208|D|10|
 L7MkslkOjkQ|এতো ব্যাথা এই বুকে|Eto Betha Ei Buke||5|328|D|10|
 B1VAh7KyDv8||Boshonto Batashe X Shona Bonde||6|256|D|10|
 Y6ETPBkhlUE|পাখিরে ও পাখিরে|Pakhire O Pakhire||7|307|D|80|c
@@ -723,19 +605,15 @@ u_4BBFxp7Rs|আমি তোমার কাছে|Aami Tomar Kache|88|8|244|K|1
 C-WfUeBuCL8|এমন মানব জনম|Emon Manab Jaman|82|9|257|K|00|f
 V5BI5tD2RzE||Jago Re Bagha|90|11|165|K|10|
 0Ic-twQDcl0|জেতে জেতে পথ হোলো|Jete Jete Pathe Holo||9|210|K|60|
-ALFZmExv2GE|বন্ধ মনের দুয়ার দিয়েছি খুলে|Bandha Moner Duar Diyechhi|97|9|234|K|60|
 inkJA588Qzk|গাঁয়ের বধূ|Jiban Jatrar Gaan|92|9|913|K|60|
-GTVjdFUJJmY|আমার স্বপ্ন তুমি|Amar Swapna Tumi Ogo|94|9|254|K|60|
 eVkpvpX4V1s||Jakhan Keu Amake Pagol Bale|93|9|419|K|60|
 o0Ppy7r4N5U|হাজার তারার আলোয় ভরা|Hajar Tarar Aloy Bhora|96|13|276|K|60|c
 c2w9EPqgaPU||Bangla Amar Sorshe|81|9|254|K|80|
 1ypff5sFS_E|শ্রাবনের ধারার মতো|Sraboner Dhara Moto||10|288|K|10|r
 VKa3-xB4XT4||Hobe Re Hoichoi l Hoichoi Unlimited l Dev & Koushani||11|191|K|10|
-hSKgMrd1eLU|যে দেশে|Je Deshe||12|263|K|00|c
 FKnFtBdGDrQ||Bidhi Go Aamar|102|13|245|K|60|f
 eH4HtCgPR40||Manush Haiya Janma Lobhiya||13|2245|K|60|f
 0_qW_YaKXkg||Sei Tumi Sei Ami|28|0|293|D|80|
-WhHxquEqi94||March 29 Band|11|0|1818|D|80|
 GPh25DaSNBk|অন্তরে তুমি|Ontore Tumi|29|1|320|D|80|
 03_FEe8G8dY|জীবনে কিছু পাবো না|Jibone Kichu Pabo Na|6|1|177|D|80|
 cbfPDLhncng||Tomar Ektu Chowa Ektu Ador|30|0|352|D|80|
@@ -763,9 +641,7 @@ oaMCUk4_PjA||Mohashoshan|62||342|D|10|
 IGB_djYIGHE|এমন চেনা|Amon Chena|59||409|D|10|
 -_vGabVB_sk|শহরে নতুন গান||65||281|D|10|
 BW1jhbyXrWY||Harale Kothay|32||372|D|00|
-2DjxoneFIqA||Hridoy Khan feat. Doyeeta|47||271|D|00|
 7agCSHxA3sM||Bangla|66||233|D|10|
-3hn_Phd261g||Tumi Nai|34||272|D|00|
 H9HOwRIpE3o||Meghbondi Chokh bt Samina Chowdhury|26||308|D|80|
 gZUCyVsjtDk||Ekaki Govir Rate|33||334|D|00|
 tsVF9In7zBc||MILA-brishty nache|48||283|D|00|
@@ -779,16 +655,11 @@ yHox30XoHL0||Je Jaar Moto|75||285|K|80|
 s_O-ODVwHPY||Ugrobaader Guptoboi|85||326|K|00|
 4YbXQN4UFLQ||Kopaler Bhanje|87||232|K|10|
 _jsKcIYRE9A||Mombati|84||189|K|00|
-ZvWN2_52vq8|ধোঁকা|Dhoka|71|6|402|D|10|
 rzaG_h0c638|পাগলি রে|Pagli Re||0|421|D|10|
 l_UbGnRvsE0|মনের অজান্তে|Moner Ajante|50|2|272|D|00|
-a1f8EHiA1_U|একটাই তুমি|Ektai Tumi|55|6|329|D|00|
 QXYQ7hFErxQ||Tumi Hina|51|3|400|D|00|c
-m7JTkDgyeX4|তুমি আছো এতো কাছে তাই|Tumi Achho Eto Kachhe Tai|76|9|321|K|80|
-f8r3FZDh3_0||Bisshas|36|0|312|D|00|
 -VmJf-1Kpwo|সব ক'টা জানালা|Shob Ko'ta Janala|17|1|344|D|80|
 1Mg90BmemSk|হও যদি নীল আকাশ|Hou Jodi Nil Akash|52|2|319|D|00|
-qBtvVY_znaY|দেয়ালে দেয়ালে|Deyale Deyale|69|4|298|D|10|
 cVAda04UQ_8|পুরোনো গিটার|Purono Guitar|15|1|281|D|80|
 _N3HOAT5pTs|ছালেকা মালেকা|Saleka Maleka|9|2|251|D|80|
 WPwA8PEf03E|শরয়িতের আইন মারফতের সাধন|Shah Alam Sarkar|56|1|3747|D|00|
@@ -799,39 +670,30 @@ CCpGq5D8Upw|চলে যাও বন্ধু তুমি|Chole Jao Bondhu Tu
 Rfn_2UuZoTg|ও দাদীজান|O Dadijan|22|7|95|D|80|c
 P6cFOCHYqWs|আমার দেহের প্রাণ তুমি|Tapan Chowdhury, Mitali Mukharjee|13|1|282|D|80|
 fnUzeXbBLRk|বন্ধু তুমি আমার|Bondhu Tumi Amar|20|7|304|D|80|c
-Xk6sNqD6uB4|তুমি নেই তাই|Tumi Nei Tai|10|0|267|D|80|
 X31lMG0LrKg|পাশাপাশি|Pasha Pashi|23|1|237|D|80|
 j7sC5RTTRSQ|আমার অন্তরায়|Amar Ontoray||2|288|D|10|
 0OmcODy4KyI|আমি তোর আশাতে|Ami Tor Ashate|57|5|205|D|00|
 MUHpdYNus1I|আমার গায়ে যত দুঃখ|Amar Gaye Joto Dukkho|31|2|435|D|80|
 W5ilJJuipQM||Chokher Poloke||3|260|D|10|
-5LqX2I2HEUY|দুঃখ বলি|Dukkho Boli||4|326|D|10|
-QRoBym646DE|খাঁচার ভিতর অচিন পাখি|OYSHEE||5|260|D|10|f
 fOohAfzFftA|আয় সজনী|Aay Sojoni||6|234|D|10|
 _L6oyUdbnX0|কি ছিলে আমার বলনা তুমি|Ki Chile Amar Bolona Tumi||7|322|D|80|c
 lejXitwENlg|অল্প দামে স্বপ্ন বিক্রি করি|Olpo Dame Shopno Bikri Kori|24|1|252|D|80|
 Lj6-4LMbEb4|ড্যান্স উইথ বাপ্পী লাহিড়ী|Dance With Bappi Lahiri|77|9|2592|K|80|
-7DJbgLNbRB8||Prithibi Sakkhi Rekhe|19|0|308|D|80|
 7CfU6PKwwrQ|পিয়া রে পিয়া রে|Piya Re Piya Re||8|310|K|00|c
-Iraal5veEVo|ফেরারী মন|Pherari Mon|89|9|411|K|10|c
 abTOnqzkkOM||Pirit Korish Na|86|8|248|K|00|c
 6rOCiszTz-I||Egiye de|88|8|260|K|10|c
 -rPIB44fyjc||Amar Shokol Rosher Dhara|91|13|218|K|10|r
 qePelKYTsms||Dekhte Dekhte|82|9|2663|K|00|
 G951Z8AokqU|ডাকাত পড়েছে|Dakat Poreche|90|9|157|K|10|
 eBpnMYqk2S8||Muchhe Jaoa Dinguli||9|298|K|60|
-dSLzQNXh8HE|কোন সে আলোর স্বপ্ন নিয়ে|Kon Se Alor Swapna Niye|97|9|217|K|60|
 n1oTqAH5-uk|জাগো রাই কমলিনী|Jago Rai Kamalini|92|9|198|K|60|
-tfLPSTQPa8k|আশা ছিল ভালোবাসা ছিল||94|9|279|K|60|
 zHbavhfvRAI||Purono Gaan|93|3|359|K|60|
 blupFX_7Ygc|হতাম যদি তোতা পাখি|Hotam Jodi Tota Pakhi|96|13|262|K|60|
-0O2jq3xY-NA||Top 50 Modern Songs Of Lopamudra Mitra|81|9|12822|K|80|
 opkPO56PUm4|সজনী সজনী|Rabindra Sangeet||10|257|K|10|r
 yfbt0cOHXfc||Sujon Majhi Re||11|181|K|10|
 NeDupiTNya4||Amader Katha Shudhu Mone Rekho||12|340|K|00|c
 -XZqddLhMkM||Top 10 Songs of Gostho Gopal Das|102|13|2125|K|60|f
 OKBQ20BGgp4||Top 10 Rabindra Sangeet||13|2039|K|60|r
-HTd2fOm9s78|তুমি কে গো মোনালিসা|Tumi Ke Go Monalisha|28|0|251|D|80|
 i9Fq2i4Jgko|উড়ালী বাতাস|Urali Batash|11|1|845|D|80|
 T9AwE9T4uRo|তোমাকে দেখলে|Tomake Dekhle|29|1|287|D|80|
 GxknWFarz4E|নীল নয়না|Nil Noyona|6|2|215|D|80|
@@ -842,8 +704,6 @@ IjQgea_law0||Achhe Dukkho Achhe Mrityu|80|9|235|K|80|r
 OAPsT6gV0dg||Souls Unplugged Part One|0||1252|D|80|
 PwDKZ8dqNhY||Jala Jala|1||308|D|80|
 ldjky20flYE||Azad|2||336|D|80|
-G--IMy5K6nM||Premer Baul|4|0|344|D|80|f
-Hmx8hR5jHsw|আসবার কালে আসলাম একা|Asbar Kale Aslam Eka|5|0|303|D|80|
 7Vxfme_b2UE|বিচ্ছু|BICHCHU|43||288|D|00|
 HUMe2M6XLqo||Priyotoma|38||394|D|00|
 ZQUeuzGROTA||Like a Stone|39||279|D|00|
@@ -851,7 +711,6 @@ I6YZkCH0sC0||Chilekothar Sepai  -Artcell|37||289|D|00|
 gHn77iBx_Z0||Ghour|41||330|D|00|
 2DNmno29ibc|আর্বোভাইরাস|PROLAAP|42||214|D|00|
 w2D4OTkhvtA||Khalash (Maati Geeti)|44||183|D|00|
-cVJu3p08Rr0||BEHULA UNPLUGGED @ YAMAHA STUDIO|45||228|D|00|
 w6IIxsIFoEQ||Akash Meghe Dhaka|60||342|D|10|
 M1vH_lrgHXs|01. পাতার গান|Otol jOler gaan)|61||318|D|10|
 WUY25vCXrpU||Amar Naam Oshukh|62||400|D|10|
@@ -859,9 +718,6 @@ Nleb6eWDwrI||Bhebe Nio Achi|64||242|D|10|
 lMml8SOr19E||Bhindeshi Tara Covered|59||326|D|10|
 lwDICNiVgbE||Ondho Jibon|65||359|D|10|
 tfvdxSXleos||Bhabini Kokhono|32||304|D|00|
-V0HTD-230L0||Abegi Ay Mon|47||226|D|00|
-c24l4RaEVFk||KHAIRIYAT|66||294|D|10|
-HfW-LJ37H4M||Kare Dekhabo|34||292|D|00|
 6iHqfPHWmYU||Samina Chowdhury ''Boishakh Dey Haak'' 2016|26||185|D|80|
 n2M7La1fhjw||Aktai Proshno Amar|33||304|D|00|
 EnYgawVW3wA||MILA- ICC Cricket World Cup|48||357|D|00|
@@ -875,7 +731,6 @@ qI9qJ7fugTw||Ishwar|75||112|K|80|
 SzDISjdbaeo||Aami Tomaay Bhalobashi 2|85||386|K|00|
 DZ4vtREGfSU||Ektai Porichoy|87||276|K|10|
 DxJirDx6Z28||Urte Dilam Toke|84||269|K|00|
-vuNGR9jJspE|ভীতর কান্দে|Vitor Kande||0|288|D|10|
 hi-4Dxq4htQ|বিশ্বাস|Biswas|50|2|413|D|00|
 NrYuH5bp1xY||Cholona Harai|55|6|260|D|00|
 L6htfu4sIKQ||Arfin Rumey, Shahid , Kazi Shovo & Ayoub|51|3|240|D|00|
@@ -884,13 +739,10 @@ GIDD7O3386U||Srabon|36|0|281|D|00|
 mp1FahtU-NQ|একটি বাংলাদেশ||17|1|194|D|80|
 D_SSWh-J-s0|এক চিলতে আকাশ|Ek Chilte Akash|52|2|356|D|00|
 UcsoejxOJ9w|নেই|NEI|69|5|291|D|10|
-qVGc-ATtO-k|মা|Maa|15|0|309|D|80|
 GevMM8uo3n8|এতিম|Etim|9|1|313|D|80|
 b8qCoaHtJ1E||Bondhu Amar Premer Jadukor|56|1|3141|D|00|
 gL6Eusd00s0|বান্ধিলে মন|Bandhile Mon|21|1|3247|D|80|
-4TcnVbA4lnk|আমি যাচ্ছি বাবা|Ami Jacchi Baba||1|302|D|10|
 Z0VBxhbIVTQ|আমার বুকের মধ্যেখানে|Amar Buker Moddhekhane|16|2|213|D|80|
-7PzcWYGPrT4|Maiya, মাইয়া|Aarshee Poribar|7|0|256|D|80|
 cEOCGRW6SNs|আমার ভালোবাসার|Amar Bhalobashar|22|7|269|D|80|c
 qMJ8_IBCEXY|বেদনার বালুচরে|Bedonar Baluchore|13|1|306|D|80|
 tnKAIbVGuO8|কাল সারারাত|Kal Sara Rat|20|1|254|D|80|
@@ -901,8 +753,6 @@ pt-F-LvSAd4|রঙ্গীলা কইতর|Rongila Koitor|57|1|2633|D|00|
 xSCqaNio52I||Ami Ekta Jinda Lash|31|2|253|D|80|
 pALj90J-X3g||Baazi||3|371|D|10|
 GtsNidUFOFk|কত ভালোবাসি তোরে|Koto Valobashi Tore||4|278|D|10|
-oghhV9rFUg0||Rekho Tomar Kore||5|271|D|10|
-Ildkwx8vnPI|মেঘ|Megh||6|315|D|10|
 os21XAqXr-Y|ছুঁইয়োনা ছুঁইয়োনা|Chuiyona Chuiyona||7|232|D|80|c
 dpsvgvoFM4g|ফিরতে তোমায় সাধবো না আর|Firte Tomay Sadbona Ar|24|1|265|D|80|
 tpD7YL8tOfY|নতুন বাংলা গান|Nilanjana|77|9|1453|K|80|
@@ -910,13 +760,11 @@ PUZzMer5quc||Jar Chobi Ei Mon Eke Jai||8|286|K|00|c
 N0b7f6Rv9bA||The Bong Connection|89|9|321|K|10|
 Kfvdj8BVHuQ||Rimjhim E Dhara Te|86|8|296|K|00|c
 pnkvJNFDOiI|ওরে মন উদাসী|Ore Mon Udashi|88|8|259|K|10|c
-jWT1TdIb3Fs||Tumi Ashbey Bole|91|9|355|K|10|c
 gPDIX33Atq0||Carvaan Classic Radio Show-Bhoomi Special|82|9|2959|K|00|
 6hNVUYY84Q8|আমার মন মানে না|Amar Mon Mane Na|90|9|149|K|10|r
 wAUCvyDu3pg||Amar Balar Kichhu Chhilo Na||9|222|K|60|
 uBNSBgO-Imw||Ekanta Apan|97|9|368|K|60|
 zI98ba2xwPA|রূপসী দোহাই তোমার|Rupashi Dohai Tomar|92|13|194|K|60|
-HE_iYvv5mL8||Antaraley|94|9|271|K|60|c
 lUDfXk0k30k||Oi Dure Bahu Dure|93|13|195|K|60|c
 n5TI3-ExPQk||Aaj Tabe Ei Tuku Thak|96|13|231|K|60|
 XrM9mGPVQmU||Megher Pore Megh Jomechhe|81|9|2426|K|80|r
@@ -930,7 +778,6 @@ qCg41IqOmVc|প্রথম কবিতা|Prothom Kobita|11|1|3390|D|80|
 qUMm87pv9Fs|বড় সুখে আছো|Boro Sukhe Acho|29|1|280|D|80|
 JDvOTKnLanU|দিদিমা|Didima|6|2|3924|D|80|
 sWCwOgzXeA8||Protikkha|3||329|D|80|
-stCc_GGb-nM||Jagorane Jay Bibhabori|73|9|241|K|80|c
 rK6ExwqUjxQ||Icha Moti|83|9|395|K|00|
 OYY9tlPUbEA||Hriday Basantabone|80|9|97|K|80|
 tX-CrUUKHuo|ও বন্ধু তোকে মিস করছি ভীষণ|Miss Korchi Bhishon|0||335|D|80|
@@ -953,9 +800,6 @@ ns37XzW3rF0||Duburi|62||425|D|10|
 AF_nB-UxY2Q|উড়ে যাওয়া পাখির চোখে|Urey jawa pakhir chokhey|59||275|D|10|
 9Udq6kxOfbw||Anmone 2|65||436|D|10|
 NHj_IoIX208||Tomar Akash|32||245|D|00|
-XItB7zNtNQw||Hok Bodnam|47||289|D|00|
-VtIACDkoZfY||Shahrukh Khan Mashup|66||246|D|10|
-Uv6ypw-3JKQ||Shomudro Shontan|34||247|D|00|
 FtvCMeNciBg||SAMINA CHOWDHURY , ASHIQUZZAMAN TULU PIJU ,NAHID|26||330|D|80|
 FfUquKH536k||Tumi E Mone Rakhoni|33||275|D|00|
 aXjioSz6DYg||MILA-shoraikhana|48||234|D|00|
@@ -969,22 +813,16 @@ aXogmR-nRmw||25 July 2025|75||151|K|80|
 bjYosp_CPZM||Dewali Pee|85||811|K|00|
 W8te2mXc-4E||Modhyobitto Trap|87||216|K|10|
 hZBisyihieU||The Day With You Master|84||521|K|00|
-hEFsnj-G_mo|কলঙ্কি|Kolonki||0|340|D|10|
 ul9yyBbeTRQ|কত ভালবাসি|Koto Bhalobashi|50|2|410|D|00|
-Ae6SS1h7Pl8|তুমিময় লাগে|Tumimoy Lage|55|6|271|D|00|
 i1p4f1Wjngo|তোর প্রেমরই দেওয়ানা|Tor Premeri Dewana|51|3|383|D|00|
 gtpojOKWUOM||Shyama Ma Ki Amar Kalo|76|9|225|K|80|
-667D4DqTLJI|কথা ছিল দেখা হবে|Kotha Chilo Dekha Hobe|36|0|218|D|00|
 TEdCwBfDd7A|কোন কলমে লিখলা|Kon Kolome Likhla|17|7|302|D|80|c
 VfdCf2zmHU4||Vober Hat|52|0|223|D|00|
-xWooVNFIE90|তুমি থাকো কতদূরে|Tumi Thako Kotodure|69|5|336|D|10|
-Rp-lybN8TCA|যেখানে সীমান্ত তোমার|Jekhane Shimanto Tomar|15|0|355|D|80|
 SGdAp_IN4KE||Biday Priyotoma|9|2|219|D|80|
 IkpqMnegYDE|জজ ব্যারিস্টার|Joz Baristar|56|1|279|D|00|
 TcSOSovizKY|আমার গলার হার|Amar Golar Har|21|1|285|D|80|
 xNTd-k5DTX4|বিয়ের প্রস্তাব|Biyer Prostab||1|8315|D||c
 AxkRp3yHiVU|প্রেমের সমাধি ভেঙে|Premer Somadhi Venge|16|7|367|D|80|c
-qtD0srekm_4|বান্দার হাতে|Bandar Haate|7|0|278|D|80|
 WHfR7eYmHJU|থাকতো যদি প্রেমের আদালত|Thakto Jodi|22|7|285|D|80|c
 sPy2aZB7ZJ4|সবাইতো তাজমহলের|Sobaito Tajmoholer|13|1|305|D|80|
 9jBr8mcx_uE|লাখো জনম তোমাকে|Lakho Jonom Tomake|20|7|323|D|80|c
@@ -993,9 +831,7 @@ EMyTJJDSxSg||Ami Jodi Arab Hotam|10|0|319|D|80|
 y5YqhdB2ACI|মিস্ড কল|Missed Call||2|321|D|10|
 1x9O8PeEyLc|সাবান আইন্যা দিলে না|Saban Ainna Dile Na|57|3|182|D|00|c
 XFGjnGlwnsM||Shokhi||3|289|D|10|
-RakXJhCWov0|জনম জনম তোমাকে|Jonom Jonom Tomake||4|342|D|10|
 VOORE8FGZ98||Keno Mon Kande||5|359|D|10|
-8bN5CEjMuIo|ঘুনপোকা|Ghunpoka||6|256|D|10|
 _vF7QvoP0zk|তুমি ছাড়া কাটেনা|Tumi Chara||7|270|D|80|c
 KOVBYBFlmI4|শেষ অনুরোধ|Sesh Onurodh|24|1|3035|D|80|
 glL-sB5h75w||Carvaan Classic Radio Show-Aparesh & Bappi Lahiri Sp|77|9|3523|K|80|
@@ -1003,18 +839,15 @@ glL-sB5h75w||Carvaan Classic Radio Show-Aparesh & Bappi Lahiri Sp|77|9|3523|K|80
 D5SDtHLOXA4|জেগে জেগে|Uraan|89|10|313|K|10|
 c9bx4Q9SgyE|মন|Mon|86|8|213|K|00|c
 DFASwea4vek||Haripada Bandwala|88|8|253|K|10|c
-D4OB6y0BTZo||Paal Chuteche|82|9|2628|K|00|
 om26Jwtc0eE|তব প্রেম সুধারসে|Tabo Premo Sudha Roshe|90|9|126|K|10|r
 JfBzVKO7Sww|শুনছো কি প্রিয়তমা|Sunchoo Kii Tumii Priyotomaa||9|286|K|60|
 QnfsStWYnsE||Maati|97|11|77|K|60|
 wogj8rbe6pg||Salil Chowdhury|92|9|246|K|60|
 ZvpgGrFZZNI|আমার স্বপ্ন যে|Amar Swapno Je|94|13|336|K|60|
-nG638NbfxkA|বাজে গো বীণা||93|9|216|K|60|
 g4DKgJxpZ8U|আজ নয় গুন গুন গুঞ্জন প্রেমে|Aj Noy Gun Gun Gunjan preme|96|13|224|K|60|
 XFwhOFtG0go||E Ghar Takhan|81|9|292|K|80|
 fE_dnNjJ5GQ||Rabindra Sangeet Songs||10|3364|K|10|r
 fYy0kz_GOxc||Dekho Dekho Chaamp||11|162|K|10|
-ovFesNx24Wc|রাত নামে দু'চোখে|RaatNaameyDuChokhe||12|321|K|00|c
 _hEN23xYQVE||Guru Na Bhuji Mui Sondhya Sokale|102|13|202|K|60|f
 nvqca4q19wU|বাংলা লোকসঙ্গীত|Bhawaiya Gaan||13|2755|K|60|f
 ICkEFXSCT4s||Shathkahon|11|0|1840|D|80|
@@ -1044,13 +877,10 @@ Kb03-fnGj4E||Mrittur Bhugol|64||279|D|10|
 Qf-NByGvppY|আমি বদলে যাব|Ami Bodley Jabo|59||321|D|10|
 OKyJf35yiDY||Pyro covered|65||273|D|10|
 Matv5KrB_vc||Mon Bojhena|32||297|D|00|
-kGlTbL86fDo||Premer Shagor|47||274|D|00|
 hZMmbeJ1SI8|মন বুঝলি না|Mon Bujhli Na|66||240|D|10|
-8iv9-NHJrgU||Brishti Pore|34||426|D|00|
 -kTL_-GxgfA||Amay deKona|26||228|D|80|
 Yhw8DuB1yII||Kichu Vul Kichu Smriti- (2008)|33||3530|D|00|
 jZziv5QjvWY||Fele Asha|48||333|D|00|
-vHLciOnXix0|সখি পিয়া|Sokhi Piya|49||220|D|00|f
 _QucXhfPBzc||Shorgohara|67||136|D|10|
 KL5wi_by6Ek|আমার তিনটি দোষ, তিনটি গুন Porshi|Jovan|68||338|D|10|
 xk1Tkq_GUaM||Tati|58||297|D|10|
@@ -1060,22 +890,18 @@ anrq0-4Q41Y||Neel Dutt|75||212|K|80|
 ML8Bd0jt_po||Palao|85||341|K|00|
 8a6V2uzOm2M|পরিচয়|Porichoy|87||214|K|10|
 3dIZrk1diio||Boshundhara|84||484|K|00|
-CSB8DohoFfA|Bebshar Poristhiti, ব্যবসার পরিস্থিতি|Aly Hasan||0|218|D|10|
 zXuoxtO0xD8|চোখের আকাশ|Chokher Akash|50|2|312|D|00|
 JUCiOP1WhG0|শোনো গো দখিন হাওয়া|Shono Go Dakhin Hawa|55|9|320|D|00|
 RTCyfc9D5nk||Ador|51|3|376|D|00|
 IXuu5W3jB9E|আমার সাধ না মিটিল|Amar Sadh Na Mitilo|76|9|286|K|80|
-Y92CMTgMB2Y|খোলা আকাশ|Khola Akash|36|0|257|D|00|
 WHjxDczFh4Q|ঘরের লক্ষ্মী হতে চাই|Ghorer Lokkhi Hote Chai|17|7|288|D|80|c
 V4DKnAicEfg|ভবের হাট বাজার|Bhober Haat Bazar|52|1|273|D|00|
 fOKfmundDh0|হৃদয় বারোতা|Hridoy Barota|69|5|246|D|10|
--O-vmLt9xxY||Ekhon Onek Raat|15|0|338|D|80|
 -Xsn3W6dDhE|যৌতুক|Joutuk|9|1|3373|D|80|
 isb-EZUryKo|ভাব বিরহ বিচ্ছেদ|Vaab Biroho Bicched|56|1|3526|D|00|
 Ak92qB9cp5w|চাঁদের বুকে|Chader Buke|21|1|359|D|80|
 7f3QDzOZVtg|আমি যারে ভালবাসি|F A Sumon||1|352|D|10|
 t33M1Rj83nU|দুটি মনে লেগে গেছে জোড়া|Duti Mone|16|7|320|D|80|c
-xEKGX_8Okhg|মাইয়া|Maiya|7|0|253|D|80|
 -vLjLpb-UWM|একটা জীবন একটাই মন|Riaz, Shabnur & Shakib Khan|22|7|268|D|80|c
 62ZXRJBARwY|কত সহজেই মানুষ বদলায়|Koto Sohojei Manush Bodlay|13|1|298|D|80|
 ostOwmHB-bA|গুরু উপায় বলোনা|Guru Upay Bolona|20|1|320|D|80|
@@ -1084,17 +910,14 @@ cXHrM-loPVA|কষ্টের গান|Koshter Kono Dag|23|1|283|D|80|
 ikJWdqp-MJY|কেমনে কথা দেই|Kemne Kotha Dei||2|341|D|10|
 E2CuygrsEfk|বাজে বংশী|Baje Bongshi|57|3|210|D|00|c
 ZbW1tAWiGHI|বিনোদিনী রাই|BINODINI RAI||3|233|D|10|
-WWfUQsGlxko|চাচ্চু|Chachchu||4|8005|D|10|c
 QABn1kTPprA|মন শহরে|Mon Shohore||5|306|D|10|
 LhtNeesml1o||Shona Bondher Gaye||6|191|D|10|
 S5gcMwh8ayI|ভালোবাসবো বাসবো রে বন্ধু|Bhalobasbo Basbo Re||7|296|D|80|c
 ZfZi6yJ1yLc|বড় ভালোবাসে দুঃখ আমাকে|Boro Valobashe Dukkho Amake|24|1|3472|D|80|
-51-JaB4V-po||Rabindranath Tagore|77|9|189|K|80|r
 7bmXS9Z_71A||Hridpindo||8|255|K|00|c
 GyfaHkxZnlo|তোমাকে ছুঁয়ে দিলাম|Tomake Chuye Dilam|89|10|361|K|10|
 2NgDugvUjZs|পড়লে মনে|Porle Mone|86|8|270|K|00|c
 woIv0NroLRI|গানে গানে|Gaane Gaane|88|9|300|K|10|
-EzDZgDDPmK4||Bojhaai Kora Gaaner Gaari|82|9|1920|K|00|
 DIEwRfm_aUo|পাউটি কুইন|Poutie Queen|90|9|225|K|10|
 a1hA-q0U-l4||Haimanti Sukla||9|237|K|60|
 Sedwlz3Yfgg||Tare Bholano Gelo Na Kichute|97|13|206|K|60|c
@@ -1110,22 +933,18 @@ AE2Q-wPtEZ8||Mon Majhi Re|102|13|5235|K|60|f
 eAR3qPtf4Hs|ভাওয়াইয়া|||13|2604|K|60|f
 T-uIWGlIglU|ক্ষতি|Khoti|11|1|3467|D|80|
 Dzo9VNQxjg4||Dhup Chaya|3||248|D|80|
-jfZ-gD_fRME|তোমাকে অভিবাদন প্রিয়তমা||73|9|275|K|80|
 A1SjSN_mTcs||Carvaan Classic Radio Show|83|9|3004|K|00|
 8WmkRiKzPTc||Sraboner Megh Jhule Aachhe|80|9|312|K|80|
 ug7iKjaKIYU|হাজার বর্ষা রাত|Hazar borsha raat|0||337|D|80|
 PJQCvHi9DAg||Shesh Thikana|1||275|D|80|
 PqaOzjPG_Og|ভণ্ড বাবা||2||268|D|80|
-aGSnw4Orgrc||Ei Jogot Songsare Tumi|4|0|291|D|80|
 i-acdk4CCkE|কোন ফুলে দেবো পূজো|Kon Phoole Debo Pujo|5|2|260|D|80|
 n8ndnRdKY1s||NOY MAASH|43||421|D|00|
 QYH0upXQEXg||Klanto Coffeeshop|38||280|D|00|
 Sw87RXkk6Bo||Vol 4|39|9|2828|D|00|c
-ECh1rS2ipJw|দুঃখ বিলাস|Dukkho Bilash|37|0|402|D|00|
 Tkw7OEf3Z3M||Joyoddhoni|41||386|D|00|
 TC07AGQF9kQ||Mukhosh|42||218|D|00|
 iNeGisoPm5U|||44||236|D|00|
-TWHLqVajlOk||GODHULIR OPARE @ DARAZ UNPLUGGED|45||235|D|00|
 bbgqnB1LpQM||Shohorbondi|60||263|D|10|
 1DC4qKfIoQk|ধন ধান্য পুষ্প ভরা|SUST campus|61||405|D|10|
 5KIiVJfAuDw||Perfumer Fele Deya Botol|62||386|D|10|
@@ -1133,13 +952,10 @@ H5C6wChWa6I||Ghum|64||243|D|10|
 KoHlBpNTSrQ|আমার দিকে তাকিয়ে সে|Amar Dike Takiye Shey|59||382|D|10|
 Q1nWSbu98kM||Anmone|65||270|D|10|
 Jjm3dVWRyS8||Koi Roila Re|32||223|D|00|
-gi4qZwy6pcE||Official Audio|47||326|D|00|
 Dm6gj0zrBVM||O Sundori|66||217|D|10|
-HBfTzUE1TRI||Chokheri Joley|34||390|D|00|
 3njfW3byEQc|নাড়ির বন্ধন|narrir bondhon|26||352|D|80|
 LaXWEg08Ckc|বুক জুড়ে ব্যথার পাহাড়|Buk Jurey Byathar Pahar|33||399|D|00|
 0Vv_UUBRJuA||Melay Jete Aj Monta Chay Re|48||264|D|00|
--UDV1icWv8E|অন্য তুমি|ONNO TUMI|49||256|D|00|
 dZ9DpYLkKSY|টেবিলের গল্প|Table Er Golpo|67||130|D|10|
 _m8utMZJHeY|মনের দুয়ার|Moner Duar|68||241|D|10|c
 aB8Wa_SkX1M||Darale Duaarey|58||376|D|10|
@@ -1149,33 +965,24 @@ aB8Wa_SkX1M||Darale Duaarey|58||376|D|10|
 njRe8HAgT5A||Hridoy Bhangbar Gaan|85||420|K|00|
 GS6Px9yBQ68||Obastob Prem|87||342|K|10|
 tCpdpXgXO2M||DUI DAKAATER GOPPO HOLO SHURU EP 02|84||430|K|00|
-c8RvZWF5syE|রঙ্গিলা রে|Rongila Re||0|271|D|10|
 IcNv-Yo_BjU|হয়তো তুমি|Hoyto Tumi|50|2|324|D|00|
-2IiNT26iNjs|নিশ্চুপ নিরবতা|Nischup Nirobota|55|0|264|D|00|
-TMzV_xuQEmI|রসিক আমার|Roshik Amar|51|4|321|D|00|
 IYgZLnGmTWI||Anu Malik|76|9|368|K|80|
 KCq2VPFqQS8||Swopnodana|36|3|282|D|00|
 whe2Q9nNCcw||Kon Nodite Dub Diya|17|13|175|D|80|f
 -fMga7hEbjE||Bhalobashar Shesh Nai|52|2|2770|D|00|
 rG6MxFSGG24||Kotodin Por|69|5|307|D|10|
 iwfp0QYhwaQ|ভালোবাসার গণতন্ত্র|Bhalobashar Gonotontro|15|1|233|D|80|
-bJ70HXEwkNQ||Sholo Koti Bangali|9|0|268|D|80|
 sHIQVdmxN_s|বিচ্ছেদ জ্বালা|Bicched Jala|56|1|3173|D|00|
 3-29OM4pdr4|ঘুম আসেনা|Ghum Ashe Na|21|1|287|D|80|
 f0UDS0x-Jtg|সানাই বাজনা|Sanai Bajna||1|285|D|10|
 G1jX-J3wSpE|একদিকে পৃথিবী একদিকে তুমি|Ekdike Prithibi|16|7|291|D|80|c
 oVGdY88GWcE|পাহাড়ের চূড়ায়|Paharer Churay|7|1|261|D|80|
-yjA_oLOPg08|এতো ভালোবেসো না আমায়|Eto Bhalobesho Na Amay|22|0|285|D|80|
 GNl7KMyXYGk|চাই না সমবেদনা|Chaina Shomobedona|13|1|322|D|80|
-yYoiKkMX1_c|তুমি ছাড়া আমি|Tumi Chara Ami|20|0|339|D|80|
-Rtg89FuUG2c||Bhalobaso Ar Nai Ba Baso|10|0|320|D|80|
 cLVSHzqqsLY|নীল টিপ|Neel Tip|23|1|294|D|80|
 bWBvnkb2lY0|জানি তুমি ঘুমাতে পারোনি|Jani Tumi Ghumate Paroni||2|317|D|10|
 W6YhAsTGmCA|আমার যমুনার জল|Amar Jomunar Jol|57|3|166|D|00|c
 ukW9_ADVo9E|আসমানী|Asmani||3|7927|D|10|c
 OtqYO6YCm5w|নিশ্বাস আমার তুমি|Nisshash Amar Tumi||4|10442|D|10|c
-X7Q39SehWpA|লাল শাড়ী পরিয়া কন্যা|Lal Shari Poriya Konna||5|267|D|10|
-lhqbhk5tsXg||Bandhi Naire Ghor||6|297|D|10|
 1NLAsijl6NM|কিছু কিছু মানুষের|Kichu Kichu Manusher Jibone||7|266|D|80|c
 KNQYfYu5bNw|এ কেমন জীবন|E Kemon Jibon|24|1|3335|D|80|
 CyG4AzafnUI||Weekend Classic Radio Show|77|9|4351|K|80|
@@ -1185,7 +992,6 @@ v-UNrrpvNU8||Shaheb Bibi Golaam|89|10|168|K|10|
 yapaJV_46mg|অবশেষে|Oboseshe|88|9|266|K|10|
 aOHXisyA1s8||Hay Hay Saat Paake Bandha Poro Na|82|13|195|K|00|
 2ogwxXh8BKs|উলু দে দুগ্গা এলো|Ulu De Dugga Elo|90|9|283|K|10|
-8LnsKGG8KQE||Banasree Sengupta||9|229|K|60|
 Uxdt4zMMQTU|আশা ভোঁসলের কণ্ঠে সেরা বাংলা গান|Evergreen Bengali Songs|97|13|2449|K|60|
 -691bmyDW1c||Se Din Dujane Dulechhinu|92|9|276|K|60|
 yLwheCzwLSw||Jodi Tor Daak Shune Keu|94|13|237|K|60|r
@@ -1194,17 +1000,14 @@ Hprf_5QOpvg||Best Of Lata Mangeshkar|96|13|2194|K|60|
 kYUIa2oeUXI||Lopamudra Mitra Bhalobaste Balo|81|9|284|K|80|
 sL23GHVfKGs|হারানো প্রাপ্তি|Let's Do Romance||10|138|K|10|
 o_k7C5p204I||Pindhare Polasher Bon||11|247|K|10|
-60JmCYonhCM|ষোলো পেরিয়ে গেছি|Sholo Periye Gechhi||12|236|K|00|c
 DFPiC6XtcD8||Aami Jabo Na Rather Melate|102|13|175|K|60|f
 UMtW0RlMjtg||Tulsi Sarkar||13|2655|K|60|f
 L6LmjbsOaJc|অনুভবে|Onubhobe|11|1|3305|D|80|
 2kCgBJs8RmA||Joto Durey|3||358|D|80|
 ij1zM_ivTLo||Ekushe February|73|9|214|K|80|
-Kui-sRDXnUg||Rabindra Sangeet|80|9|2012|K|80|r
 LK9aDjp24TU|দখিনা হওয়া|Dokhina Haoa|0||287|D|80|
 HKSwhJZ-Tbo||Shopno Bhongo|1||325|D|80|
 dlH5vDYr6rg||Rojoni Kate|2||272|D|80|
-9731oZs-tB4||Sagarika|4|0|336|D|80|
 lbUpnzzRPL8|কাঁকন|Kakon|5|2|292|D|80|
 X2ktWUQkVfs|ভোরের অপেক্ষা কণ্ঠ ছাড়া|BHORER OPEKKHA WITHOUT VOCALS|43||294|D|00|
 Iw5Q-uvFsPg||Bhalobasha Megh|38||284|D|00|
@@ -1223,7 +1026,6 @@ ZbMCT1AZxDg||North South University|65||1864|D|10|
 NIDOzzIm7is||Bondhure|32||235|D|00|
 KiSNPkFW-8s||Alingon (Piano Version)|47||263|D|00|
 OwqsgeE--F4|আমি নিঃস্ব হয়ে যাবো|Ami Nissho Hoye Jabo|66||276|D|10|
-0NKbQCgYA8c||Gari choley na|34||281|D|00|
 o1P9Stm__lQ||Khola janalar pashe aka boshe achhiSAMINA CHIWDHURY |26||388|D|80|
 eCOFcdYgb_w||Chuler Jotno Nio|33||177|D|00|
 5uzVDv92xWY||ISHWAR JANEY-MILA|48||287|D|00|
@@ -1240,28 +1042,22 @@ oqB_8t2IsN4||Sarbbonash|84||813|K|00|
 owLBkk9qULI|মন মুনিয়া|Mon Munia||0|324|D|10|
 cx_Egbje3NI|মেঘলা আকাশ|Meghla Akash|50|2|253|D|00|
 FpIIh7mRfcg||Nei|55|0|2906|D|00|
-hrbAQG1OoqY|মন মানে না|Mon Mane Na|51|4|307|D|00|
 VBmomj2DDuI||Rimjhim Rimjhim|76|9|344|K|80|
 f2PfK0m5668||Brishtir Gaan|36|3|266|D|00|
 k9Q0RIo-yAk|তুমি ভিন্ন আমি ভিন্ন|Tumi Vinno Ami Vinno|52|2|291|D|00|
 ak9ZZ2VLlUo||Madventure|69|6|133|D|10|
-luwBP8wkhmE|তুমি বললে আকাশ হব|Tumi Bolle Akash Hobo|15|0|305|D|80|
 nrlOV6mzyk4|স্বাধীনতা তুমি|Shadhinota Tumi|9|1|235|D|80|
 2XK7AKuc9MQ|ভালোবাসার মানুষ যখন ডাকেরে|Valobashar Manush Jokhon Dakere|56|2|267|D|00|
 iUkyTj-rvzk|পাবলিক ডিমান্ড বেবী নাজনীন|Public Demand Baby Naznin|21|1|3299|D|80|
 H5RFWnnH6ks|যে মাটির বুকে|Je Matir Buke||1|371|D||
 5JP0Z1YIqGI|বুক চিন চিন করছে|Buk Chin Chin Korche|16|7|255|D|80|c
 tY9VvM_Cua8|ভুলে গেছি|Bhule Gechi|7|1|204|D|80|
-92o3bnDY7Xc|চিরদিন তুমি যে আমার|Chirodin Tumi Je Amar|22|0|325|D|80|
 3ZsjN6XAi4o|কথা দিয়ে কথা রাখনি|Kotha Diye Kotha Rakhoni|13|1|400|D|80|
 7RanPMFB7MU||Tumi Nai Kichu Nai|20|0|350|D|80|
-AbF3df7cZ2E|তোমার নামে একি নেশা|Tomar Name Eki Nesha|10|0|306|D|80|
 Ewzzu60AAvg|মন পাখিরে|Mon Pakhire|23|1|310|D|80|
 nqwzpGvwFss|দেহ নামের আজব মেশিন|Deho Namer Ajob Machine||2|247|D||
 JYpvAAKKBZE|সুয়া উড়িলো উড়িলো|Shuya Urilo Urilo|57|3|225|D|00|c
 hEQG8QdLPW4||Khoda Amay Kala Banaiche||3|300|D|10|
-l2BooJEP8aM|মিথ্যা শিখালি|Mittha Shikhali||4|343|D|10|
-AbANbq6D3J0||DIL DANCE MARE||5|225|D|10|
 CRHIBZ72nMY|আহা আমি|Aha Ami||6|320|D|10|
 T7iKDHj4INo|এমন একটা দিন নাই|Emon Ekta Din Nai||7|294|D|80|c
 o1wyEGM9Ezw|কেমন ভালোবাসা|Kemon Valobasha|24|1|242|D|80|
@@ -1270,7 +1066,6 @@ bzjkbMpRWAU||Mon Hariye Beghore||8|253|K|00|c
 vURgD2Xi6Zg||Chaiche Mon Onno Chawa|89|10|328|K|10|
 tfZtsob_dwk||Mon Jane|86|8|354|K|00|c
 JiV8MLQjJsw|নাম না জানা পাখি|Naam Na Jana Pakhi|88|10|258|K|10|
-2prZz54mn3k|শোনো গো দখিন হাওয়া|Shono Go Dakhin Hawa||9|207|K|60|
 zMbgcsBtWpo||Best of Asha Bhosle|97|13|2395|K|60|
 QlvdRdjyfoQ||Gauriprasanna Mazumder|92|9|191|K|60|
 ZMTH9o43irU||MOTHER|94|13|1868|K|60|c
@@ -1279,7 +1074,6 @@ zKSZe-eTK5Q||Lata Asha Bangla Gaan|96|13|2098|K|60|
 _LsfR0itxbU||Jao Pakhi|81|9|318|K|80|
 5c7NnPHurXg|পশলা আদর|Poshla Ador||10|275|K|10|
 JpqVBRZpMB0||Snigdhajit Bhowmik||11|251|K|10|
-7rvXdmIuzrw|একটু লজ্জা চোখে|Ektu Lojja Chokhe||12|297|K|00|c
 yW-ZGRM8TiE||Chander Gaye Chand Legeche|102|13|209|K|60|f
 NsbmtMluWws|ভাওয়াইয়া গান|||13|2487|K|60|f
 5aF1CzPLRZs|পুনরুদ্ধার|Punoruddhar|11|1|1459|D|80|
@@ -1289,12 +1083,10 @@ H21d3ct1N8s||Vedbani Binapani|80|9|321|K|80|
 LqcaI7auBKs|এ এমন পরিচয়||0||251|D|80|
 u8VaM-6r3Co||Tumi Nai|1||316|D|80|
 0q5tjWkzbwI||Nijhum Rater Adhare|2||241|D|80|
-actqFI5I_l8|আমার তুই ছাড়া কে|Amar Tui Chara Ke|4|0|320|D|80|
 aSYiaxynB0o|প্রশ্ন|Proshno|5|2|241|D|80|
 hW-70yqvFDg|রাতের শেষ কণ্ঠ ছাড়া|RAATER SHESH WITHOUT VOCALS|43||360|D|00|
 0-YHfciuSJU||Batighor|38||395|D|00|
 Qr0W_v_McZ0||Vol 2|39|9|2988|D|00|c
-2xrYGnQmyZA|প্রতীতি|Protiti|37|0|117|D|00|
 rbIsqj3nJTs||Tritio Jatra|41||256|D|00|
 Xaj3UiTTpGU||Nilam|42||301|D|00|
 GpFo8SXNnjw|হেইও!|Heiyo!|44||180|D|00|
@@ -1306,9 +1098,6 @@ t4vCG08Tb1I||Akashey|64||294|D|10|
 Th1o-lky9BM|আয়না|Ayna|59||257|D|10|
 hSt1qsOlR00||Shikol pora chol|65||249|D|10|
 aeOS3EylJtc||Jhora Pata (Piano Version)|32||240|D|00|
-I0EWxWZRTOU||Abaro|47||192|D|00|
-8xDK7JRs7HI|বেদনা মধুর হয়ে যায়|Bedona Modhur Hoye Jay|66||246|D|10|
-u7PamAuwJwE||Din Bari Jay|34||3007|D|00|
 fGeWVQcrgQ0||Shooting korte giye funny ghotona!|26||250|D|80|
 Yog_y3xiTek||Aay khuku Aay|33||318|D|00|
 s_lo27VTBf4||Mila Live Concert 2023 at Jagannath University Dhaka|48||1408|D|00|
@@ -1322,14 +1111,8 @@ fO_3iIL-Pe4||Dialogue on Biye Fiye Niye|75||233|K|80|
 x1etjW3nK8Q||Aalo|85||320|K|00|
 zuYMPTL0NfE||Bone Jodi Phutlo Kusum|87||243|K|10|r
 eU-FamyG-q8||Dhuke Jabo|84||244|K|00|
-usTDm-ZYOBo|বাজার গরম|Bazar Gorom||0|297|D|10|
 -dTcK2X4bbw|মন|Mon|50|3|287|D|00|
 pK13Kokvj2E|ছিপ নৌকো|Chip Nouko|55|0|304|D|00|
-w-6mVudsnZ4|এতোটা ভালোবাসি|Etota Bhalobashi|51|4|384|D|00|
-poVsIz3Q_pI|প্রিয়তমা মনে রেখো|Priyotama Mone Rekho|76|9|375|K|80|
-J6ycXPgke9Q|শুভ্র তুষার|Shuvro Tushar|36|0|286|D|00|
-7yWVuH0KGPk|রং পেন্সিল|Rong Pencil|69|6|271|D|10|
-6iBlseVa66Q|তুমি রোজ বিকেলে|Tumi Roj Bikele|15|0|247|D|80|
 KhY_JOCryKM|ঘড়ির কাঁটা|Ghorir Kata|9|1|3270|D|80|
 4FzcAuF7MY4|বন্ধুরে তুই প্রথম তুই শেষ|Bondhure Tui Prothom Tui Shesh|56|2|226|D|00|
 bgOPTtVFuBw|মাগো ভাবনা কেন|Maago Bhabna Keno|21|1|242|D|80|
@@ -1337,14 +1120,12 @@ xIDGAgZrGvo|মাধবী কি ছিলো ভুল|Madhobi Ki Chilo Vul||
 MiuV0_NStAA|আমায় দুনিয়া থেকে|Amay Duniya Theke|16|7|339|D|80|c
 H30TSkU-rmQ|সাতকাহন|Shaat Kahon|7|1|286|D|80|
 HMzGqXH-X70|আকাশের বুকে যদি|Akasher Buke Jodi|13|1|261|D|80|
-LmWJz6RQUnc|মনে রেখ পৃথিবী|Mone Rekho Prithibi|20|0|297|D|80|
 s3rI_gfAkhk||Tri Bhuboner Prio Mohammad|10|0|329|D|80|
 6KYksfKRoXE|অন্তর থেকে বলছি|Ontor Theke Bolchi|23|1|265|D|80|
 CKnWJjqoLco|শোনগো সুন্দরী|Tipu||2|262|D|10|
 DT3lteDsZMk||Amar Vetorta||3|331|D|10|
 fehD1B-MaCo|সখী ভালোবাসা কারে কয়|Sokhi Valobasha Kare Koy (Returns)||4|453|D|10|
 wVQwvzgg3_Q|ওরে মন|Dohon- Ore Mon||5|230|D|10|
-YttNX70xFDM|মনের দুঃখ|Moner Dukkho||6|410|D|10|
 DgJy2dG8sQY|তুমি আমার মনের মানুষ|Tumi Amar Moner Manush||7|311|D|80|c
 bD7a6Sd8eRk|আমি দুখেরই আগুনে|Ami Dukheri Agune|24|1|304|D|80|
 BpZl6_pPXA4||Gauriprasanna Mazumder|77|9|212|K|80|
@@ -1367,16 +1148,13 @@ Wv_seNIUIwA|বাংলার লোকগীতি|Best of Rathindranath Roy||
 NwVITCfG9dU|কথা মনে রাখবে|Kotha Mone Rakhbe|11|1|2111|D|80|
 vIfMRNS_wwc||Jaat Gelo|3||294|D|80|
 P3CKR0ERO5I||Hathaat Rastay|73|9|288|K|80|
-iLGmOh1mS6E||Shuno Sakhi|80|9|312|K|80|c
 4fkkImlJ05A||Bondho Hoye Geche|0||260|D|80|
 XDLnFFtFknk||Miles Phiriye Dao live at ETV|1||281|D|80|
 ZGibwRHsCvU||Maajhraate Chad|2||541|D|80|
-Ar5wakDmzq4||Jodi Theme Jay|4|0|368|D|80|
 fYp7XQWCCzU|ঈশানে জবর মেঘ|Eshane Jobor Megh|5|2|244|D|80|
 vTRxaUI-j9c|ভোরের অপেক্ষা ড্রামস ছাড়া|BHORER OPEKKHA WITHOUT DRUMS|43||295|D|00|
 8OpMq5tnIzs||Shironamhin l Cafeteria Periye l|38||299|D|00|
 9OB1vQnQLWY||Ei Path Jodi Na|39|9|2920|D|00|c
-2-HOiPv9LzA|বাক্স বন্দি|Baksho Bondi|37|0|417|D|00|
 YGxPWz1IM8k||Konodin|41||261|D|00|
 USC6Lf3yMvQ||INDRIYO|42||300|D|00|
 UdnEqQYFG4w|আমি বোকা|Ami Boka|44||280|D|00|
@@ -1385,12 +1163,9 @@ WWm6Qpju34g||Aluminium Er Dana|60||260|D|10|
 P2cGtgIWyFk|বাংলার মুখ|Noyon Joler Gaan|61||417|D|10|
 1ZEDsKAK7_0||Shomokal Kirton|62||365|D|10|
 vA_2kdxd4hg||Mishe Jay Maa|64||283|D|10|
-hArBLglfLGI|হীন|Hin|59||313|D|10|
 -Bfa-aVa7MU||Jochonamakha Gondho|65||268|D|10|
 PlJlECKbI40||Pagol Hawa|32||215|D|00|
-IR5N5m0J-P0||Hridoy Khan feat. Liza|47||231|D|00|
 2LoUOWBPaIA|আমারো পরানো যাহা চায়|Amaro Porano Jaha Chay|66||246|D|10|r
-GebB03LY_pA|মেঘেরও ডমরু|Meghero Domru|34||288|D|00|n
 B-4UDEN8rD4||SHEI THEKE SHURU. AMAR MAJHE NEI AKHON AMI|26||573|D|80|
 GMdGEdAsHF4||Valobashi Bolte Nei|33||281|D|00|
 V9ysFbYdh8Y||live in concert 2023|48||742|D|00|
@@ -1404,11 +1179,8 @@ hsq-kfu0NcA||Ami Tomar Kachhe Ashtey Chai|75||243|K|80|
 XFwtl3jFX5U||Khudharto Mangsashi― A Clip|85||140|K|00|
 SSiOuuAwSrA||Bhalobashi Tomake|87||253|K|10|
 3HC7SXKfj34||X =  Juju|84||741|K|00|
-ci1SqZc_N98|ঘর থাকেনা ঘরের ভেঙে গেলে খুঁটি|Amar Bondhur O Bondhu Ache||0|299|D|10|
-Ira4o5AHLLI|ভালোবাসার পরশ|Valobashar Porosh|51|4|381|D|00|
 FPbykpFhLOg|এত নয় নয়|Eto Noi Noi|76|9|341|K|80|
 nB-9WsIPe3Y|একা দিন|Eka Din|69|8|238|D|10|c
-0BmPOTarQc8|তুমি যদি বল|Tumi Jodi Bolo|15|0|279|D|80|
 0Y3NUES7SW4|বন্ধু হয়ে|Bondhu Hoye|9|1|259|D|80|
 YnSKLPteFXA|নান্টু ঘটক|Nantu Ghotok|56|2|7861|D|00|
 PvFFJoSYDJI|ভলো নেই|Bhalo Nei|21|1|245|D|80|
@@ -1416,17 +1188,14 @@ SqYqc3zfwAo|কালিয়া|Doly Sayantoni||1|3668|D||
 lN4vbH9FGKY|পড়েনা চোখের পলক|Porena Chokher Polok|16|7|360|D|80|c
 ZO9s12lv2I4|চন্দ্রিমা|Chondrima|7|1|305|D|80|
 3z9jwL1fF-0|বিধিরে তোর খেলা|Bidhire Tor Khela|13|1|296|D|80|
-HqPZd8B_CkU|তুমি যেখানেই থাকো|Tumi Jekhanei Thako|20|0|305|D|80|c
 ciR-SUtFZJU||Shono Shono Eya Elahi|10|0|328|D|80|
 0R5_w4W7MHs|পাগল বলে|Pagol Bole|23|1|266|D|80|
 kAAWlw5pAB0|আমার স্বপ্নগুলো|Amar Shopnogulo||2|381|D|10|
 _80SAWi9bcw|তুমি বিহনে|Tumi Bihone||3|310|D|10|
-b117mD4NWcY|বস নাম্বার ওয়ান|Boss Number One||4|9465|D|10|c
 5hYmIoEy9CQ||Bhalolage Tomake||5|238|D|10|
 zwOx75ppeNA|ব্রাজিল নাকি আর্জেন্টিনা|Brazil naki Argentina||6|231|D|10|
 Dgskb8NLkL4|আসসালামালাইকুম বিয়াইন সাব|Assalamalaikum Biyain Shab||7|349|D|80|c
 Gr3_F_06_JI|আমার ঘরের|Amar Ghorer|24|1|305|D|80|
-hHKbEbY9KBA||Uru Uru Mon Aar Duruduru Buk|77|9|345|K|80|c
 W6XyzQt2F5A|শুধু তুই|Shudhu Tui||8|185|K|00|c
 YkoHiWF27Jo||Naam Na Jana Pakhi|89|10|255|K|10|
 ZrDlqXsIblA||Khujechi Toke Raat Berate|86|8|264|K|00|c
@@ -1439,22 +1208,17 @@ IWC4aQQya-U||Mayabonobiharini Horini|94|13|236|K|60|r
 PW_s1WIeOCE|বাছাই করা গান|Bachai Kora Gaan|81|9|5190|K|80|
 M5FW3AW4Df8|তোমার কথায়|Tomar Kothay||10|270|K|10|
 o12CU7GIdSU||Nisha Lagilo Re||11|123|K|10|
-4oLpKd1XnSk|কী হতো মনের কথা জানালে|Ki Hoto Moner Kotha Janale||12|293|K|00|c
 i49KRHJiZ10||Shonore Rangababu|102|13|195|K|60|f
 ZykwuoLlLdo||Anwesha||13|2217|K|60|
 Kj2oyEa4ZJo||Band Mixed Album Tucchota|11|0|1153|D|80|
 JDKoEBWF8tE||Arshi Nogor|3||398|D|80|
 mFvRJAi3KNo||Sumaner Gaan-Ichchey Holo|73|9|3000|K|80|
-fm65Wci2gAE||Ghumo Ghore Shuni Ami Kar Bani|80|9|386|K|80|
 bldaA7e6UwM||Jodi Dekho|0||243|D|80|
 QzJB7SkWKk4||Miles-Jadu|1||229|D|80|
 ejsBPoR_0E8||Nijhum Raater Aadhare|2||484|D|80|
-s4_JyhhHzYA|প্রেমের পৃথিবী|Premer Prithibi|4|0|340|D|80|c
 CGzqhlYJZp4|দোস্ত দুশমন|Dost Dushman|5|2|292|D|80|
 _L62e_2mduU|ভোরের অপেক্ষা গিটার ছাড়া|BHORER OPEKKHA WITHOUT GUITARS|43||296|D|00|
 MUIShVLMiMA||Kashfuler Shohor Dekha|38||369|D|00|
-bCreP7iQpvA||Blues & Rod|39|0|303|D|00|
-FG1zxD3pd5Y|বিপ্রতীপ|Biprotip|37|0|476|D|00|
 ygIpfkyW2XQ||Shesh Gaan|41||257|D|00|
 7HqAX1BEjJ4||HOYTO|42||287|D|00|
 D1OUtcF4jqA||Official music video of Bhalobashle kyano khide payn|44||364|D|00|
@@ -1465,14 +1229,10 @@ outNUkHYNrc||Aaguner Pongkhiraj|62||360|D|10|
 rCKzVKSY02k||Nirob Durvikkho|64||313|D|10|
 J18K5z7rf5U|নিরুদ্দেশ|Niruddesh|59||283|D|10|
 BLmlve9Twus||Shopno Dekhar Gaan|65||286|D|10|
-XjOhUUKSHHg||Abahon|32||271|D|00|
-4HMTH2e-iQQ||Onubhob|47||355|D|00|
 u5_KZJ7aB3o|এতটা ভালোবাসি|Etota Valobasi|66||257|D|10|
-w8oGYY58oOg|খুব সকালে|Khub Shokale|34||308|D|00|
 Ak99493RCHg||Borro bon fahmida nabi numar birthdayte raat 12 tae |26||199|D|80|
 XapVGI6zTVk|বেসামাল|Besamal|33||316|D|00|
 B-VSwLGpmvs||Mila on stage live concert 2022|48||141|D|00|
-nbuNSmJHeVo||Opekkha|49||288|D|00|
 oycVfIV_9MU|ঘুর ঘুর, ফুর ফুর|Ghur Ghur, Foor Foor|67||125|D|10|
 mUSuL-9_l-4||Ore Mon Pre- Release Story|68||393|D|10|
 MX_307s6-CE||Nodir Kul|58||563|D|10|
@@ -1483,10 +1243,8 @@ mw8jhjl5-TQ|ক্ষত|Khoto|85||194|K|00|
 CHcVhvVi3k8||Bhalo Theko 19|87||232|K|10|
 HudiHTmx90g||Sarbonaash|84||2872|K|00|
 h10bcNu2n0U|ঘুড়ি তুমি কার আকাশে ওড়ো|Ghuri Tumi Kar Akashe Oro||0|346|D|10|
-ieV3ySBsqbY|যাহার লাগি|Jahar Lagi|51|4|286|D|00|
 ZBIcoVzobZE||Ramprasad Sen|76|9|213|K|80|
 2qUzPq8gaNI||Cha Khabo Na|69|0|166|D|10|
-ZwgDQfRUxf0|কিছুই নাকি|Kichui Naki|15|0|282|D|80|
 e9qfrqnqsrk|আমি এক যাযাবর|Ami Ek Jajabor|9|1|214|D|80|
 glC6l-JIsoI|তুমি যদি আমায় ভালোবাসো|Tumi Jodi Amay Bhalobasho|56|2|247|D|00|
 _52Jsk7sq5k|মনচুরী|Mon Churi|21|1|3413|D|80|
@@ -1497,9 +1255,6 @@ EU881DZ9SsM|যদি আকাশ|Jodi Akash|13|1|306|D|80|
 h6hN1qHOnwY|তুমি অন্তরে|Tumi Ontore|20|1|278|D|80|
 SMFQSkibUGM|ভালোবাসার সাতকাহন|Bhalobashar Shatkahon|10|1|323|D|80|
 pr7vv75sN2w|আহত নিহত|Ahoto Nihoto|23|1|358|D|80|
-zbLbdaU8j4A|ভাব কইরা তোর সনে|Bhab Koira Tor Shone||2|320|D|10|
-sTYxVXUqASc|তুমি বন্ধু কৃষ্ণ হলে আমি হব রাধা|Tumi Bondhu Krishno Holey Ami Hobo Radha||3|230|D|10|
-YeC8wT3kpm0|তাই তোমার খেয়াল|Tai Tomar Kheyal||4|302|D|10|
 eIWxnXe9jto|যে কথা হয়নি বলা|Je Kotha Hoyni Bola||5|275|D|10|
 O7FvjX4HC14|যাইমু লং ড্রাইবো|Jaimu Long Drive O||6|189|D|10|
 jAs3XGpv_Wk|মাথায় পাগড়ী পড়ে|Mathay Pagri Pore||7|244|D|80|c
@@ -1510,7 +1265,6 @@ b2bRij7Xrvs||Raja Ranir Bhalo Hok|89|10|209|K|10|
 e9HfZFVXYvA||Babar Biye|86|11|211|K|00|
 J3TQnGAbH3U||Tui Chunli Jakhan|88|11|204|K|10|
 pvbpy7u1U70|দর্জি মামা|Bongmedia||9|200|K|60|
-yCWZgbC6kwY||Anurager Chhowa|97|9|273|K|60|
 l_XNYOi5aO8||Neel Akasher Niche|92|9|233|K|60|c
 6F0VIc6gG6Y||Purano Sei Diner Kotha|94|13|183|K|60|r
 GzcH4gavxT8|বোঝো না কেন যে তুমি|Bojho Na Keno Je|96|9|178|K|60|
@@ -1531,7 +1285,6 @@ AcupA87XgOU|কানামাছি|Kanamachi|5|2|236|D|80|
 uEt5gdNbkx0|মহড়া গিটার ছাড়া|MOHORA WITHOUT GUITARS|43||265|D|00|
 xPBT5fwlIdA||Ei Obelay 2|38||612|D|00|
 _ZGDdO4muJ4||Proshno ?|39|0|192|D|00|
-wsVNVVQ6ZGo|স্মৃতির আয়না|Smritir Ayna|37|0|458|D|00|
 bTgXhNZA_-c||Abar Dekha Hobe • Nemesis Rooms|41||225|D|00|
 gFMZfCA0XzI||Tomader Shommane|42||253|D|00|
 1hlk5_OC7ds||Jayga Khuje Mori (from "Rickshawgirl")|44||246|D|00|
@@ -1543,9 +1296,7 @@ wavBGozFJyM||Achor|64||257|D|10|
 aba30C19XH8||Ki R Hobe|59||356|D|10|
 4Pt1vxnmqZA||Dhaka Rock Fest 3.0|65||525|D|10|
 5VqhkZykqAI||Chupi Chupi|32||243|D|00|
-4E93bDxjvjI||Pichutan|47||238|D|00|
 eTeLRsXL5jM|পদ্মা সেতু অফিসিয়াল থিমসং|Padma Setu|66||254|D|10|
-ND_n9fBZgJM||Brishti Porey- Bappa Mazumder- Alive Experience, 23 |34||442|D|00|
 hzVs6tgcfj0||Visiting a friend in Florida, eating out, gym, and t|26||416|D|80|
 qxOvDNjR6dY||Pashani Tumi Pashani- (2003)|33||3640|D|00|
 o5UXs222YLU|ও দরদী কি মাছ ধরেছি বড়শি দিয়া|O Dorodi Ki Mach Dhorechi Borshi Diya|48||189|D|00|
@@ -1559,10 +1310,6 @@ xOKNfQSwI4w||14 September 2020|75||246|K|80|
 VI6B0gAALb8||Bibhajon|85||281|K|00|
 vxiWzZz0-UM|নির্বাসনের গান|Nirbashoner Gaan|87||278|K|10|
 Akw34UvmTEk||Jamunar Kule Kule|84||98|K|00|f
-KSctLlMhnak|জানেরে খোদা জানে|Jane Re Khoda Jane||0|315|D|10|
-jS9Aod_ghWk|প্রথম প্রেমের আলো|Prothom Premer Alo|51|4|297|D|00|
-4Qy6X4S_jLQ|তুমি এলেনা কেন এলেনা|Tumi Elena Keno Elena|76|9|319|K|80|
-GtypV_tl7s8||Shukh Chara Dukh|15|0|263|D|80|
 nRq0EdXsBi8|আপনে ব্যথা দেয়|Apone Betha Dey|9|1|268|D|80|
 O6Slbzq2L-k|পাংখা|Pangkha|56|2|232|D|00|
 k6_lmMFnCb8|রাত জাগা দুটি চোখ|Raat Jaga Duti Chokh|21|1|312|D|80|
@@ -1575,14 +1322,11 @@ UtnlgaTMHm0|মেঘলা এই ক্ষণে|Meghla Ei Khone|10|1|343|D|80
 j1JLtoBvpJo|পৃথিবীকে চিনি|Prithibike Chini|23|1|310|D|80|
 Lhzy2SMh-iU|নাকের ফুল|Naker Ful||2|264|D|10|
 l2nnto8X1bs||Belal Khan||3|316|D|10|c
-S9X2LHYgxaA|জিদ্দি বউ|Jiddi Bou||4|8845|D|10|c
 HNPnxK1nD0U||Oporadhi||5|365|D|10|
 If0hi7g5e7I|কন্যা|Konna||6|184|D|10|
 K_Xx1jUd_y8|মানুষতো খেলনা নয়|Manushto Khelna Noy||7|280|D|80|c
 gwnFnx0jT5o|দেখ দয়াল|Dekho Doyal|24|1|250|D|80|
-MTrRjEFzjaY||Sakhi Ki Puchhasi|77|9|286|K|80|c
 XGDBhrxNDMI|পড়লে মনে তোমাকে|Porle Mone Tomake||8|282|K|00|c
-WlG4LV68Xms|ঝিনুক ঝিনুক মুক্তো আছে|JhinukJhinukMuktoAchhe|89|12|303|K|10|c
 5iZU2jYIieQ||Jaya Tomari|86|11|160|K|00|
 TJdpDEqkBwA||Maula Re|88|11|310|K|10|
 cCFkWJf7cvo|শঙ্খ বাজিয়ে মাকে|Shankha Bajiye Make||9|242|K|60|
@@ -1605,36 +1349,25 @@ HfI3RMmbf1Q|আচঁল|Achol|4|2|1307|D|80|
 vPAq36LbDcQ|চোখের পলক|Chokher Polok|5|2|243|D|80|
 VxjBFlarUXk|বিদায়ের গান কণ্ঠ ছাড়া|BIDAYER GAAN WITHOUT VOCALS|43||332|D|00|
 lvJREfHHCAk||Nishobdopur|38||295|D|00|
--UVWgDPvZ78|সে যে বসে আছে|She Je Boshe Ache|39|0|234|D|00|
-nNFvZgemG8w|অসমাপ্ত সান্তনা|Oshomapto Shantona|37|0|358|D|00|
 KICiUsciUmM||Bhanga Ayna|41||244|D|00|
 aJCAL2l4lgI||Bondhur Lash|42||245|D|00|
 foazdzpW30s||Pakhi Uriya (Maati Geeti)|44||297|D|00|
-znkwSQFtfiM||JOY BANGLA|45||316|D|00|
 px0Rx852Oaw||Chelebela|60||291|D|10|
 dbQsLQXQmks|ধন ধান্য||61||607|D|10|
 KOYs5VQnvsA||Prem O' Shokun|62||409|D|10|
 H0DM8Ys-gOk||Mukhosher Golpo|64||284|D|10|
-Wqm7Crovhi8|পবিত্র পাপ|Pobitro Pap|59||192|D|10|
 WGi4L0wJQTw||Pyro|65||287|D|10|
 xru-ov5n0v0||Keno Tare Bhalobashilam|32||383|D|00|f
-wUya265eZjE||Bangladesh Tomari Jonno|47||322|D|00|
-SMtAZkWe60g|না|Naa|66||278|D|10|
-o4mLIpZWgZQ||Baazi- Dalchhut|34||318|D|00|
 XeEyfOVV3nI||Shooting spot dekhe elam|26||339|D|80|
 UMfFzvpGqoo||Sobujer Buke Laal|33||242|D|00|
 BpDYqPiWKpo||ashlina live|48||360|D|00|
-uVURNCUUsww||Bhool|49||266|D|00|
 gt016mZkmPI||Shomrat" Bangladeshi Street child Rap Cover|67||100|D|10|
 ev9lKvXESWg|মনেরও রঙে রাঙাবো|Monero Ronge Rangabo|68||204|D|10|
 NDCKWwcvuV0||Mast Qalandar|58||517|D|10|
 5HCBTJVp0rw||CORONA|74||106|K|80|
-IMu7HFF2V00||Christmas with Danny at Chanda's Khaukswey|75||509|K|80|
 rve0Ings5Hs||Kobe|85||228|K|00|
 RRQvIRw7xd0||Byatha Nei|87||246|K|10|
 h4Yv_O0mva0||DHAMA CHAPA|84||266|K|00|
-62COBCy6mO8|ভবের বাড়ি|Bhober Bari||0|309|D|10|
-eaecEYZdyYI|মন ছুঁয়ে দেখ|Mon Chuye Dekho|51|4|309|D|00|
 tDnU1ydZL04|প্রেমেরই সুর করে গুনগুন|Premeri Sur Kare Gun Gun|76|9|318|K|80|
 hNyboaZACY8||Mon Paboner Nao|15|2|2390|D|80|
 A_N70FQJXKI|আসল প্রেম|Asol Prem|9|1|229|D|80|
@@ -1649,9 +1382,7 @@ PxEVjVKhwf0|কীর্তনখোলা|Kirtonkhola|10|2|3343|D|80|
 mrYVccll0e4|কষ্টের প্রেম|Koshter Prem|23|1|290|D|80|
 xNiQKJBMS7A|পোষা পাখি|Posha Pakhi||2|227|D|10|
 mN9DL4oZ--4||Ami Nissho Hoye Jabo||3|283|D|10|c
---CTFbMJUPg|সাত পাকের জীবন|Saat Paker Jibon||4|319|D|10|
 lK7ToqFSvtY||MAYAPAKHI||5|242|D|10|
-Al12T8I6ZqE|কলঙ্ক|Kolongko||6|417|D|10|
 pV5puNPChuE|ধুম তা না|Dhum Ta Na||7|260|D|80|c
 mp9g8rIfVaE|সানাই এর সুরে সুরে|Sanai Er Surey Surey|24|1|296|D|80|
 DXleW3QFdP8||Ei To Jiban|77|13|1751|K|80|
@@ -1679,21 +1410,15 @@ rYedMHHRyc4|প্রভাতে|Provate|5|2|231|D|80|
 oXjgVaXSJhs|আক্রমণ গিটার ছাড়া|AKROMON WITHOUT GUITARS|43||426|D|00|
 aScK1FWGdT0||Kotodur|38||281|D|00|
 yiP0NO-VcmU||Ondho|39|0|302|D|00|
-kIOsoEER34c|অতৃতীয়|Otrito|37|0|676|D|00|
 -THbll9Ow-4||Abar Dekha Hobe|41||228|D|00|
 OxjtRuDSiqY||Oshonglognota|42||233|D|00|
 59h-f9e_YPY|লালে লাল|Laal e laal|44||241|D|00|
-Bw5zua8cf80||SHESH BIKEL UNPLUGGED @ YAMAHA STUDIO|45||285|D|00|
 N9O74LbD2OE||Crusade|60||419|D|10|
 rYwaTESEQQI|চাঁদমামা ChandMama||61||407|D|10|
 VFtlLubpS1w||Esho Prem|62||327|D|10|
 KcMfBG4tiHg||Putul|64||321|D|10|
-lqCVCYQSsxs|ভালোবাসার তানপুরা|Bhalobashar Tanpura|59||205|D|10|
 wkHWGNJ4s6E||Bon Jovi|65||331|D|10|
 EvRvZoisEW4||Dohon|32||269|D|00|
-Q3vt2KATys8||Ki Kore Bhulecho|47||256|D|00|
-6gmW3dLF0nY||AAYAT|66||225|D|10|
-DTLxTUn7XSw||Bijoyer Gaan|34||279|D|00|
 Ep7itPGBhoE|ইয়া আল্লাহ....মনের মধ্যে বাজছিল||26||200|D|80|
 YJVy1NZiQBg||Pashan Puri|33||262|D|00|
 p3bQRotjIJc||Mila Live in Concert|48||160|D|00|
@@ -1702,13 +1427,9 @@ iGIqukqA3M0|||67||97|D|10|
 j6tBtB2_Z7A||EP 1|68||86|D|10|
 1_Hfi1EV0-k||Shondhatara|58||436|D|10|
 jXuJBVgYfcQ|হয়তো তোমারই জন্যে|Hoyto Tomari Jonye|74||349|K|80|
-HKrou2ENSe8|2441139 বেলা বোস|2441139 Bela Bose|75|9|321|K|80|
 in4Hs8oDehg||Notun Niyom|85||224|K|00|
 DAGwJBsh5CE||Manush Bhalo Nei|87||224|K|10|
 p2CzFrxcpc0||Raat|84||106|K|00|
-94o2IeenQ9g|বসন্ত হাওয়া|Boshonto Hawa||0|304|D|10|
-hExKfW981d4|ওরে প্রিয়া|Ore Priya|51|4|328|D|00|
-N5jdpMxT-CY|আর কতকাল আমি সইবো|Aar Katokal Ami Saibo|76|9|363|K|80|
 smx6J4nyEf4|তুমি রোজ বিকেলে|Tumi Roz Bikele|15|1|261|D|80|
 kBIhbpGz3Og|ময়না|Moyna|9|1|288|D|80|
 NKMxRzOUma4|আমার সোনার ময়না পাখি|Amar Sonar Moyna Pakhi|56|2|303|D|00|
@@ -1722,7 +1443,6 @@ R7ItDkef7TE|সেই মেয়েটিকে খুঁজি|Sei Meyeti Ke 
 Xia5ko7eZVU|একসের পাবি|Eksher Pabi|23|1|207|D|80|
 3I8HY1EbW08|যাইওনা কন্যাগো|Jaiyona Konnago||2|3163|D||
 Ly03cfQiWlE||Jibon Manei Jontrona||3|300|D|10|
-1TdaNBeUAgQ|মন যেখানে হৃদয় সেখানে|Mon Jekhane Hridoy Shekhane||4|8242|D|10|c
 pwW_88mm6D8|বুকের মাঝে|BUKER MAJHE||5|286|D|10|
 dL5mpDZ2rHs||GOLAPI||6|243|D|10|
 30S9NuNXqG8|প্রতিদিন তোমাকে আমি চাই|Protidin Tomake Ami||7|330|D|80|c
@@ -1751,11 +1471,9 @@ gnxzeVcpCbU|তোর চুম্বন|Tor Chumban|5|2|325|D|80|
 Uvaizx_uoMc|রাতের শেষ ড্রামস ছাড়া|RAATER SHESH WITHOUT DRUMS|43||357|D|00|
 uvvMWdfMHWo||Barud Shomudro|38||333|D|00|
 jTKYgGFa390||Gohine|39|0|298|D|00|
-CKfhGvUPXkY|পথ চলা|Poth Chola|37|0|416|D|00|
 gMyC54NrEPg||Hold On|41||357|D|00|
 3OA7ZQuGtic||Chhaya Manush|42||240|D|00|
 8SsHH5M9J4g||Khazna|44||290|D|00|
-aOJYulVhCWk||Kache Ashar Ei Golpe|45||211|D|00|
 RR-f7xeGj14||Pathure Debi|60||199|D|10|
 3GJb9bC7o5c|মানুষ ও মুখোশ|Manush O Mukhosh|61||345|D|10|
 ATYeZhEBOy0||Nishongota|62||398|D|10|
@@ -1763,9 +1481,6 @@ uQkLwtvP32E||Alingon|64||130|D|10|
 avk4gYUohjM|পাগল|Pagol|59||386|D|10|
 scK1Qf5u2O8||A Shundor Prithiby|65||292|D|10|
 ccOhCVeeOrU||Abar Konodin|32||268|D|00|
-oOyr8GvhqnM||Juwari|47||265|D|00|
-5ZJ3ntKSefI||Victory Day Special|66||398|D|10|
-zkqyB0jkbT0||Keno Porlo Chokh|34||250|D|00|
 zwZd7ydtf2Q||Kobita porrar prohor eshechhe|26||184|D|80|
 bQbM663buR0||Bolona E Kemon Jibon|33||279|D|00|
 gVC2n4qw8lA|||48||617|D|00|
@@ -1778,10 +1493,8 @@ DWLbCj5lUMY|ওগো বিদেশিনী|Rabindra SangeetI Ahare Mon|75|10
 S7zPRQdh-fU||Ebhabei Tumi Boro Hoyo|85||179|K|00|
 8stvgATOoBQ||Ghum Machine|87||215|K|10|
 fwRVMqq19Mo||Sarbonash|84||258|K|00|
-e2smuEY2BOI|মেঘ মিলন|Meghomilon||0|263|D|10|
 ARiSanAU1xc||Maa|51|3|304|D|00|
 uUgDWJn8d94||Mayer Paayer Jaba Hoye|76|9|246|K|80|
-Tgr90xIRGDE||Ektara Bajaio Na|15|0|237|D|80|
 lvvUeRNQTeg|সুখ সুখ প্রহর|Sukh Sukh Prohor|9|1|283|D|80|
 sTU_-bal_XY|আমায় ভাসাইলি রে|Amai Bhasaili Re|56|2|240|D|00|
 nsmb_Roi-Tg|প্রেম করিলেও দায়|Prem Korileo Day|21|1|262|D|80|
@@ -1794,13 +1507,11 @@ F6TwgnkLzq8|নারী|Nari|10|1|3188|D|80|
 5rmLGETHXP4|নিঃস্ব হলো প্রেমের বিশ্ব|Nissho Holo Premer Bissho|23|1|297|D|80|
 OLB-XIQ_VW0|টুনি এখন নায়িকা|Tuni Ekhon Nayika||2|328|D|10|
 dsRvCqwsLp8||Madhobi Lata||3|271|D|10|
-hIZRaPWgpIY|পাগল পাগল মন|Pagol Pagol Mon||4|265|D|10|
 GPF8O6nrIgI|কতোটা ভালোবাসি|Kotota Bhalobashi||5|291|D|10|
 qF58KZuR7cI|তোমার ইচ্ছে হলে|Tomar Ichhey Holey||6|302|D|10|
 K2fky8mqLzc|তুমি আমার শুধু আমারই|Tumi Amar Shudhu Amari||7|316|D|80|c
 WNyhPm413pU|প্রবাস জীবন|Probash Jibon|24|1|235|D|80|
 JG4CyozyWiU||Kholakhuli Bolte Gele||8|198|K|00|c
-KFBYCIEuCD8||JEET|89|12|417|K|10|c
 L-gPO7geNEg||Baje Bina|86|11|239|K|00|
 AQs6mOJ0FIM||Ashbo Phire|88|11|283|K|10|
 cEBFKxVm1aM||Aarti Mukherji||9|227|K|60|
@@ -1811,7 +1522,6 @@ YEgFTBbLTpE||Moner Guptochar||10|209|K|10|
 HcOZV6f5udQ||Dyakha Howbe Bole||11|195|K|10|
 PemT3T_Y3EE||Ankush & Subhashree||12|200|K|00|c
 jWTWUYgypyA||Jinat Aman||13|2123|K|60|f
-fsEjiJwK9cY||Shongshodhon|11|0|2497|D|80|
 1t7lFL6JrtY||Bichinno Abeg|3||331|D|80|
 MPqoIQmVv2M||Somlata Acharyya Chowdhury|73|9|250|K|80|
 x44kB0mRsxw||Premik Meyor|0||293|D|80|
@@ -1834,21 +1544,17 @@ rIlchLVPg-8||Obhishopto Shoishob|64||335|D|10|
 dJG7SglMCqs||Sweet Child O Mine|65||350|D|10|
 iVZLbVeDX6I||Norom Haater Sporshe|32||239|D|00|
 UJnUOUgod3o||Hahakaar|47||242|D|00|
-HZXFVzavBNw||Lo Maan Liya|66||178|D|10|
 RcbytB-kobQ|বাপ্পা মজুমদার- বন্ধু চেনা দায়- Bappa Mazumder||34||246|D|00|
 tRCYh0aAnv4||Legend Alauddin Alir shorone kichhu ktha|26||327|D|80|
 CGBCCEPT2cg||Shabash Bangladesh|33||241|D|00|
 PQ5bO-Duabg|গুলগুলি পিঠা|Gulguli Pitha|48||99|D|00|
-yUnysW40U_Q|তোমাকে|Tomakey|49||188|D|00|
 4dh63y9Q8-M|রাজকুমার|Rajkumar|67|6|259|D|10|
 6cncXDp1PhE||Ami Chiro Tore Dure Chole Jabo|68||188|D|10|
 LGCvRk7judU||Prarthona|58||351|D|10|
 Cw2iRR90-to||Birodh|74||208|K|80|
-SC2r6VW9vHo|মেরী আন||75|9|254|K|80|
 t98NKhAwVSc|||85||305|K|00|
 2BMrfsTK5vU||Tomar Bhetor Theke|87||227|K|10|
 5lYtVwdq32Y||RAAT MUJHE DE DE THAKUR|84||351|K|00|
-FCVE05UP0Us|কুল ভেঙেছে|Kul Bhengeche||0|300|D|10|
 CMDH58UZ1qU|ভ্রমর কইও গিয়া|Bhromor Koio Giya|51|3|370|D|00|
 F9pH5OK-B1c|তোমাকে প্রথম দেখেই|Tomake Prothom Dekhei|76|12|311|K|80|c
 CQJsUmPLwzE||Pagol Bolo|15|0|303|D|80|
@@ -1863,13 +1569,11 @@ LRZMtl_KnGA|আয়না|Ayna|7|1|294|D|80|
 jaUvebmd2Uc|কতবা দুঃখ|Kotoba Dukkho|23|1|324|D|80|
 dtljlfunqHI|৩০ বছর|30 Bochor||2|322|D|10|
 lD9Q9FEtwlM||Tore Chara||3|252|D|10|
--uAqVgcacfI|এক জবান|Ek Joban||4|9047|D|10|c
 2WbJtMXgfWQ||Ful Naki Bhul||5|269|D|10|
 A6sd_KN59FE||Deulia||6|280|D|10|
 HsQ7FyJpLPw||Salman Shah & Shabnur||7|245|D|80|c
 84bPAYz4o8Y|তোমার প্রেমের আদালতে|Tomar Premer Adalote|24|1|297|D|80|
 8_wtUxoWvgs||Party Shoes||8|236|K|00|c
-R64pEcV2mTo|আলী মৌলা|Ali Maula|89|12|381|K|10|c
 l-n9AcVNwqg||Tonic|86|11|113|K|00|
 7MzhbFb4x_k||Khela Shesh|88|11|186|K|10|
 tOieYPnkalA||Lata||9|228|K|60|
@@ -1902,13 +1606,8 @@ iU84Gc6udkA||Bisharoder Bhire|64||200|D|10|
 kyMd5KKGdNk||Amar Ekta Manush Hoilo Na|59||115|D|10|
 PLYy-SXopL0||Chader Gaye Chad|65||408|D|10|
 imR5T8wHAVo||Raji|32||289|D|00|
-OKi_IOti1a8||Alingon|47||244|D|00|
-1FZ2b1V6jzo|ও মন রমজানের ঐ রোজার শেষে|O Mon Romjaner Oi Rojar Sheshe|66||282|D|10|
-ISLo_mmLJVc||Ekta Chhaya|34||341|D|00|
 JePL12rxQd8||Smritikator hoye je gaanti hotath gailen samina|26||357|D|80|
 jG-63AsdnXg||Nayika|33||293|D|00|
-G9jkirxTnu4||Uncensored|48||291|D|00|
-PCblFTTa8mE|প্রিয় যাই যাই বলোনা|Priyo Jai Jai Bolona|49||232|D|00|n
 RrUpokJ1CoM||Do Pal|68||193|D|10|
 ZmQB2Hnp2Rc||Bonobibi|58||441|D|10|f
 hCJbW7aWH4M||Taake Dekhte Paoyar Ashay|74||257|K|80|
@@ -1916,10 +1615,8 @@ A06Oc1z4ues||Mala|75|9|296|K|80|
 IxKYF4YSojY|দগদগে ইতিহাসের ঘা|Dogdoge Itihasher Ghaa|85||290|K|00|
 T9ZwtIu-i14||Manzil|87||192|K|10|
 gF__TrLUvNA|||84||145|K|00|
-2U66cQpeWSo|মাফ কইরা দেন ভাই|Maaf Koira Den Bhai||0|138|D|10|
 3z3UAH6jVr8||Neelima|51|3|261|D|00|
 1BcgwL84zUM||Sohag Chand Badani Dhani|76|9|1893|K|80|f
-XYB37vZdXnk|বন্ধু রঙ্গিলা|Bondhu Rongila|15|0|296|D|80|
 vjJXQUewkEk|পড়লে গেড়ুয়া|Porle Gerua|9|1|227|D|80|
 WvCDcBqckrM|বধূ বেশে কন্যা যখন|Bodhu Beshe|56|7|359|D|00|c
 OFhoRcZp2yM|ওরে ও সাপুড়িয়া|Ore O Shapuriya|21|1|251|D|80|
@@ -1931,13 +1628,9 @@ z7dslAEPVz0|দোল দোল দোলনী|Dol Dol Doloni|20|1|252|D|80|
 GOoJ0FAZazM|মহাশূন্যে|Mohashunne|23|1|295|D|80|
 12ecy4dHU8A|ভালোবাসার দামে|Valobashar Dame||2|8503|D||
 5F3SP8dcyjo|পক্ষীরাজ|Pakkhiraj||3|3025|D|10|
-49jwmiO7A7g|লক্ষী সোনা|Lokkhi Shona||4|255|D|10|
-38yrVIoBP24|আকাশেতে লক্ষ তারা|Akashete Lokkho Tara||5|132|D|10|
-OjQ4wQ82qFg|ফাঁকি|Faki||6|228|D|10|
 _MtlE_kpRZY|ভালো আছি ভালো থেকো|Bhalo Achi Bhalo Theko||7|336|D|80|c
 SBgf9ZE2p64|তুমি কোন ভুল করোনি|Tumi Kono Vul Koroni|24|1|290|D|80|
 JlIB9bbVOtQ||Bhalobeshe Kono Bhool||8|276|K|00|c
-yn9Pnp1m650||Pagla Hawar Badol Dine|89|9|212|K|10|
 7SU_desQ4sk||Shibaji Shibaji|86|11|139|K|00|
 DvuZ3izV2-8||Ei Mon|88|11|221|K|10|
 YStr0I6-GII||Manush Manusher Jannya||9|209|K|60|
@@ -1946,7 +1639,6 @@ YStr0I6-GII||Manush Manusher Jannya||9|209|K|60|
 wHpCxBL1IYQ|শুধু যাওয়া আসা|Shudhu Jaoya Aasa|81|9|281|K|80|r
 yEU3x-MYrOI||Romantic Hits 2020||10|2679|K|10|
 MKrIFkNhsgw||Purnima Sondhay||11|180|K|10|
-ZtQZ_NK8bJc|হালকা হালকা|Halka Halka||12|264|K|00|c
 roxvUXev9yA||Joda Shalik Dekha Bhalo||13|2342|K|60|f
 0gQ2OKU7vHs||Hotat Dujone|11|0|293|D|80|
 9ez69U5Gu_0||Agami|3||377|D|80|
@@ -1958,7 +1650,6 @@ OV4QhgC2LCs|তুমি একা থাকো|Tumi Eka Thako|4|2|301|D|80|
 7ASXAOusIzs|শুরু হলো ভালোবাসা|Shuru Holo Bhalobasha|5|2|331|D|80|
 w8B4J1YaTNY|বুদ্ধিহত্যা ড্রামস ছাড়া|BUDDHIHOTTA WITHOUT DRUMS|43||278|D|00|
 VPT32mxWBYo||Bangladesh|38||296|D|00|
-PsIEVW7STI4||Ashirbad|37|0|349|D|00|
 ApzFU7o_q9g||O Boshobash|41||336|D|00|
 DeMzr73N5Vc||Shopnadishto|42||354|D|00|
 os9grsBwtJw||LAMP POST|44||119|D|00|
@@ -1969,13 +1660,9 @@ zXx-mE0zFB4|এক জীবনের গান||61||378|D|10|
 CRIh-_hRjc0|ফেরিওয়ালা|Feriwala|59||299|D|10|
 ZvUTf8gNjqM||Tui ami tora|65||216|D|10|
 8AorhUy_fT4||Ei Poth Chawa|32||221|D|00|
-2kIJ4RF7O-Y||Abujh Bhalobasha (EDM Version)|47||190|D|00|
-qFAcne7ufys|করো ইবাদত|Koro Ibadot|66||265|D|10|
-zefyJhdCV7U||Jochhnabihar-Bappa Mazumder- Alive Experience, 23 Se|34||386|D|00|
 i5U4cTjrOlw||falguner shooting a|26||153|D|80|
 DU_k_JTLqrQ||Pora Kagoj|33||284|D|00|
 V-MTx10Smog||Riyaaz time with my MoM|48||140|D|00|
-07k3NLMiHe4||Your Love|49||248|D|00|
 Z7cET01ir5I||Amar Aponar Cheye|68||85|D|10|
 tehuE1VuPAs||Room Jhoom|58||279|D|10|
 CyRmj300jRE||Rabindra Sangeet|74||144|K|80|r
@@ -1997,21 +1684,18 @@ b6N1uQuSbPU|একাকী প্রহর|Ekaki Prohor|7|1|461|D|80|
 x9xn5CH7ERc|শ্রেষ্ঠ কবিতা|Shreshtho Kobita|23|1|275|D|80|
 aC8IAXrWgRM|দিয়োনাগো বাছুরটাকে|Diyonago Bachurtake||2|303|D||
 vKvJ7453U9c||Sharati Jonom||3|313|D|10|
-kvTR-w-2kC0|আমার পরানে|Amar Porane||4|224|D|10|
 4_Ge3tfEI34||Mon Amar Doure Palay||5|263|D|10|
 pUwHhhRy8WQ|তাওহিদেরই মুর্শিদ আমার|Tawhider E Murshid Amar||6|322|D|10|
 ALRB9E1SxxQ|আমার সোনার ময়না পাখী|Amar Sonar Mayna||7|305|D|80|c
 PdwccIVqPtM|একবার চোখের দেখা|Ekbar Chokher Dekha|24|1|312|D|80|
 sya69rhzuUE|কেন যে তোকে|Keno Je Toke||8|196|K|00|c
 l5FngAsH96E|সুখহীন নিশিদিন পরাধীন হয়ে|Sukhohin Nishidin|89|13|167|K|10|r
-webSOsQIGsU|দু'জনে|DuJone|86|12|180|K|00|c
 exgDcHUqpyI||Menoka|88|11|185|K|10|
 4ioun5e-GiQ||Khushir Anek Range||9|430|K|60|
 Xli7tGIsWh0||Kishore Asha Duet|94|13|1256|K|60|
 cifigv3kt-k||Joy Sarkar|81|9|294|K|80|
 bW_tsB0xd78|সারামুখ রোদ্দুর|Saramukh Roddur||10|215|K|10|
 hoLPcn-RRBw||Sohag Chand||11|189|K|10|
-zbP4iIYVBvo|বঁধুয়া|Bodhua||12|279|K|00|c
 livUpNNgKVg|কাদের কুলের বৌ গো তুমি|Kader Kuler Bou Go Tumi||13|209|K|60|
 8fG0JoglQUM||Jewel With The Stars|11|0|3119|D|80|
 10hBPggOaD8||Hotasha|3||317|D|80|
@@ -2028,12 +1712,9 @@ Gt42hIMemlE||Tv|44||223|D|00|
 MPZY78IUi-8|বছর কুড়ি পরে আমরা এখানেই|Bochor Kuri Pore Amra Ekhanei|60||449|D|10|
 D_680sG0MRg|ফুলকুমারীর বিয়ে||61||379|D|10|
 OBs7O0gwHFs||Ondho Moth|62||594|D|10|
-BvmlQjgZkvo|বেখেয়ালি স্টেশন রোডে|Bekheyali Station Road e|59||235|D|10|
 My_utPFui0w||Protishodh|65||297|D|10|
 BEWstW5Ye-g||Tomari Chowate|32||285|D|00|
-MvI-zsWgwiU||Ochena|47||225|D|00|
 ZJY5Q2h-jIw|সালাম সালাম হাজার সালাম|Salam Salam Hazar Salam Imran Mahmudul|66||141|D|10|
--6eLOTY294I||Kon Kanoner Phool-Bappa Mazumder- Tagore|34||296|D|00|r
 Rdehgwn2pD4|কোকিল তুমি যেওনা||26||123|D|80|
 Rhqhy6ev-LU||Shudhu Tomar Karone|33||322|D|00|
 ZQVFF4H_B2Y|ছেঁড়া পাল||48||231|D|00|
@@ -2041,7 +1722,6 @@ Pn31EvunNSc|মা আমার সঙ্গে থাকে|Maa|49||229|D|00|
 FeoZ9UzOF90||Para-cycling|68||475|D|10|
 _17WrPo4mbA||Dilaram|58||387|D|10|
 ImCMoWPQcHE|ধনঞ্জয়|Dhananjay|74||219|K|80|
-tv5YdYwPVws||Top 10 Hits of Anjan Dutta|75|9|2721|K|80|
 kJp81Wc3l_0|গুপী বাঘার মত|Goopy Baghar Mauto|85||317|K|00|
 VPPUmu7K3wE|মাটির রং|Maatir Rong|87||271|K|10|
 rLyWq1h9htk||Chandrabindu|84||207|K|00|
@@ -2059,20 +1739,16 @@ x5J9ybvTsrQ|ওরে পাগল যেমন|Ore Pagol Jemon|20|1|336|D|80|
 fRzg8ezI_eo|কি যাদু করিলা|Ki Jadu Korila|23|2|294|D|80|
 7FspmWCyayk|পূবাল হাওয়া|Pubal Hawa||2|333|D|10|
 sF2n-_PG21U|তোমার ছোঁয়া|Tomar Chowa||3|322|D|10|
-_w1VlBQ7yVM|সাত জনম|Saat Jonom||4|488|D|10|
-BPONC0fG8oM||Tomar Premer Bondore||5|299|D|10|
 QcTKbM_4cnY|মায়া বাড়াইসে|Maya Baraiche||6|338|D|10|
 eACn1nOUF9E|যেওনা যেওনা কাসেম|Jeona Jeona Kashem||7|242|D|80|c
 G-YWBHX54Ys|আজো প্রতিটি রাত|Ajo Protiti Rat|24|1|364|D|80|
 l8-3e0UCflY||Daddy||8|204|K|00|c
-DQJHIl2LhNo|ফেরারী মন|Babul Supriyo|89|9|418|K|10|
 Xq2FFyxsFR8||Samantaral|88|11|330|K|10|
 CNNAAEe4dzw|হারিয়ে যাই|Hariye Jai||9|219|K|60|
 edMJvHM01J4||Se Jeno Amar Pashe Ajo Bose Ache|94|13|210|K|60|
 vtfb64dnHyk||Ei Abelay|81|9|2505|K|80|
 51dK8qoKK-k||Nodi Bhora Dheu Rap Folk||10|495|K|10|f
 4SlljXDBWhw||Chhoya Chhuyi||11|215|K|10|
-vH4epZEPZHk|তোমার ওই দু'টি চোখ|Tomar Oi Duti Chokh||12|257|K|00|c
 mT7lqHT9B1g||Ghumiye Gechhe Shanto Hoye||13|230|K|60|n
 RwNk0jxck8M||Rong|11|0|291|D|80|
 zEFpYJ9sueg||Mounota|3||231|D|80|
@@ -2085,16 +1761,13 @@ p19rIhIKZs4||Perfume|38||343|D|00|
 A9_IBkKsN7s||VIP|41||321|D|00|
 yCzz7UETETo||Artonad|42||210|D|00|
 DwZXrLHcEWU||Katakuti|44||194|D|00|
-IvpQU-cFbFY||CHOLBE LORAI|45||166|D|00|
 6zhil_M6EeE||Rongin Fereshta|60||257|D|10|
 3AYkE7pq7To|স্যালুট Salute||61||283|D|10|
 6--kvYnquEg||Premagneogiri|62||540|D|10|
 iM1LY3cq1FY|বেখেয়ালি স্টেশন রোড|Bekheyali Station Road|59||240|D|10|
 lEYYnK4TKME||Iris|65||250|D|10|
 Dscf5YdRZRM||Urey Jarey Munia|32||221|D|00|
-gRmB4wWtH18||Tumi Nai|47||295|D|00|
 xiq3CPvyVEM||Aadh Ghume Hothat|66||166|D|10|
-tiMUC28TyLs||JAAT GELO|34||327|D|00|
 UwD3OE1_l_g||My|26||143|D|80|
 dayGL0mYRnU||Tribute to KK|33||236|D|00|
 3SYV20LGriQ||bapuram shapure live worldcup final show 26|48||426|D|00|
@@ -2106,9 +1779,7 @@ HVlxEL3KN74||Mr Hall|75|9|363|K|80|f
 4-Dn7REmi5c||Bhule Jai Purono Se Din|85||220|K|00|
 JQ-ezlW4r0o||Tomar Awshukh|87||207|K|10|
 dxEa_M492tU||Nodi Jodi Mod Hoto|84||383|K|00|
-SB0hWQrFC_w|মাটির দেহ|Matir Deho||0|487|D|10|
 1FLPnTu0APU|জলসা ঘর|Jolsha Ghor|51|3|317|D|00|c
-YfNQCMQe9V0||Buk Vora Bhalobasha Rekhechi|76|0|358|K|80|
 lQStUwCZCio|সেই ময়না|Sei Moyna|9|1|3389|D|80|
 Cs8uR464oTs|হাতে ধরি পায়ে পরি|Hate Dhori Paye Pori|56|7|107|D|00|c
 gLy6-_Uq1Do|মা|Maa|21|1|295|D|80|
@@ -2120,9 +1791,7 @@ z7WDR0Npfa8|এই দুটি চোখে|Ei Duti Chokhe|13|1|314|D|80|
 LtS6AE64Gkk|নিশী রাইতে|Nishi Raite|23|2|222|D|80|
 itIODsqpMIw|শোনেন শোনেন চেয়ারম্যান|Tipu & Bonna||2|275|D||
 GB8gZJOalkA|তুমি যে ক্ষতি করলা|Tumi Je Khoti Korla||3|294|D|10|
-5URyxcWfMgQ|নীল নয়না|Nil Noyona||4|330|D|10|
 JbTWD-eQbI0||Tomare Chaigo||5|266|D|10|
-OeSn-9rCT0M|আমি থাকবো না|Ami Thakbona||6|319|D|10|
 9qJoyvHpCQs|এক বিন্দু ভালোবাসা দাও|Ek Bindu Bhalobasha||7|272|D|80|c
 A3i9u4viumg||Kosto Amar|24|2|3222|D|80|
 txNq13Cs5O8|পুলিশ চোরের প্রেমে পড়েছে|Police Chorer Preme Poreche||8|248|K|00|c
@@ -2146,30 +1815,24 @@ ncU43_Di1IM||Nischup Adhar|38||291|D|00|
 qB2wQUOCV38||Ami Tomari Moto|41||308|D|00|
 SXKDqa1BOcc||Obhishap (Curse)|42||222|D|00|
 O5v96p3uf7Q||KATATAAR-CHIRKUTT-ALBUM-UDHAO|44||234|D|00|
-AzoHd1l4xG8||EK SATHE EK POTHE|45||182|D|00|
 OtwmcSl4S1s||Dur Prithibi|60||247|D|10|
 UKEQhD5muA8|প্রেমপত্র Prempotro||61||511|D|10|
 UyB-6oy5Vc4||Chai Golaper Kuri|62||1002|D|10|
 8QxwiDJKwmQ|কলকাতা শহরে|Kolkata Shohore|59||271|D|10|
 Ms84ODEY_Cg||Rafa feat. Topu|65||362|D|10|
 dBh02cODxbI||Tumihina Mon|32||367|D|00|
-DrxpyutG6zQ||Alto Chowa|47||261|D|00|
 JashmkGb_XY||Dil Ibadat|66||208|D|10|
-y_Wdv0nhG-4||Bappa Mazumder Ft. Tina Russell|34||284|D|00|
 shYjP8Slbuc||Random..oi jhinuk phota shagorbelae|26||121|D|80|
 22YAfBozxHk||Kokhono Kokhono|33||295|D|00|
 87uke-IBYnM|stage on fire জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের ৩৫ তম ব্যাচের ১৭||48||188|D|00|
 rAbedC-pIMk|বন্ধু প্রিয়|Bondhu Prio|49||248|D|00|
-HsNQ9fhN1L4|হৃদয় আমার|Hridoy Amar|68|0|367|D|10|
 mT9Z0nYP70I||Mothura|58||385|D|10|
 tuNHV6Hh1gU||AAKASH O AAMI|74||133|K|80|
 ijbAx0aRV-k||Calcium|75|9|228|K|80|
 3k8WsU_JkLc||Fossils 4... as it is now|85||137|K|00|
 tcJRx4adueg||Ocean Calls My Name|87||263|K|10|
 g-SaWNNBBeI||janla kholo|84||77|K|00|
-q6mL-z17yzo|মন পাগল|Mon Pagol||0|318|D|10|
 p1OWFjbzTqU|অঝোর শ্রাবণ|Ajhor Shrabon|51|3|229|D|00|
-u39zTJGcqeg|টপ ৫০ কুমার সানু||76|9|13473|K|80|
 UEUXPFzaZ9Q|লাল নীল বেগুনী|Lal Neel Beguni|9|1|2322|D|80|
 45R8Irma8UI|শহরেতে যাইয়া বন্ধু|Sohorote Jaia Bondhu|56|7|181|D|00|c
 xOs10a04LgQ|আর কতদিন|Ar Koto Din|21|1|326|D|80|
@@ -2181,10 +1844,6 @@ CyJHLhOq0LM|আমাকে একা করে|Amake Eka Kore|20|1|304|D|80|
 pf9_DT-dwyg|ও বন্ধু|O Bondhu|23|2|262|D|80|
 36-Z5ijnAU4|তেল মাইরাদে যৌবনে|Tel Maira De Joubone||2|306|D||
 DKRYdsIaIzM||Maya||3|246|D|10|
-M73hRSoCjkI|ভুল বোঝোনা|Vul Bujhona||4|313|D|10|
-C2rGgyH8PyA|না থাকা জুড়ে|Na Thaka Jure||5|310|D|10|
-onM9ihWF-YY|পান|Paan||6|331|D|10|
-ik7RszrxsBU|সোনা দানা দামী গহনা|Sona Dana Dami Gohona||7|263|D|80|c
 EtivwFTnevY||Ki Kore Manush Bache|24|3|247|D|80|c
 66o3OsfVDiI|বল না আর|Bol Naa Aar||8|301|K|00|c
 QPbwBsM-9AY||Keora|88|11|155|K|10|
@@ -2209,26 +1868,18 @@ QTvBcn2PsVo||SHE WILL BE LOVED|45||257|D|00|
 2zdaBgKgLo8||Abar Shohor|60||277|D|10|
 4uHK-71m_lw|পাতার গান|Patar Gaan|61||368|D|10|f
 T_vyhFoAeeE||Ondho Buror Blues|62||573|D|10|
-VBvtMG5bhd0|রূপকথা সে|Rupkotha Shey|59||163|D|10|
 oPwBsnEF9as||Bhaar|65||361|D|10|
 PIB1g0tgQE8||Tor Mayaghore|32||192|D|00|
-dUgMlQWLD5E||Ay Hridoy|47||235|D|00|
-WI9ajGngkfI|হার কেন মেনে নেবো|HAR KENO MENE NEBO|66||276|D|10|
-0AvyZOumMNE||Bappa Mazumder n Friends|34||362|D|00|
 dArNIR8hIFM||Bhulbona bhulbona konodin|26||227|D|80|
 5azpwZl7nrI||Tui Jodi Chondro Hoti|33||272|D|00|
 2QS5ozqtFpg||Akashete Lokkho Tara 2.0|48||292|D|00|c
-sXOpaJA8kXs|নীলপরী|Nil Pori|49||243|D|00|
 nA8G__F6Bik||Tomari Porosh|68|3|316|D|10|
 _UZ5ef4yhlA||Nahubo|58||281|D|10|
 q2gjEw7_YDI|কখনও আকাশতলে|Kakhono Akashtole|74||256|K|80|
-7nl0pH0gmcg|রঞ্জনা আমি আর আসবনা|Ranjana Ami Ar Ashbona|75|9|270|K|80|
 BjPzL1WBV40||Jodi Tumi|85||444|K|00|c
 pDI2KmkwWnY|ঘরকুনো ঘাস|Ghawrkuno Ghash|87||196|K|10|
 ajQ7HbJZvE8||Michael Jackson|84||457|K|00|
-CktbY6zJDhs||Kemon Kore Janina||0|257|D|10|c
 0zUfsGyHQms||Kazi Shuvo|51|3|295|D|00|
-viTFl0nCDMw||Best of Kumar Sanu|76|9|4194|K|80|
 0fJ_Ap98wyw|অংক|Ongko|9|2|7824|D|80|
 KT46Kvhha8I||Bangla Romantic|56|2|320|D|00|
 0xajG4yKH30|যাবে কোথায় ফেলে|Jabe Kothay Fele|21|1|236|D|80|
@@ -2240,12 +1891,10 @@ sRIMJRu1Ea0|যে ব্যথা দিয়েছো|Je Betha Diyecho|20|1|2
 25_4SLKWaJU|ওয়াল|Wall|23|2|8699|D|80|
 zCw4hO9VSK4|প্রেম করিলে সইতে হয়|Prem Korile Shoite Hoy||2|288|D|10|
 5Tzf7N6qP3E||Paglami||3|400|D|10|
-seMuAA4uKhA|জানে জিগার|Jane Jigar||4|268|D|10|
 tVpnv4MYeJ8|ছেড়ে দিলাম|Chere Dilam||5|226|D|10|
 pi9g8vMQkLM||Shona Bondhure||6|270|D|10|
 FfWqDcGmOLA|সাথী তুমি আমার জীবনে|Sathi Tumi Amar Jibone||7|272|D|80|c
 -CIsIxdkqQc||Borbaad Hoyechi Ami||8|328|K|00|c
--nAtkjusUQ8|আর কোনও কথা না বলে|AarKonoKothaNaaBole|88|12|282|K|10|c
 F5p_-gJ5K3I|তোর মত করে কেউ|Tor Moto Kore Keo||9|145|K|60|
 TfVqyuchc_4||Aamar Raat Pohalo|94|13|231|K|60|r
 7ICC0IicPoI||Jayati||10|259|K|10|c
@@ -2266,12 +1915,9 @@ FY2j4wlfs6Y||Beche Achi Ei Beshi|44||177|D|00|
 FcP3RVSu8GQ||SHUNNO X Mashuq Haque|45||237|D|00|
 IyJUkLN-PYc||Thikthak|60||188|D|10|
 tz3h9BoWqno|পাতা||61||957|D|10|
-5hpPd0-sWqI|চুপচাপ সারাদিন|Chpchap Saradin|59||185|D|10|
 rhUnu38KJFI||All along the watchtower|65||245|D|10|
 GI94Ee41uUU||Tui Chara Eka|32||281|D|00|
-6bXWsQFwC6I||Hridoy khan feat Happy|47||452|D|00|
 lvUoSLtC4Ak||Wada Raha|66||141|D|10|
-oSCTtrlHvgM||Ek Muhurte|34||287|D|00|
 lUROrzUwgms|সুরসম্রাজ্ঞী শ্রদ্ধেয় লতা মুঙেশকরের স্মরণে||26||868|D|80|
 pUthLSJ2F5A||Ki Kore Parle Nondini|33||270|D|00|
 ZIulsnMIOys||live in concert|48||381|D|00|
@@ -2283,7 +1929,6 @@ QNBbSI_Vz3g||Darjeeling|75|9|300|K|80|
 5RHFoL1k1AI||Ayub Bachchu live with Rupam Islam at his residence|85||1137|K|00|
 mUd7ddb-Quk|অবশ|Awbawsh|87||296|K|10|
 6D56_KTrpQA|সেটা আবোল তাবোল|ABOL TABOL|84||292|K|00|
-LLLbehvFAJo|ভালবাসা ছেড়া ফুল|Valobasha Chera Ful||0|351|D|10|
 qSfk-T-x05w||Tumi Bine Akul Poran|51|3|335|D|00|
 bxFbgbHdv2Y||O Kanai Paar Kore De|76|9|2554|K|80|
 k6dJ7n9ohvU|কি কথা বলিব|Ki Kotha Bolibo|9|2|237|D|80|
@@ -2297,13 +1942,10 @@ pCwP74U0AVU|চন্দ্রিমা রাত নিয়ে যাও|Chon
 IKln13P1Fvk|একজন প্রিয়জন|Ekjon Priyojon|23|2|3430|D|80|
 401KdPhyTnY|রূপের কন্যা|Ruper Konna||2|3379|D||
 R7x5N6ZNKps||Samanno Shombol||3|303|D|10|
-0EkfRLBFtIc|প্রাণে মারিলা|Prane Marila||4|329|D|10|
 ILIQT4fE7e0||KAZI SHUVO||5|218|D|10|
-4KfxpuaV6IM||Beche Thakar Jonne||6|378|D|10|
 e7spFGVGyu8|নিঃশ্বাসে তুমি বিশ্বাসে তুমি|Nisshashe Tumi||7|284|D|80|c
 9-CuT-kwuMM|যেন তোমারি কাছে|JENO TOMARI KACHE||8|251|K|00|c
 9rYNk3QgQUo|কাছাকাছি তুই আমি|Kachakachi Tui Ami||9|312|K|60|
-Xr5hRzHYYPk|গুঞ্জনে দোলে যে ভ্রমর|Kishore Kumar, Asha Bhosle|94|9|274|K|60|
 FfhBMORSBBg||Bilu Rakkhosh||10|265|K|10|
 1KIpZ6BAlLw|ভেসে যাই|Bheshe Jai||11|211|K|10|
 uvjizDUTbas|তোমার মুখের হাসি|Tomar Mukher Hashi||12|321|K|00|c
@@ -2324,9 +1966,6 @@ Mh89h6il_po|ঢাকানামা Dhakanama আনন্দমেলা- ঈ�
 3J7uk1Go3T8||Holud Lamp Post|59||168|D|10|
 lRRHYNC_gOI||Tobu Keno|65||178|D|10|
 DvR40ENI5j8||Premer Kolonko|32||214|D|00|
-PvGU6H81OQE||Bhalobasha Ki|47||196|D|00|
-PWQViS1Cycg|তুমি কোন কাননের ফুল|Tumi Kon Kanoner phool|66||256|D|10|r
-zWaqPiCkTaM|নদীপথ|Nodipoth|34||261|D|00|
 QHm0JvN30sc|বউপান্তা !||26||80|D|80|
 XcC2kForoNc||Tumio Kadbe Ekdin- (2002)|33||3574|D|00|
 JF0PXZc2rgo||shukno pata & porabashi live|48||180|D|00|
@@ -2338,7 +1977,6 @@ QrfDrZScIoE|চ্যাপ্টা গোলাপ|Chapta Golap|75|9|297|K|80|
 a6zcmYEmFWI||Ekdol Bondhu|85||265|K|00|
 Hq78YrsvMWs||Kalyani|87||314|K|10|
 ipIwbTQXBh8|SILAJIT এর সঙ্গে সপ্তক॥ এক বিকেল গান||84||848|K|00|
-2X2TtjVEzcg|ভালোবাসে না|Bhalobashena||0|221|D|10|
 yv0hJuIU3tk||Pran Bondhua|51|3|263|D|00|
 YSlNnLHMpjs||Priyatama Mone Rekho|76|9|310|K|80|
 bt7DZw4Cs7w|কয়লা|Koyla|9|2|314|D|80|
@@ -2351,7 +1989,6 @@ uXwpZSJtDWY|শত বরষার জল|Shoto Borshar Jol|13|2|8497|D|80|
 fI4PhO8nqXE|ও দয়াল|O Doyal|23|2|3417|D|80|
 4p_ccdAS6-Y|নিশি রাতে এসো বন্ধু|Nishi Rate Esho Bondhu||2|252|D|10|
 XXBjRpaTKB4|পোড়ামন|Poramon||3|288|D|10|
-YdKzGtLxkV4|স্বপ্ন আমার|Shopno Amar||4|423|D|10|
 a-N4SoX4GI8|কোন অভিযোগ নেই|Kono Ovijog Nei||5|284|D|10|
 sWfBO8jABgk|বেয়াই-বেয়াইন|Beyai Beyain||6|347|D|10|
 HgSPEkNWgPQ|জীবনের চেয়ে বড় প্রেম|Jiboner Cheye Boro||7|364|D|80|c
@@ -2372,27 +2009,21 @@ YdAt82DOjZQ|রাতের শেষ গিটার ছাড়া|RAATER SHE
 r6WACqKcHD8||Hajar Bochor|41||323|D|00|
 i_kwz3Gf1Sk||Summer Blast Concert only Arbo part|42||1094|D|00|
 u1dejLHWC9c||Jajabor -The Switzerland|44||309|D|00|
-cLjELObKK7Q||PRIYO MA @ DARAZ UNPLUGGED|45||214|D|00|
 qEIV-PursjQ||Kobial|60||277|D|10|
 zIfPapteRYU|ধন ধান্য পুষ্প ভরা||61||425|D|10|
 ZxQ_eB2izWk|বিলবোর্ডের নিচে|Billboard Er Niche|59||259|D|10|
 0UXIyAY-mHI||Anmone 2 from Dhaka Rock Fest|65||415|D|10|
 Z9f-qrpbNT0||Shopner Cheyeo Modhur (Electric Piano Cover)|32||240|D|00|
-VuC2y0QVKv0||Mone Thake Moner Manush (Reprise)|47||268|D|00|
 09qjgDu0cT8||Phir Mohabbat|66||228|D|10|
-Qxpwc7YXheo||Age Jodi Jantam|34||392|D|00|
 g5cj2nPABzM||26 May, 2021|26||212|D|80|
 aWkmftcb2-A||Ekhono Majhe Majhe|33||288|D|00|
 qawMoPFC_es||rubban live|48||115|D|00|
 OjCL6KPihng|সুবর্ণ জয়ন্তী অনুষ্ঠান||49||135|D|00|
-3aisyELzt4s|মন ভুইলা|Mon Vuila|68|4|313|D|10|
 cC12InI_48g||Bhinnotar Utshob|58||232|D|10|
 vS3xdh6qANk||Hazar Churashir Maa|74||179|K|80|
-CDn9m9TDSIo||Asamoy|75|9|2743|K|80|
 zIP8vmDGLWA||Rupam Islam & the EKOK-Audience|85||645|K|00|
 QoPdk0TEePA|আমার সব কথা|Amar Shob Kotha|87||294|K|10|
 w-UhtaqHNgI|ছাত্রজীবন|Teachers' Day|84||957|K|00|
-kCXVNxEVVxs|একদিন পোড়াবে আমার অভাব|Ekdin Porabe Amar Ovab||0|311|D|10|
 x4OjU96aAlY||Abhimanyu-Pragya|76|9|1516|K|80|
 AkmW37_Ibdk|দক্ষিণা হাওয়ায় মন|Dokkhina Haway Mon|9|2|304|D|80|
 gLnYURUgFu4|মাগো আমরা তোমার|Mago Amra Tomar|21|1|464|D|80|
@@ -2403,7 +2034,6 @@ sI49MIwjdyc|নৌকা করে রেখো|Nouka Kore Rekho|7|1|358|D|80|
 0mtFmbo2Qak|শিল্পীর জন্য গান|Shilpir Jonno Gaan|20|1|283|D|80|
 UTc1xMsXcoE|মুখে মেখে রং|Mukhe Mekhe Rong||2|298|D|10|
 c3M7ZZC_lAU||Moner Akashe||3|276|D|10|c
-MPng9xODtYE|জমিদার|Jomidar||4|9261|D|10|c
 4GiMguLsxCc||Tui Amar||5|294|D|10|
 rjfWMA4BAaw|মঙ্গলগ্রহে পলাইয়া যাই|Mongolgrohe Polaiya Jai||6|254|D|10|
 AOVNeaTb77M|কত যে তোমাকে বেসেছি ভালো|Koto Je Tomake Beshechi Valo||7|299|D|80|c
@@ -2430,9 +2060,7 @@ iu6s-dCUhtE|প্রেমপত্র||61||479|D|10|
 qCXPv56ANE4|নদী রক্স|Buriganga|59||351|D|10|
 VVDLcu5vTnc||I'm yours|65||264|D|10|
 1H5e017U5Lo||Dishehara Mon|32||224|D|00|
-TuLgITMdwGA||Ami Jani|47||273|D|00|
 8R0JoEEZ2ZM||Taal Se Taal Mila|66||117|D|10|
-WTUvNxkGTXQ||Tip Tip Brishti Covered|34||300|D|00|
 kEqvUVuj5GM|বাংলাদেশ বেতারে রেকর্ডিং এ গিয়ে||26||170|D|80|
 3aVzYqHhqfY||O Allah|33||270|D|00|
 CjHXb_4Y8BU||tumi ki shara dibe live on stage|48||126|D|00|
@@ -2444,7 +2072,6 @@ uwrOa9eveT0||Anjan Dutta & Usha Uthup|75|9|290|K|80|
 9sE2AKwc1fg||Phishphash Juuge|85||445|K|00|
 mjUO0tKpIdA||Girl in a bookstore|87||179|K|10|
 AjDJ2wm7_NQ||SILAJIT'S FRIENDS .........Are you friend of Silajit|84||1038|K|00|
-zu3TsvR5BiA|জীবন গাড়ি|Jibon Gari||0|293|D|10|
 m51v4IFg2kc||Pulak Banerjee|76|9|332|K|80|
 rV4GfCBa0b0|সকাল বিকাল|Sokal Bikal|9|2|234|D|80|
 WlgN0FPSb1E|বৃষ্টিরে বৃষ্টিরে|Brishtyre Brishtyre|21|1|242|D|80|
@@ -2455,8 +2082,6 @@ YQEmKqmGJek||Eito Besh Achi|13|3|293|D|80|
 PAUo0u7CmIo|আমার মনতো বসেনা|Amar Monto Boshena|20|1|418|D|80|
 fEHh6ykZZPs|জ্বালাইয়া গেলা|Jalaiya Gela||2|233|D|10|
 yesDmWeKK5M|আপন ছিলিনা|Apon Chilina||3|327|D|10|
-n_lH_IbU_Zw|ওরা আমাকে ভালো হতে দিলনা|Ora Amake Valo Hote Dilona||4|9060|D|10|c
-gtiK1DVE9s4|খাইরুনলো তোর লম্বা মাথার কেশ|Khairun Lo||5|95|D|10|
 F32XBsR4yUw||Maya Lagaise X Krishno||6|243|D|10|
 SetbJhXSaYc|এ জীবনে যারে চেয়েছি|E Jibone Jarey Cheyechi||7|353|D|80|c
 DoKbuK_llzI|বুঝিনা তো তাই|Bujhina Toh Tai||8|201|K|00|c
@@ -2481,13 +2106,10 @@ _lcvWG6RC-4||Gorbo Bangladesh|45||348|D|00|
 bzqpkqqzfwU|খোয়াবে|Khowabe|59||269|D|10|
 chT0YSPxO6g||The scientist|65||307|D|10|
 0GJTRsI0BGk||MonTui|32||229|D|00|
-ff-zvF6XGsc||Shono|47||285|D|00|
 11H_bxxF-vY||Tera Mera Rishta|66||213|D|10|
-TDRyAXRZysY||Bhanga Gora|34||280|D|00|
 12TdtJHzv8k|হঠাৎ সুজির হালুয়া বানাতে মন চাইলো||26||152|D|80|
 -25ex0Uhyzw|আমি তোমাদের জিয়া|Ami Tomader Zia|33||233|D|00|
 2VjHPlrryUc||Thank you Abbu & Ammu for this awesome and heartwarm|48||338|D|00|
-6CTAesg7pZg||Tui Amar Mon|49|5|174|D|00|
 pUgzUtmggCQ|Jolchi Ami, জ্বলছি আমি|Bidhi Tumi Jibon Dila|68|5|292|D|10|
 50GUz4QB_8I||Baater Aangti|58||204|D|10|
 6JNmtYp5rfU|টেমস এর ধারে|Thames Er Dhare|74||292|K|80|
@@ -2505,14 +2127,10 @@ P00bko1058Y|প্রেমি ও প্রেমি|Premi Premi|7|1|298|D|80|
 j-X2BfNYO9U|আমার দুঃখ আমারই থাক|Amar Dukkho Amari Thak|13|1|319|D|80|
 rkX7EDazHIE|আকাশের নীল কাগজে|Akasher Neel Kagoje|20|1|295|D|80|
 sjeJtpK4tFk|বাপের ব্যাটা হাবিলদার|Harun Kisinger||2|2967|D||
-zlHZvBUad40|বকুল ফুল বকুল ফুল|Bokul Ful Bokul Ful||3|299|D|10|
-8cbB14-cIt8|এই হৃদয়ে|Ei Hridoye||4|238|D|10|
 RzBVKeRWp8A|ও বন্ধুরে|O Bondhure||5|355|D|10|
-61_0eTXUFHQ|স্কুল জীবন|School Jibon||6|326|D|10|
 NiGZKrdSZkM|তুমি কি দেখেছো কভু|Tumi Ki Dekhecho||7|222|D|80|c
 euwNkyEQPHk|ঘুম ঘুম এই চোখে|Ghum Ghum Ei Chokhe||8|269|K|00|c
 dWWHPoUTzco|মন পাখি|Mon Pakhi||9|172|K|60|
-Sw7wdaJektI|এই তো হেথায় কুঞ্জছায়ায়|Ruma Devi|94|9|210|K|60|
 16ZCBqCyEWA||Tomay Ami Mandobasi||10|333|K|10|
 VTFjxAos30Q||Moner Moto||11|297|K|10|
 N3StRrYxOKQ||Tinkuji Ho Tinkuji||12|281|K|00|c
@@ -2521,7 +2139,6 @@ wLqX9PXFYXI||Amon Diney|3||257|D|80|
 _eqeLnniDtI|এ কেমন পরিচয়|E Emon Porichoy|0|2|6967|D|80|
 a-4TvmgoUq8||Miles-Bhalobeshona|1||255|D|80|
 3JFM_-7Zixo||Tumi Ki Akhono Priya|2||213|D|80|
-bVzWSyRt5as|কত রঙের মানুষ আছে|Koto Ronger Manush Ache|4|0|262|D|80|
 gIzAtgeOsvo|বিচ্ছু গিটার ছাড়া|BICHCHU WITHOUT GUITARS|43||291|D|00|
 jnZvkDLTLuE||Shangana Gogone|38||293|D|00|
 T56QCV6yLzs||Bhor|41||323|D|00|
@@ -2531,9 +2148,7 @@ rI2crjKgarM||Shopnoghuri Live in Radio ABC|45||257|D|00|
 XCjFGBi8xos|ছায়া|Chaya|59||228|D|10|
 0vRtfdrcXlQ||Kadbe Bishshoye|65||310|D|10|
 ecev7YysqOA||Habib feat Ferdous Wahid|32||452|D|00|
-537TSARBGNE||Mayabono Biharini|47||239|D|00|
 nOv3qO-rkGw||ABHIJEET SAWANT|66||256|D|10|
-ImNknmJNfSk||Koshter Journal- Bee Emmz Workstation-2018|34||261|D|00|
 k2nsCuZ3dE0|Memories...ইংল্যান্ডে ছোট বোন অন্তরার বাড়ীতে বসে অন্তরার ছে||26||80|D|80|
 teGERBtSIUA|আসলে ভুলতে পারিনি|Ashole Bhulte Parini|33||250|D|00|
 yBli8eWK7jQ|নাচো লাইভ||48||143|D|00|
@@ -2545,7 +2160,6 @@ mvaQOeWzUhY|না রে না শ্রাবণ আর না|Naa Re Naa Shr
 PdejRXcdL6I||The Story of Fossils 1998-2001|85||935|K|00|
 SvsvPLL49aU||Chaka|87||220|K|10|
 MYTV0MAJvog||child|84||119|K|00|
-N2_n9tF9ZpA|দিল আমার|Dil Amar||0|323|D|10|
 3LaUYaEmPH0||Bhalo Koira Bajan Go Dotara|76|9|200|K|80|
 UbhRG8bHwmc|দুই ফোঁটা চোখের পানি|Dui Fota Chokher Pani|9|2|295|D|80|
 eKdDkf8ME9E|স্বপ্ন ছিল প্রজাপতির মতো|Shopno Chilo Projapotir Moto|21|1|267|D|80|
@@ -2555,8 +2169,6 @@ YjpBslVOLyA|চন্দ্রিমা রাত|Chandrima Raat|7|1|266|D|80|
 FNTxQ5aAWoE|রসের কালিয়া|Rosher Kaliya|20|1|235|D|80|
 mR9v5DhSsbU|তামা কাসা|Tama Kasha||2|302|D||
 PSsm2crUfkg||Maa||3|322|D|10|
-2A8RvoY0ZL4|দেখলে বাঁচি নইলে মরি|Dekhle Bachi Noile Mori||4|266|D|10|
-0Fd8Y1NiiHw|পথের কাঁটা|Pother Kata||5|307|D|10|
 G2eULqQM2kg||Tri Vuboner Prio Mohammand||6|308|D|10|
 AJIL-3adzzM|আমার মনেরই ঘরে|Amar Moneri Ghore||7|266|D|80|c
 CdH_cQ1Kts0||Aladdin||8|279|K|00|c
@@ -2570,17 +2182,14 @@ qQneR_ALcYY|গানগুলো একবার শুনে দেখুন||
 WC59NYMHjTo|তারার উঠোনে|Tarar Uthone|0|2|3485|D|80|
 KX2Y9dRJfv8||Rimjhim Brishti Tey|1||190|D|80|
 o_6HsjW9LzM||Stop Genocide|2||354|D|80|
-TEDBeldcP9Q||Tomar Naame Likhe Dilam|4|0|340|D|80|
 HBqY6ZLmHOI|কালবৈশাখী কণ্ঠ ছাড়া|KALBOISHAKHI WITHOUT VOCALS|43||314|D|00|
 Nqu4GOB56sg||Bullet Kingba Kobita|38||292|D|00|
 oM3ci9BEpOc||Olosh Roug|41||321|D|00|
 r8ZYLvThYeU|হিয়া|HIYA|44||239|D|00|
 wunQJ4gcdN8||Godhulir Opare LIVE|45||232|D|00|
 hMckG4ZpoC8|মনের ডানায় ভীষণ শক্তি||61||343|D|10|
-2lCYWrWh878||Ashes live at Radio Next 93.2 FM|59||6088|D|10|
 pI2f_y7NiiA||Chaite paro 1 & 2|65||481|D|10|
 4XSdLouXkk0||Kache Tobu Durey|32||293|D|00|
-HdL08XUgKTY||Obhiman|47||209|D|00|
 9O8vfwOftxw||Kahani Suno 2.0|66||179|D|10|
 oa1UCkPE6dw||Jochhnabihar REPRISE 2021|34||266|D|00|
 bQ9rgSD0Ls4|Memories ...canada তে সবার অনুরোধে গাইলাম ..আমি আপন করিয়া চ||26||245|D|80|
@@ -2594,8 +2203,6 @@ RY7vYXCskv4||Bela Bose|75|9|7917|K|80|
 hpb1vREWva0||Rupam Islam Unplugged: Phire Chaulo|85||269|K|00|
 NEW7KSllBQQ|বিচার|Bichar|87||325|K|10|
 rJh5WJDcVR4||SILA JHOR|84||151|K|00|
-zzIi-bYIpDU|প্রেমের মরা জ্বলে ডোবে না|Premer Mora Jole Dobe Na||0|205|D|10|
-YYIKVUgDQz4|কুমার সানু|Weekend Classics Radio Show|76|9|5347|K|80|
 eqTUx_SX9Zc|টাকা|Taka|9|2|284|D|80|
 vT9psfL7FTA|আঁধারে ফুল ফুটিয়ে|Adhare Ful Futiye|21|1|311|D|80|
 ofXHHUypl2w|রাজ প্রাসাদের সুখ|Alam Ara Minu||1|253|D||
@@ -2604,8 +2211,6 @@ oi1-qpO7tlc|বাংলাদেশ||7|1|261|D|80|
 nImU5auOYSc|যদি চাও দিয়ে|Jodi Chao Diye|20|1|322|D|80|
 LbRXSVybXDg|জাগো জাগো বিশ্ববিবেক|Prathik Nobi||2|256|D||
 GBBSHdjEelA||Badol Diner Prothom Kadom Phool||3|4210|D|10|
-hBET9tEqbh0||Shon Ekta Kotha Boli||4|268|D|10|
-Lcfhh9bvnUk||Hridoyer Ayna||5|260|D|10|
 9Zyo6BeRsL0||Hoyni Bola||6|440|D|10|
 8PNwI1QfOnk|টুকরো টুকরো করে দেখো|Tukro Tukro Kore||7|274|D|80|c
 OOP899DGmJ8||Takey Olpo Kachhe Dakchhi||8|205|K|00|c
@@ -2613,7 +2218,6 @@ VUxfOqoUtSY|মনের নাবিক|Moner Nabik||9|171|K|60|
 eYWkOdFReAE||Harano Sur|94|13|1423|K|60|
 ZfLSoLsgBac||Ekta Siri Bhangar Anko||10|412|K|10|
 Kut5qAIZDgA||Time Machine||11|184|K|10|
-HqaCEcpaEsE|লিখেছিআমার মনেরকবিতা|LikhechhiAmarMonerKobita||12|320|K|00|c
 ty-f7N3wQ2I||Best Of Satinath Mukherjee||13|977|K|60|
 xkLvNVVI93A||Baywarish|3||489|D|80|
 70uxlU4X_Dk||Miles-Pata Jhorey Jay|1||312|D|80|
@@ -2628,13 +2232,10 @@ CEcmr91_I4o||Bedona Live|45||307|D|00|
 ofbacUQmfVg||Ashes live 'kemon acho' at Government Muslim High Sc|59||402|D|10|
 rHydoKsaMW8||All I want|65||301|D|10|
 76purhfT9eE||Golaper Din ft. Nancy|32||279|D|00|
-eNYGY-Vn-_c||Bolcho Na Keno|47||494|D|00|
 IEB5MzPcWP0||Main Agar Kahoon|66||185|D|10|
-Kyn-llyEtDY|নিঃসঙ্গতা|Nishshongota|34||260|D|00|
 JpNtEFWKujo|ঝটপট লাউ চিংড়ী বানাতে ইচ্ছে হ’লো||26||206|D|80|
 8fD-NvVYvEc||Misti Re Tui|33||225|D|00|
 3b2-INYlPNk||OFF STAGE MILA WM9 1Mbps Download PAL ConstrainedVBR|48||85|D|00|
-d1zItGxekHc||Garden Garden|49|6|270|D|00|
 AZJKaGkRufw||Rasta|68|6|324|D|10|
 mZrL1a05xME||Murir Tin Animation|58||252|D|10|
 cvbdQ4o-7mU||Ese Chile|74||207|K|80|r
@@ -2642,8 +2243,6 @@ x9gXOGDN5kM||Anjan Dutta and Kabir Suman|75|9|211|K|80|f
 pimjFlZW5DI|নীল নারী|Neel Nari|85||216|K|00|
 nBFi-KoOhU0||Mehman|87||278|K|10|
 zjnD-pbDL7k||Bhari Megh original Karaoke|84||162|K|00|
-Ymg3cOl2lgM|কথা কন ঠিক না বেঠিক, Sochi Shams|Kotha Kon Thik Na Bethik||0|137|D|10|
-jOcg7QkO_o0|তোমার সুরে সুর বেঁধেছি||76|9|257|K|80|
 yIxVAEzUFAw|সুখের কথা দুঃখের কথা|Sukher Kotha Dukher Kotha|9|2|236|D|80|
 FIHyFYmb_oc|রঙ্গিলা শ্যামরে|Rangila Shyamre|21|1|209|D|80|
 0tOjrgwonzk|আমার এই জীবন মরণ|Palash Ft. Alam Ara Minu||1|398|D||
@@ -2651,21 +2250,17 @@ p29BpoF2oEg|এতো ভালোবাসি তোমায়|Eto Bhalobashi
 NdKJsAs2JzM|তাল পাখাটা|Taal Pakhata|7|2|274|D|80|
 c4aiZiUzhdY|জলজ খেলা|Joloj Khela||2|307|D||
 q1MGfTiXqpk||Shuvo Bibaho||3|310|D|10|c
-TdY282SkTXs|সোনা পাখি ২|Sona Pakhi 2||4|368|D|10|
 1v1ncljjlE8|সব পাখি|SHOB PAKHI||5|360|D|10|
-dfdJqemmtAc|দোতারা|Dotara||6|279|D|10|
 yhbUFBQDePw|সব কিছুরই শুরু আছে|Sob Kichuri Shuru Ache||7|266|D|80|c
 qQa077gLFJo|আওয়ারা দিল|Awaara Dil||8|176|K|00|c
 Z-kRSFWmIcQ|ডাকনাম|Daaknaam||9|204|K|60|
 o49UnzBmxVg||Joriye Dhorechhi Jare|94|13|197|K|60|
 zyP6yI1UFXc||Best of Bengali Songs 2016||10|4536|K|10|
 6086xYZAH6k||Toke Bhule Jabo||11|300|K|10|
-Ov_SAJO2AYs|যেও না আমায় ছেড়ে|Jeo Naa Amay Chhere||12|300|K|00|c
 6lScVMcHRjg||Nizamuddin||13|323|K|60|f
 cplW2yB-XHc||Pothchola|3||369|D|80|
 3AOxL_4joK8||Ei To Shei Din|1||310|D|80|
 z0cZ0y9Kyu8||Haat baralei Bondhu Hobo|2||339|D|80|
-x85bSZZUgm4||Chakku Maira|4|0|274|D|80|c
 8SljVILEOak|বুদ্ধিহত্যা গিটার ছাড়া|BUDDHIHOTTA WITHOUT GUITARS|43||278|D|00|
 xkusnLztasA||Fule Fule|38||236|D|00|
 V4wGpwrXLrQ||Nemesis Stories • Gonojowar|41||441|D|00|
@@ -2675,21 +2270,17 @@ rOMbxU1lJCE|এসব দেখি কানার হাটবাজার||61|
 jenNv2tfXk4||Ashes live Shey Amare at Daffodil International Univ|59||196|D|10|
 uw_fw1QLbFE||avoidRafa entire set|65||2115|D|10|
 ll_xPG0Qm70||Keno Ajo Mon|32||293|D|00|
-DEUXRNFV3-E||Antora Rahman|47||302|D|00|
 wsTXtW2U70A||Ya Rasul Allah|66||221|D|10|
-FuKK4gkGq_M|Hoyto Kono Ekdin- বাপ্পা মজুমদার- হয়তো কোনো একদিন- 2025||34||196|D|00|
 FlIba89qyrU||Jaabe Jodi chole jao|26||231|D|80|
 u8k0a5suZog||Premer Golpo|33||281|D|00|
 KdJs0KQoMVk||Dola De Re live with the audience|48||239|D|00|
 cjv6OAHIpWw|দুষ্টু কোকিল|Dushtu Kokil|49|8|218|D|00|c
-eruZOno9yn4|অনুশোচনা|Onushochona|68|0|327|D|10|
 EAF8KY3dgOo||Karar Oi Louho Kopat|58||202|D|10|
 2OgjSkUImAs|কাব্য নয়|Kabyo Noy|74||206|K|80|
 jy9498dtlpo|ক্ষ্যাপা শহর|Khyapa Shahar|75|9|316|K|80|
 hsIlseJWZDo||AMRA HARINA|85||406|K|00|
 sSwy7sXfRl8||Tistaan 3|87||272|K|10|
 zvxaVxi28A4|বিশ বিষ|ANTENNA|84||102|K|00|
-uGZ8KqXTL18|আর বউয়া হালা|Ar Bowa Hala||0|186|D|10|
 jW8OSt_Heas||Ma Tor Kato Rango Dekhbo Bal|76|9|222|K|80|
 Nk8w7ZPXIY8|তালা চাবি|Tala Chabi|9|2|2341|D|80|
 ldSz3f8yYYY|চোখে চোখে কথা বলো|Chokhe Chokhe Kotha Bolo|21|1|321|D|80|
@@ -2698,21 +2289,17 @@ ldSz3f8yYYY|চোখে চোখে কথা বলো|Chokhe Chokhe Kotha Bo
 vVtfzVedV6Y|আমি একা|Ami Eka|7|2|290|D|80|
 bY9suNwAs5w|প্রেমহারা প্রেমিক|Pathik Nobi||2|249|D|10|
 k5NyXYc1R3w||Hamiloner Pagla Bashi||3|323|D|10|c
-F07oek8XETY|অবুঝ মন|Obujh Mon||4|346|D|10|
 NR8v-GdKGOI|ও টুনির মা|O Tunir Ma||5|201|D|10|
-LoQKEkrGVRQ||Golpota Emoni||6|279|D|10|
 nmn4aiDe4jg|আমার মনের ময়ূরী আয়রে|Amar Moner Moyuri Ayre||7|245|D|80|c
 SF89uGTBo-o|ফাগুন হাওয়ায় হাওয়ায়|Phagun Haway Haway||8|242|K|00|r
 QZCS4FMN2X4|মা|Maa||9|213|K|60|c
 4d8yVmYdFKI||Aaha Ki Darun Dekhte|94|13|159|K|60|c
 Cap1O5ZtapU|মন|Kuasha Jakhon||10|168|K|10|
 E1TNK0jAGpI||Mon Bhese Jae (M)||11|280|K|10|
-xm0l1ph3xRs||Priyanka T||12|267|K|00|c
 J6EjmpSdXfA||Pagal Haowa||13|224|K|60|
 3qQlzYmlHE4||Nei Tumi|3||339|D|80|
 Yh5l15htMb4||Miles-Premer Agoon Jalo|1||245|D|80|
 rqRpLLEDlMs|কেমন আছো||2||326|D|80|
-K8Lmr3vrgWE|আসা যাওয়া|Asha Jaoa|4|0|301|D|80|
 OUnwd94R2sY|বিচ্ছু কণ্ঠ ছাড়া|BICHCHU WITHOUT VOCALS|43||289|D|00|
 3xCXQpKyoAE||Pori|38||292|D|00|
 7Rvkl4l7UVA||Dour|41||175|D|00|
@@ -2724,7 +2311,6 @@ PZ6AbJlvS4I||Always|65||362|D|10|
 triH6ECZmBM||Kon Kheyale|32||212|D|00|
 5LDWjrUV9pA||Bolona|47||373|D|00|
 tJizfh18kNE||Valobashi Shudhu Tomare|66||232|D|10|
-zd0EDGpU2No||Raater Train|34||256|D|00|
 28PsK2s-ckI||Bondhutto thaak omolin friendship forever|26||157|D|80|
 FZNX_IMDGuM||Meril Prothom Program|33||262|D|00|
 ODfArCpswwc||STAGE IS MY HOME|48||140|D|00|
@@ -2735,8 +2321,6 @@ vHlfbMtwJPU||Shunte Ki Chao|75|9|365|K|80|
 tzdBurd5cJs||Boi Chor|85||254|K|00|
 C5La9Ea7gcU||Kemon Achho Annie Hall?|87||237|K|10|
 H0bK0aTTu6E||Challenge of the Century|84||264|K|00|
-VKgiwUg0kjk|বাকি বাট্টা|Baki Batta||0|200|D|10|
-dPrI2Mhp9b0|তুমি জানোনা নাকি বোঝোনা||76|9|284|K|80|
 8dHVrOCFOw0|আউলা চুলে বাউলা কথা|Aula Chule Baula Kotha|9|2|2608|D|80|f
 TIM8DByFDPc|এখনো রাত কাটে|Ekhono Raat Kate|21|1|305|D|80|
 3PFP9VZbots|আমি একা বড় একা|Ami Eka Boro Eka||1|394|D||
@@ -2744,7 +2328,6 @@ tm7nRZX0qm0|এক নয়নে|Ek Noyone|16|2|268|D|80|
 xMWEMOfqQCs|দূরে কোথাও|Dure Kothao|7|2|275|D|80|
 3VksQ-4KpFg|তিন পাগল|Tin Pagol||2|241|D||f
 uweO3lxtFIU|মায়াবতী ময়না|Mayaboti Moyna||3|228|D|10|
-sP2dqDD5gco|জ্বালা|Jala||4|213|D|10|
 UZ4PnGiS0L4|তবুও|Tobuo||5|293|D|10|
 AYpecxs1OuI||Bachbo Bolo Kivabe||6|264|D|10|
 qVakmrWr94c|দেখলে তোরে মনটা বলে|Dekhle Tore Monta||7|246|D|80|c
@@ -2753,7 +2336,6 @@ HWgD1Q5kF7I|কত মায়া|Kato Maya||9|195|K|60|
 k4LF0dleLzo||Hemanta Asha Sandhya Arati|94|13|2227|K|60|
 3hwHywsu850||Meher Aali||10|158|K|10|c
 9A93xbo-Av0||Piriti Baindheche Holdi||11|147|K|10|
-KFjiSA8rDgE|আমি দিন গুনেছি|AmiDinGunechhi||12|342|K|00|c
 Uw_N9Jku2lY||Namo Debyoi Mahadebyoi||13|225|K|60|
 Li7RxkbABXE||Nei Proyojon|3||232|D|80|
 5qnjmv2-bsE||Asha Nirasha|1||299|D|80|
@@ -2768,13 +2350,10 @@ nEM1XbKOGrY|10 আর নাই কেউ|Aar Nai Keu|61||357|D|10|
 kbVIOBIYLS8|ছয় বছর পর বিক্রি হচ্ছে ছারপোকা এ্যালবামের অবশিষ্ট কিছু সিডি||59||322|D|10|
 eS56OsL5mUE||Mon Tore|65||327|D|10|
 GdGb1ICdz88||Bhalobashar Ochin Pothe|32||216|D|00|
-og8FpeQ6EgM||Keno|47||244|D|00|
 _kqE9kNuJ64||Tui Ki Amar Hobi Re|66||102|D|10|
-Lp1_2CP77-E||Chaicho Jokhon- Bappa Mazumder|34||281|D|00|
 HYVXcOLECj4||We miss u The Legend|26||258|D|80|
 x7KUJsLh9LY||Tumie Valobashoni- (2004)|33||3463|D|00|
 UNZ-aKDfjFw||Jatrabala|48||257|D|00|
-k-ECe93cSDc||Ariyan|49|0|363|D|00|
 bf8dgmQGWK0||Arnob meets a magical crowd #RealMagic|58||129|D|10|
 IgK1DMRl4lQ||Du Chokhe Raat|74||224|K|80|
 CN5HNDv-InU||Haripada|75|9|289|K|80|
@@ -2782,16 +2361,12 @@ wl521kFQt0U||Ekhon Onek Raat|85||648|K|00|
 1ACd7DnWbYc||Kawpaler Bhaanje|87||257|K|10|
 S7-xki4q3aY||Najrul Manch, Kolkata|84||105|K|00|
 XftWAa4VaI4|বধুয়া|Bodhua||0|261|D|10|
-csQSyA9Cz90|তোমার হাসিতে বঁধু||76|9|335|K|80|
 4Psm_S_G2Vg|শ্যাম কালিয়ার গান|Shyam Kaliyar Gaan|9|2|282|D|80|
 p5_OMA4jI04|শঙ্খ নদীর মাঝি|Shogkho Nodir Majhi|21|1|2405|D|80|
 L_bKduQkGhY|দোলে ফুল দোলে মন|Dole Ful Dole Mon||1|295|D||
 2Xl2o3ku5Hs|ও আমার দরদী|O Amar Dorodi|16|2|268|D|80|
 75JQzJHBHo0|চলো বৃন্দাবনে|Cholo Brindabone|7|2|239|D|80|
 S-v1ZuFlT7U|নিশি কালো মেঘ|Nishi Kalo Megh||2|202|D|10|
-n9EURJSmqkk|তোমার আমার ভালোবাসার|Vagge Nei Amar||3|303|D|10|
-YOEeYZmSSpo|অতলে অতলে|OTOLE OTOLE||4|278|D|10|
-U1l2M9A0jUo|বহুকাল|Bohukal||5|336|D|10|
 rrcW0SrE8iY|আসমানী|Asmani||6|275|D|10|
 WobIf9_Cnqg|পৃথিবীতে প্রথমত আসা|Prithibite Prothomoto Asha||7|352|D|80|c
 bnFiJ_e_dEg|তুমি আশে পাশে|Tumi Aashe Paashe||8|279|K|00|c
@@ -2799,7 +2374,6 @@ DOqS_mOYxdo|যখন এসেছিলে|Jakhan Esechile||9|276|K|60|r
 MbMVHImWUGU||Shikhte Tomay Hobei|94|13|209|K|60|
 Z0e9iatmjsA|মনে করি আসাম যাবো|Mone Kori Assam Jabo||10|261|K|10|
 5S8QMIaCcUo||Dheere Dheere||11|225|K|10|
-13PSQ31fuaw||Khiladi||12|254|K|00|c
 OBchxvjWtEA|আগমনী|||13|2284|K|60|
 hFbs4kudY4M||Omanush|3||374|D|80|
 I8uACl9RdjE||Amay Dekona|1||289|D|80|
@@ -2812,20 +2386,15 @@ vZ19xYOy2qs|আকাশ মাটি জলে নতুন যন্ত্র 
 AKIjppzfTto||12 years of Ashes|59||210|D|10|
 CbH33_e29lE||Koshto|65||369|D|10|
 gpIN-f98Ghs||Nishi Furay Na (Remix)|32||278|D|00|
-_CGFk9HfYCA||Mon Deuley (Reprise)|47||206|D|00|
-y3BCosKO28E|আমার একটা নদী ছিল|Amar Ekta Nodi Chilo|66||200|D|10|
-BJWQitxUxa8||Elomelo Hoye Gelo- Bappa Mazumder- Bee Emmz Workstat|34||266|D|00|
 7BmyDvWyA0g||Lockdown a bhoktoder abdare saminar birthday celebra|26||281|D|80|
 JY5TzmLi-oo||Shukhe Theko Tumi Bandhobi- (2003)|33||3501|D|00|
 0M9au_RoEMo||SK Govt. Girls High School 2nd Reunion|48||149|D|00|
-rwU04MfnxIw|হিমেল হাওয়া|Himel Hawa|49|0|303|D|00|
 QFbpPZ0w_vo||Bloopers|58||297|D|10|
 4jlLmaaMjMU|দুঃসাহসে|Dusshahoshe|74||263|K|80|
 KybONJt2P1o||Ekdin Brishtite|75|9|331|K|80|
 rt9iyFytZKM||Long Drive-e Wrong Drive-e― A Clip|85||162|K|00|
 MfxtfLqbQuY||Kagoje Mawgoje|87||229|K|10|
 aO-f3ACQHTQ||SILAJIT's|84||229|K|00|
-_06rC6QMEVg|আসমানে যাইওনারে বন্ধু|Asmane Jaiona Re Bondhu||0|348|D|10|
 n9D3_SHf5ok||Tui Naki Ma Dayamoyee|76|9|286|K|80|
 7s_h3tBu4IY|শুকনো পাতা|Shukno Pata|9|2|237|D|80|
 qvuWalvoY5Q|চাঁদনী রাতে|Chadni Raate|21|1|258|D|80|
@@ -2853,19 +2422,15 @@ xIJ79BzOoiQ||Obak Valobasha (Tribute)|38||359|D|00|
 b4bNQr4sXMg||Chirkutt from Bangladesh is at the BIG SXSW, Austin |44||301|D|00|
 kJZ5cJ5NCQE||GP Tune Factory (Channel 9)|45||240|D|00|
 ne84P3G2uME|প্রার্থনা Prarthona||61||402|D|10|
-HjLx0HC1K6o||Ashes live Tarabati at Radio Next|59||190|D|10|
 dLzGO11zER4||Char Dewal|65||241|D|10|
 -6ZkhEgZ7WU||Tomar Premey|32||292|D|00|
 gP5nVo1iyic||Hahakaar (Acoustic Version)|47||288|D|00|
-5RpfDcBekIw|ভালোবাসি মা|Bhalobashi Maa|66||401|D|10|
-3TpZTJ8sf0Y||Eki Shohore- Bappa Mazumder|34||303|D|00|
 6XPaXO1n1Zk||Ajker bhor... haowa|26||186|D|80|
 RJn97zVOmq8||Tumie Mone Rakhoni- (2003)|33||3447|D|00|
 J-Nwbv_ZfJM|বাপুরাম সাপুরে|Bapuram Sapure|48||370|D|00|
 WOTly8BymJ0|মাঘ গেলো|Magh Gelo|49|2|247|D|00|
 v47kvhIYyU4||Beyond Borders|58||289|D|10|
 7uSmoJgRSuo||Punornirbachito|74||156|K|80|
-6d3SZ0TSIE8||Weekend Classics Radio Show|75|9|4996|K|80|
 vykrg4IVaoQ||Elaka Knaapbe|85||285|K|00|
 ZLdcKMKGQXk||Second Sex|87||350|K|10|
 TuGAegKPkIo||Stop Violence Against Stray Animals|84||213|K|00|
@@ -2878,7 +2443,6 @@ c99IvL7nSbA|মরার পরে পোড়াইবো|Morar Pore Poraibo|1
 Kp8I-FEWTOc|হার জিত|Har Jit|7|2|237|D|80|
 2c_q20sF7YE||Somoyer Bhalobasha||2|410|D|10|
 mqsng5E8clE|আমার ভাঙা ঘরে|Amar Vanga Ghore||3|349|D|10|
-mYGwGazBChQ|মিনিস্টার|Minister||4|8865|D|10|c
 gQcQIHGLFCA||KI MAYA||5|239|D|10|
 XvJT6vb_wiU|অভিমান|Oviman||6|210|D|10|
 T1w61tQKdLU|চোখের দরজা খুলে|Chokher Dorja Khule||7|269|D|80|c
@@ -2899,10 +2463,7 @@ qxcLidegnGQ||SHUNNO x KAAVISH x ARNOB live in Dhaka|45||91|D|00|
 AXogV9ajHe4|বাংলার মুখ||61||420|D|10|
 PVw3ghE8XFY||Ashes live Nijer Jonno at Yamaha|59||284|D|10|
 e85Caba9I64||Shobuj Kolponay|65||409|D|10|
-tYJWJqIMm6k||Ek Jamuna|32||289|D|00|
-iXS9NWCdOD4||Bodle Gechi|47||295|D|00|
 00p2cxvy0nw|যখন আমি থাকবো না কো|Jokhon Ami Thakbo Na ko|66||169|D|10|
-Rr4RSN7M82I||Shob Chup|34||249|D|00|
 K0yqM9fiPs8|বাংলাদেশ টেলিভিশনের shooting এ||26||441|D|80|
 qvJLnFPeBnQ|জানেমান|Janeman|33||169|D|00|
 FVTnynx71To||After Show Dine Out with the Entire Team of MILA|48||560|D|00|
@@ -2912,7 +2473,6 @@ rUjqH3hERyw|দেখে যা|Dekhe Jaa|74||297|K|80|
 qDwYbbu_1Zw||Ghorbondi Aekla Ghor|85||243|K|00|
 Re9ddsN8bPE||Guhamanobir Gaan|87||289|K|10|
 d-iVL6RjYwk||Dewaler O Ache Kaan|84||202|K|00|
-N78UN-E-Uo0|পাখি উড়াল দিছে রে|Pakhi Ural Diche Re||0|392|D|10|
 O5dafy7BeTg||Baje Oi Telephone|76|13|162|K|80|c
 7YPZJxV5-6c|শিরায় শিরায়|Shiray Shiray|9|2|229|D|80|
 h8A8L7i2Qhs|কি যাদু|Ki Jadu|21|1|337|D|80|
@@ -2921,16 +2481,13 @@ ftsvmnajWNQ|আসমান জমিন চন্দ্র তারা|Asman J
 ACz7rKtHOPs|তোমাকে আজ|Tomake Aaj|7|2|319|D|80|
 RKAzzrcuW6g|সেই মেয়েটি|Shei Meyeti||2|294|D|10|
 RV1D8lri56o|চাঁদনী পসরে কে আমায় স্মরণ করে|Chandni Poshore||3|244|D|10|
-h3j0nz8786w|জনম জনম|Jonom Jonom||4|338|D|10|
 XBnbSssz87w||Norom Batashe||5|296|D|10|
-ntb-E86aL94|আমার কষ্টের জল|Amar Koshter Jol||6|297|D|10|
 Qcd1L3IAokI|কতো ভালোবাসি আমি|Koto Bhalobashi Ami||7|356|D|80|c
 mGBqYccu8Rg|ও বন্ধু তুমি শুনতে কি পাও|O Bondhu Tumi Sunte Ki Pao||8|375|K|00|c
 NCOoG2wRdN0|ওরা বলে গেছে|Ora Boley Geche||9|271|K|60|
 -5kQqTl9ml0||Karo Keu Naiko Aami|94|13|287|K|60|c
 MvBUIU9ZkqA||Monta Ahare||10|207|K|10|
 QtnD10k7P8g||Ma Dugga Elo||11|220|K|10|
-iFnx8CMEmPc|সাথী এত ভালোবাসা|Sathi Eto Bhalobasha||12|296|K|00|c
 SlzLoMKEjw0||Ami Bonoful Go||13|206|K|60|c
 PEv1aEyY9tg||Shadhikar|3||301|D|80|
 K7J8IkUIqPE||Ghorey Loiya Jao|1||368|D|80|
@@ -2943,9 +2500,7 @@ QSRdTZAmcg4|অবরুদ্ধ দিনের গান||61||299|D|10|
 mgTzTunMNkY||Ashes live in Comilla ( 2021)|59||405|D|10|
 JJ55XSwSiOk||Forever and one|65||235|D|10|
 3nMPtmGZxec||Piriter Ektara|32||315|D|00|
-Z4weGvtImT0||Hey Jibon|47||335|D|00|
 xJz9h4RqN6E||Love|66||201|D|10|
-39iqY1I90_Y|মন ভালো|Bappa Mazumder Ft. Kona|34||268|D|00|
 cOtFwIplifY||Jhinuk fota shagor belae making|26||573|D|80|
 VmwFiSdviNg||Bachbona- (2005)|33||3384|D|00|
 D5Rk70HvqyA||Dhaka Reporters Unity Family Day Picnic|48||277|D|00|
@@ -2955,7 +2510,6 @@ E2GLM8my5hc|রঙ পেন্সিল|Rang Pencil|75|9|258|K|80|
 wflkqvji-fU||Drugs Birodhi Gaan|85||281|K|00|
 yXoHJY_moqw||Jey Aalaap|87||238|K|10|
 hhhM1zf0Dwc||COVID19|84||510|K|00|
-jnzsFBuziVY|দেহ ডিঙ্গি|Deho Dingi||0|355|D|10|
 jqRkBhPE_Gw||Alka Yagnik|76|13|1553|K|80|c
 HndKt1xXsb8|কিছু কথা|Kichu Kotha|21|1|260|D|80|
 W0jkFDakb6Y|যে বাতাসে ফোটে ফুল|Jey Batase Fotey Ful||1|288|D||
@@ -2963,16 +2517,13 @@ WvqgfAvp68w|মিষ্টি মেয়ে|Mishti Meye|16|2|317|D|80|
 wxa0rDk_xlc|তাজমহল|Tajmohol|7|2|275|D|80|
 GM-QJdJIwxg|জীবনে মরণে তোমাকে চাই|Jibone Morone Tomake Chai||2|262|D|10|
 39xCGxvVO6E||O Amar Ural Pongkhire||3|239|D|10|c
-6Wqun3po4M4|অল্প অল্প করে|Olpo Olpo Kore||4|276|D|10|
 yexDat3O3FQ|অভিমান|ABHIMAN||5|265|D|10|
-VwCjOilCtCs||Poramon||6|251|D|10|
 M6DI2nI7zEo|যতই দাওগো|Jotoi Daogo||7|343|D|80|c
 7T9THjZ-X1Q|মিথ্যে কথা|Mithye Kotha||8|284|K|00|c
 IpLprGG6E2M|নিজামুদ্দিন আউলিয়া|Nizamuddin Auliya||9|447|K|60|
 v8OcH2KdhPI||Amar Pujar Phool|94|13|235|K|60|
 B8pZsvcB1X4||Ashok Singh, Subhechha Mohanty||10|254|K|10|
 eEet3L3REa8||Ebar Pujoy||11|309|K|10|
-k7Zv0ve24F8|সোনিয়ে তু জানিয়ে তু|Soniye Tu Janiye Tu||12|270|K|00|c
 KGDw7hp4NB8|কৃষ্ণ আমার প্রান|||13|4143|K|60|
 urFttnXbU-o||Mrittu Aligi|3||332|D|80|
 KyO_gaCSN78||Miles-Jaatio Shongiter Ditio Line|1||223|D|80|
@@ -2986,7 +2537,6 @@ bk3M3nP8C-o|ধুলাবালি|Dhulabali|59||201|D|10|
 MTpjb4sHzaU||Lucky|65||189|D|10|
 JHc3Y_zpXQA||Tori Premer Choay|32||231|D|00|
 Ze6SWkJnS48||Shada Kalo|47||178|D|00|
-DF4hOPKsESU||The Evolution of Imran Mahmudul|66||944|D|10|
 RkvwsK6fJL0|অবশেষে|Obosheshe|34||262|D|00|
 dh3Z-39ZxAo||Ekushe tv channel a shooting er aage|26||188|D|80|
 Y_IIXznqXiU|প্রেমের আগুনে|Premer Agune|33||284|D|00|
@@ -2997,7 +2547,6 @@ ijTshYW6zeM||Mary Ann|75|9|258|K|80|
 WUqD1M-25Js||Obhinoy|85||429|K|00|c
 zmXLCfJbscM||Regular Guy|87||197|K|10|
 bH7C2ITkeI4|নবাগভ|rock|84||154|K|00|
-01pa2rlxL6w||Dil Diya Jare||0|283|D|10|
 4FDT5pTcMrs||Bukete Amar Uthlo|76|13|2048|K|80|
 N0pHQPzwplU|হৃদয়ের আঙিনায়|Hridoye Anginay|21|1|261|D|80|
 ctwZSvIUItM|পৃথিবীর সব|Prithibir Shob||1|264|D||
@@ -3005,7 +2554,6 @@ ctwZSvIUItM|পৃথিবীর সব|Prithibir Shob||1|264|D||
 e8mXbqgkzIs|তুমি ছিলে|Tumi Chile|7|2|242|D|80|
 BShBZY-QHYI|রক্ত জবা হাসে|Rokto Joba Hashe||2|214|D|10|
 NsHjx-OVodM|দূর দ্বীপ বাসিনী|Dur Deepobashini||3|314|D|10|c
-SryOctkHNZo|একলা হলেই বুঝতে পারি|Ekla Holei Bujhte Pari||4|262|D|10|
 LOAvVP3hnmI||Ek Muhurter Shunnota||5|315|D|10|
 vmvr9Z9tRlk|মন|MON||6|229|D|10|
 v5O5SqqihhY|মনতো বোঝোনা|Monto Bojhona||7|198|D|80|c
@@ -3014,7 +2562,6 @@ kfX_qzkBEUk|প্রেম কীসে হয়|Prem Kishe Hoy||9|289|K|60|
 AWyi274F34Q||Ek Je Chhilo Rajputtur|94|13|201|K|60|r
 pAZ-LXhlXR0||Sab Loke Koy Lalan Ki Jaat Ei Sansare||10|212|K|10|f
 9XivmI4fB0g||Bhalobasar Gaan||11|255|K|10|
-03QJQzSNz3o||Mad I Am Mad||12|234|K|00|c
 USTjQeVAJf8||Araindam Guha||13|2796|K|60|f
 4enCL0F5aVE||Bondhu|3||292|D|80|
 TNT_9edKZto||Miles-Gunjon Shuni|1||238|D|80|
@@ -3027,9 +2574,7 @@ OpbCHGaqI0c|চাঁদ মামা|Chad Mama|61||254|D|10|
 bluPzaw87co||Ashes Live at UITS|59||476|D|10|
 Eghv4Z7yaRQ||Anmone 1|65||302|D|10|
 fCp-NIKMj60||Romantic Lagey|32||214|D|00|
-XaaS18HrMAE||Ki Je Jatona|47||304|D|00|
 qAHuDc9b_rg|বলতে বলতে চলতে চলতে|Bolte Bolte Cholte Cholte (Reprise)|66||192|D|10|
-Jh95Bg7rRDQ|ফিরে এসো||34||324|D|00|
 NtYUv3gTFqo||Memories..dr. orponer mishti konthhe bhoktir gaan.. |26||180|D|80|
 ojQ5UCDdej4||Shokal Belar Roddur|33||2388|D|00|
 LlbgKLc_YzY||Just Jamming|48||294|D|00|
@@ -3039,7 +2584,6 @@ gGJvKdLixNU||Kolkata 16|75|9|297|K|80|
 wJl-9dcg8vs||Khnoro Aamar Fossil|85||3077|K|00|
 aQjzn6UNsGw||Miss Understanding|87||187|K|10|
 Ww3IQOYYksI|উম পেয়েছে বাড়ি যা||84||139|K|00|
-mNp9tZXcRLg|যৌবন গেলে আর প্রেম হবে না|Joubon Gele Prem Hobena||0|271|D|10|
 E4TL0XhWFQo||Moner Canvas|76|13|206|K|80|c
 siImriEY-sM|মিষ্টি কথায়|Misty Kothay|21|2|227|D|80|
 gtgsc8dp_fc|এই রাত তোমার আমার|Ei Rat Tomar Amar||1|241|D||
@@ -3054,7 +2598,6 @@ hmHDqaePFdU|মেলার গান|Melar Gaan||8|400|K|00|c
 SYzcYz_XgFI|পুরোনো শহর|Purono Sahor||9|250|K|60|
 6s7UTgFulX8||||10|351|K|10|
 dVGJhuqJ1t4||Bol Na Mon||11|248|K|10|
-FmVzAlcf8UE|ভাইজান ঈদে এলো রে|Shakib Khan||12|221|K|00|c
 3OVrmauWy9s||Baithaki Rabi||13|4036|K|60|r
 FEa0zuGZAjc||Ma|3||337|D|80|
 tVBkOz2oYkw||Shopnil Ei Raatey|1||316|D|80|
@@ -3067,25 +2610,19 @@ mwfenE9xM_k||Sritir Chhera Patai LIVE at RadioABC|45||208|D|00|
 j01ZCeJc3o0||Ashes Live ' Kemon Acho' at concert for Taslima ( 20|59||300|D|10|
 e4vfhgF1yeQ||Torun turki|65||280|D|10|
 WGcnz0HNe2Y||Urey Cholechi|32||215|D|00|
-aPwgCPONThk||Hey Jibon (Piano Version)|47||296|D|00|
-2gJbRNuZjMs|যদি হাতটা ধরো|Jodi Hatta Dhoro|66||222|D|10|
-rL0M1450C-c||Legends of Rock|34||321|D|00|
 Isc77ASmAjw||Lake Tahoe, California USA|26||140|D|80|
 UBBnWuoX4HI||Oporupa|33||338|D|00|
 DTkp8aR1CXU||Mila Jatrabala Live From The Cruise Ship|48||153|D|00|
 W_WT7qv8Yz8|আজ অবেলায়|Aaj Awbelaay|74||303|K|80|
-3zrDvcT-hKE||Purono Guitar|75|9|294|K|80|
 ODoYC3oF-T4||Rupam Islam Unplugged: Cholo Aaj Dekhbo tomar Baari|85||209|K|00|
 gqpi5MiUAXk|এলাকা কাঁপবে|Elaka Kanpbe|87||286|K|10|
 7G7nVWyUmYA||HAVELI presents SILAJIT's YEAH|84||175|K|00|
-dqpk6Dqlj4A|যৌবন কালে সোয়ামী পাইলাম না|Joubonkale Shuyami Pailam Na||0|276|D|10|
 _jamyzv8NzU||Anwesha|76|13|2485|K|80|c
 eIGiW2TEOQQ|ভালোবাসার চিঠি||21|2|347|D|80|
 juAe7GfBk0A|বুকের ভিতর তুমি|Buker Vitor Tumi||1|327|D||
 dN6E8jTRARM|আমি মরার আগে|Ami Morar Age|16|2|246|D|80|
 p_m8Gx7CKSc|মাটির মন|Matir Mon|7|2|312|D|80|
 WvKdy8_5YR8|অভিমান|Partha Barua||2|276|D||
-4_Gci0JnQX8||Baul Sukumar||3|246|D|10|f
 1Tbksp56GfA||Ki Kore Bojhai||5|358|D|10|
 RzrOPVnkQqA|দাগা|Daga||6|302|D|10|
 C_jSdxRKj50|এই মন তোমাকে দিলাম|Ei mon Tomake Dilam||7|207|D|80|c
@@ -3106,9 +2643,7 @@ QujVrlQ-rq0||Deepto TV EID live 2020|61||6446|D|10|
 qfV-jG9iO5E||Ashes live Shey Amare at Town Hall in Comilla|59||165|D|10|
 w-jYKA3S5E8||Our experience at Toggi Fun World|65||552|D|10|
 YfOQzalMwQU||Tor Du Chokhe|32||220|D|00|
-iz3r7RcKdSE||Nirbhik Joddha|47||319|D|00|
 -dApzhUcD9U|মিলন হবে কতদিনে|Milon Hobe Koto Dine|66||193|D|10|f
-AInjscBqfG0||Bioscope|34||311|D|00|
 13BhAPCXmsA||Kew jabona baire akhon aar|26||295|D|80|
 6Vdx4SI6rgg||Bondi- (2007)|33||3548|D|00|
 F62yX8CNNHc|আজ বাবা–মা আমার গান শুনতে প্র্যাকটিস প্যাডে আসলো … বাবা গলা ||48||110|D|00|
@@ -3117,7 +2652,6 @@ d8BQIawsM_s||Sera Dash|75|9|283|K|80|
 qkpUhJ60y-c||fossils @ sydney|85||761|K|00|
 -5TPOJFEAko||Kanchanjangha|87||252|K|10|
 lLjQQGQWkWg||Jobless Dildo|84||117|K|00|
-cV6sXtmMDdA|হোমিওপ্যাথির ডোজ|Homeopathir Dose||0|306|D|10|
 bNytrC73_rc|দ্বীন দুনিয়ার মালিক খোদা|Din Duniyar Malik Khoda|21|2|264|D|80|
 kJRzCE_eC7I|কথা কাবিতা|Kotha Kobita||1|272|D||
 _ZQzMuiUNA8|কেড়ে নাও দু'চোখের দৃষ্টি|Kere Nao Du Chokher Drishti|16|2|293|D|80|
@@ -3140,12 +2674,9 @@ l9o3eOf0AJ0||Cafeteria|38||236|D|00|
 z_Bi5dS2Z-A||Hiya I BHALOBASHASHOMOGRO|44||240|D|00|
 yqHLnWo3604||She Will Be Loved covered|45||242|D|00|
 2sfhA60MONk|খুঁতের বাড়ির গল্প আড্ডায় হঠাৎ গানের ঝড় ~ ঢাকা||61||300|D|10|
-NExyM2MWMcY||Ashes live 'Kemon Acho' on FEAst on WHEELS at kolaba|59||389|D|10|
 D8FTZ2Qm5j4||Thank you YouTube|65||85|D|10|
 Fnh2GhImJ4Y||Tor e Janalay|32||276|D|00|
-dpb108bDCSM||She Je Kaar|47||281|D|00|
 Dx1kJcD7qEo|ওগো বৃষ্টি আমার|O go Brishty Amar|66||130|D|10|
-KNtwMNATAo8||Baji|34||353|D|00|
 nRHVwuNWaqY|প্রথম পাটিসাপটা পিঠা বানালাম!||26||415|D|80|
 beRnAJbq6Dc||Ekbar Bolo Tumi- (2004)|33||3471|D|00|
 w0FHYZFojI8||Celebrating the Success with the Bangladesh National|48||81|D|00|
@@ -3161,13 +2692,11 @@ mSeaGH2zQg8|আমার চোখের জলের মাঝে|Amar Chokher 
 Q3cdTZ2-rVk|যোগ বিয়োগ|Jog Biyog|7|2|251|D|80|
 ZBNkgjDhBvs|এই রাত|Ei Raat||2|241|D|10|
 N6lzkWEgX30|আমায় আপন ভাবো নাই|AMAY APON VABO NAI||3|269|D|10|f
-m2yUtl5EEik|তোমার উঁকিঝুঁকি|Tomar Ukijhuki||6|250|D|10|
 YbmvlzZCibw|সংলাপ ও গান|Chapa Dangar Bou||7|3666|D|80|c
 J6dY-hNHYMI|ওরে মন উদাসী|Ore Mon Udashi||8|259|K|00|c
 ZxdiQ2SRTKs|পাগলা হাওয়ার বাদল দিনে|Pagla Hawar Badol Dine||9|218|K|60|r
 Nop5QTRsBWc|বারে বারে আর আসা হবে না|Bare Bare Aar Aasa Hobena||10|217|K|10|f
 2Dk7N_W_ylc||Bhulgulo Ke Aaj Bhule||11|347|K|10|
-1cewSFViVcM|খেলবো হোলি তোমার সাথে|Prosenjit,Rachna||12|324|K|00|c
 fo3UyTj4kAA||Hay Hay Saat Paake Bandha Poro Na||13|196|K|60|f
 sWIkGiEuvhY||Jononi|3||336|D|80|
 4iUlL6afJX4||Shupto Bashona|1||238|D|80|
@@ -3180,8 +2709,6 @@ iee5QO-rEaU|বিদ্যানন্দের শিশুদের সাথ
 QYPNi3IaRk4||Ashes tribute NagorBaul|59||106|D|10|
 zzmtuk7IxAE||Watch over you|65||258|D|10|
 1iVxYcSJzc4||Tokey Khuji|32||279|D|00|
-kj8BIEHrxZ8||The Silver Play Button from YouTube|47||121|D|00|
-qcpcP9AkxV4||Je Kota Din|66||229|D|10|
 n2Z3ciIv8UY||Hey Pathor- Bappa Mazumder- Bee Emmz Workstation- 20|34||207|D|00|
 yM8nZKHAuko|আজকের ভোর||26||120|D|80|
 BVlERHVw2es||Pani Nai Chokhe- (2009)|33||3240|D|00|
@@ -3191,7 +2718,6 @@ pRh8-SM4Cm4||90's Bangla Golden Hits|75|9|5658|K|80|
 HQ9JOlLkDuA||Part 1|85||783|K|00|
 xyv6P7BGFgM||Subhajit Mukherjee|87||198|K|10|
 sUcjnSLCksk||Danda 2.0|84|9|196|K|00|
-l-kbwkhjqpc|পরান বান্ধিয়া|Poran Bandhia||0|429|D|10|
 9UALJbX69i4|ভালোবাসা হলো না|Bhalobasha Holo Na|21|2|281|D|80|
 nTxLIT36Bfk|তুমি নয়নের নয়ন|Tumi Noyoner Noyon||1|237|D||
 NjJjTpOdGrQ|সঙ্গীতা চমকে গেলো||16|2|202|D|80|
@@ -3204,7 +2730,6 @@ Ado8bz0scC4|সাথী|Sathi||8|2377|K|00|c
 PQp5_vH0itE|কথায় কথায় যে রাত হয়ে যায়|Kothay Kothay Je Raat||9|216|K|60|
 B-oI_74sL0I|ভেবেছি তোকে ভুলে যাবো|Bhebechi Tokey Bhule Jabo||10|315|K|10|
 1AsVWKWzPK0||Jiya Re Mora||11|291|K|10|
-wuWS885hRXM|মন বানজারা|Mon Banjaara||12|293|K|00|c
 pJ66A1IrO-I||Amar Pal Provati Sangeet||13|2752|K|60|f
 Sme_xbLKKl8||Prottichobi|3||345|D|80|
 sZ5vtLG10PY||Miles-Anamika|1||338|D|80|
@@ -3217,16 +2742,13 @@ frToLqbno-o||SHUNNO GODHULIR OPARE|45||215|D|00|
 mJyxiOa-0T0||Ashes live Tarabati at Govt Edward College in Pabna|59||215|D|10|
 S-jVc9tpblI||Just feel better|65||253|D|10|
 lHqP8iQyKIE||Ami Bhabi Tumi|32||256|D|00|
-mSqcg4dMVW4||Mon Boleche|47||223|D|00|
 ogmVhQeCs90|ভালোবাসি বলো না|Bhalobashi Bolo Na|66||258|D|10|
-oqpQ1Xjz37U||Bangladesh (Joan Baez ), an Instrumental covered|34||268|D|00|
 Xd-CPQW0hBg||Beautiful audience of Arizona!|26||100|D|80|
 _uJl_Vg7vfc||Shei Dinguli Koi- (2009)|33||3510|D|00|
 4qyR5j3mjp0||Mila live in concert 2022|48||205|D|00|
 sP7Z05fIv28||Raat Ghumalo|74||260|K|80|
 B7Q07QuFZGU||Harano Paudok|85||267|K|00|
 VArC6Fr-yV0||Bakyobageesh|87||249|K|10|
-cGmLeHkkxXs|পিরিতের রাধা|Piriter Radha||0|272|D|10|
 Aui1QqvXylk|ছুঁয়োনা আমারে|Chuyona Amare|21|2|207|D|80|
 v0a8irKIWK8|প্রাণ বন্ধু|Pran Bondhu||1|3253|D||
 3d1XmixbWcA|রাতের কান্না|Rater Kanna|16|2|286|D|80|
@@ -3238,7 +2760,6 @@ L4sAzvORdf0|প্রেমের কবর হয়ে যাক|Premer Kobor 
 l1O-VQpHiyQ|সেদিন আকাশে ছিলো|||9|4537|K|60|
 YorsPKGdz0g||Din Furailo Rap Folk||10|435|K|10|f
 IZfhizQB9C4|কবে কিভাবে|Kobe Kibhabe||11|228|K|10|
-Ez86R-Mg9nw|মাগো তুমি একবার|Maa Go Tumi Ekbar||12|286|K|00|c
 XvshECjj3ZI||Bela Boye Jay||13|3439|K|60|
 EtCceQVNglw||Projonmo|3||432|D|80|
 lASF90pVNnI||Notun Bhor|1||275|D|80|
@@ -3250,7 +2771,6 @@ ZTWC3sYmf88|ঝরা পাতার গান||61||449|D|10|
 su0nsg-0iiA||Kemon acho|59||379|D|10|
 FXidGRkwBAM||Kiss from a rose (Cover)|65||277|D|10|
 RMewzrXxyRI||Ghor kete Jay|32||247|D|00|
-vQ1GMhBV6_o||Osthir Meye|47||244|D|00|
 B4X8l6cEZ9E||GHUM GHUM CHOKHE|66||76|D|10|
 dp-ZeBikYZM|এক মূহুর্তে|Ek Muhurtey|34||221|D|00|
 Zu0X9r5r4l0|প্রিয় ব্যান্ড iron maiden এর glass আর nebulizer পেয়ে birth||26||98|D|80|
@@ -3265,7 +2785,6 @@ zNcETGoyAa8|একবার যেতে দে না|Ekbar Jete De Na||1|294|D
 7lo8XFjUEe4|কারে বলে ভালোবাসা|Kare Bole Bhalobasha|16|2|270|D|80|
 S1BHbPoXOy0|চল মেলায় যাইরে|Chol Melay Jaire||2|248|D|10|
 Vz8zRMDOSVs||Tumi Chaile||3|297|D|10|
-9vnWsCsOFbk||Mon Boshena Porar Table E||6|362|D|10|
 WxqSOl_MH90|হায়রে ভালবাসা|Hayre Bhalobasa||7|266|D|80|c
 C396EinEs3Y||Kichchu Chaini Aami||8|384|K|00|c
 mcN2n2Mu3BE|একদিন স্বপ্নের দিন|Best Of June Malia||9|2453|K|60|
@@ -3282,16 +2801,13 @@ pgCnptn1lz8|ভালোবাসা গানে-গল্পে||61||9329|D|10
 YOTAKox2uDY||Ashes live at Town Hall Field in Comilla|59||287|D|10|
 qq5jP-ChD5M||Liberty|65||233|D|10|
 WW6mefoS1kM||Abar Jodi ami (Remix)|32||274|D|00|
--AmkBF2yHQY||Hridoy Khan feat Raisa|47||312|D|00|
 TwlBfqoX2x4||Keno Pichu Dako|66||221|D|10|
-OTG4SzbYaBI||Amar Sathe Chol- Bappa Mazumder ft Fuad|34||286|D|00|
 9JUeJazuW9E||Recording|26||286|D|80|
 1xPABUd8AYg||Kono Akdin|33||327|D|00|
 NMMFiP5iORw||mila with faruk uncle|48||76|D|00|
 3dl0DhOmhMo|আসবে সেদিন|Asbe Sedin|74||255|K|80|
 XTWFRJXil-E||Ishwar|85||275|K|00|
 BLCIAnJ77G0||Ami Chole Jete Chai|87||276|K|10|
-7B0o9ySJowc||Rongin Shopno||0|278|D|10|
 pxkeOfTcnZs|অবলা ভাবিয়া|Obola Vabiya|21|2|276|D|80|
 hZWlyT1oi6Q|আমার বাংলাদেশ|Palash||1|235|D||
 yr1t6i30mQk|আমি একূল নদীর|Ami Akul Nodir|16|2|242|D|80|
@@ -3302,7 +2818,6 @@ L3WhB7NYofY|বড় কষ্ট শুধু কষ্ট|Boro Kosto Sudhu Ko
 JtBD4qybIaQ|হয়ে আয়|Hoye Aaye||8|226|K|00|c
 vwLfToGB-Cc||Best Of Shambhu Mitra||9|4812|K|60|
 4dA1br5Gbuk||Aye Khuda||11|201|K|10|
-nz0pByomNyM|সাত পাকে বাঁধা|Saat Pake Bandha||12|281|K|00|c
 YnUhinTXqOs||Pipasa Biswas||13|3703|K|60|
 0VKdeZunXG8||Obak Bhalobasha, the album|3||3028|D|80|
 mq8Rk8TgahM||Chai Tomake|1||309|D|80|
@@ -3311,12 +2826,9 @@ BXSCRMTmvss||Swopnogulo|2||319|D|80|
 bqYBU_UqGCs||Din Jay I BHALOBASHASHOMOGRO|44||215|D|00|
 9xpcQ_w_ufg||SHUNNO Bedona BTV Live|45||269|D|00|
 cYukdCoLiTs|ঝরাপাতার গান #bhumigallery||61||321|D|10|
-2yx2tsMpy2o||Ashes Live Tamak Pata at Bheramara, Kushtia|59||143|D|10|
 BQbUsvgkHVk||What love can be|65||317|D|10|
 7jlW7fbXpac||Deeprohor|32||196|D|00|
-dNGRqT91QEc||Pichutan (in Concert)|47||232|D|00|
 RUc2jovxlVM|এ জীবনে যারে চেয়েছি|E Jibone Jare Cheyechi|66||181|D|10|
-J-OJ7PG7E5w||Chaicho Jokhon|34||280|D|00|
 HM2LPlb96pU||Shooting er jonno make up|26||366|D|80|
 -ksWXSIl8rw||Meghla Mon|33||298|D|00|
 IydSYl4k3yM|ক্যামেরার অন্তরালে|Kandari Chol|48||218|D|00|
@@ -3329,12 +2841,10 @@ pVwhdzYaUwU|তোমার ঐ মনটারে|Partha Barua||1|280|D||
 xbCorxIFAFg|প্রাণের বাসিন্দা|Praner Bashinda|16|2|281|D|80|
 UsQ4ps6_GPY|মেঘ বরষায়|Megh Boroshay||2|275|D|10|
 BsKa46N7zsk||Baatir Shohore||3|1625|D|10|c
-bGCyKRKrQRk|ল্যায়লা|LayLa||6|199|D|10|
 8BYFNXwkqEw|ভালোবেসে কেউ ভালো নেই|Bhalobeshe Kew Bhalo Nei||7|261|D|80|c
 7h1BDeyUEVk|রঙ্গিলা রে মন|Rongila Re Mon||8|243|K|00|c
 esa2KYtLyrw||Sohag Chand Badani Dhani||9|2281|K|60|f
 tAC1I1blYRY||Hobe Re Hoichoi||11|222|K|10|
-tgYfyvplw5Y|বলো না গো|Bolo Naa Go||12|303|K|00|c
 AKtsdkumnow||Ei Prithibir Koto Kichu||13|196|K|60|c
 WvgJY4flGoo||Mukti Chai|3||349|D|80|
 PkELW8qUYz4||Jibon|1||402|D|80|
@@ -3343,25 +2853,20 @@ tXjljNyuOqw||25th Anniversary concert|38||326|D|00|
 XS5_NOpyQ9c||EID MASHUP CHIRKUTT- 2025 I DUI LINE ER GAAN|44||519|D|00|
 3udbCkkKC24||The Sun (Maroon5 cover) Live in Radio ABC|45||268|D|00|
 6A_9cgP5A-s||Dhaka University Cultural Society " Bokul Phool|61||440|D|10|
-iKIO2y2Syq4||Ashes Band Live at Dhaka University TSC Auditorium|59||285|D|10|
 LTgqnpC00rU||Don't cry cover|65||208|D|10|
 P4iQi7I5vu0||Kotha Acho Priyo|32||227|D|00|
-xJNON4k44yQ||Hridoy khan feat Oishy|47||331|D|00|
 7rS2TydBScs||Surma Surma|66||105|D|10|
-3LWMC2qBzQ4|মন দাবাড়ু|MON DABARU|34||269|D|00|
 ua8eqFt1Src|একবার যদি কেউ ভালোবাসতো|Ekbar Jodi Keu|26|7|196|D|80|c
 BaDmqD85uZk||O Priya Tumi Kothay|33||310|D|00|
 8Lv1kb0kUpk|মিলা, আকাশেতে লক্ষ তারা||48||278|D|00|
 IUVGgGgWIVU||Keno Aaj Mon Fire Jai|74||315|K|80|
 f3c6woz5cUo||Tushar Debnath|85||270|K|00|
 LGk-JpdYiYg||Lottery Ticket|87||264|K|10|
-OnHEX_ELx8I|আমি যদি মরে যাই|||0|285|D|10|
 t2QWgZWz1jc|আমি যমুনাতে ডুব দেবোনা|Ami Jamunate Dub Debona|21|2|257|D|80|
 vqoS6uZDU80||Chole Jodi Jabi Dure Sharthopor||1|418|D||
 BHXTgX8BLxo||Gorur Garir Dui Chakka|16|3|224|D|80|c
 BSpK9s2jCTE|বেশী কিছু নয়|Beshi Kichu Noy||2|3487|D||
 sNvzSXKpC4k|ভাবো আর একবার|Bhabo Aar Ekbar||3|290|D|10|
-jU1N6Utd6aw||Chole Aay||6|251|D|10|
 RR9Ne-Pw9gg|ভালোবাসা যারা অপরাধ|Bhalobasha Jara Oporadh||7|291|D|80|c
 STmUTY3EwCE||Many Moods Of Satya Chowdhury||9|1935|K|60|
 txD_N9-RKgE||Raikamal||11|139|K|10|
@@ -3377,16 +2882,13 @@ AXue9Nb-y5k|এমন যদি হতো / বকুল ফুল #aronggulshan
 Q2VRLq1pvqw||Concert Track List|59||346|D|10|
 Ygy8sNmg3WI||Symphony of destruction|65||230|D|10|
 wGDdRiyCeSM||Premey Pora Mon|32||283|D|00|
-WEA2lhRWudM||Hridoy khan feat Farabee|47||244|D|00|
 2IRccyMtIKA||Haareya|66||212|D|10|
 C0zyI8fC90c||Ami Chini Go Chini-Tagore|34||192|D|00|r
 l0EjQdglpqk||Kobita Porar Prohor|26|0|307|D|80|
 5w-tBB-qxDk|ইচ্ছেরা|Icchera|33||298|D|00|
-fjhArzDe1BM|দোলা দে|Dola De|48|0|286|D|00|
 YLMRLXkB8Fo|নচিকেতা কি lime light এ থাকতে চায় না? প্রশ্ন করলেন Reporter||74||125|K|80|
 131nyZXlXnA||Rupam Islam ft. Samik Roy Choudhury|85||378|K|00|
 qQ9jUxhI1So||Away From Home|87||224|K|10|
-cSPbjsfxhVM|এই যে শুনি মিহি সুরে|||0|278|D|10|
 Y6jZq3a32eE|লোকে বলে আমার ঘরে|Loke Bole Amar Ghore|21|2|301|D|80|
 PElwi5ikj_Y|নীলাঞ্জনা|Sheikh Ishtiak||1|220|D||
 xIGVMXAtvIc|তোমার বুকে আমার বাড়ি|Tomar Buke Amar Bari|16|7|347|D|80|c
@@ -3396,7 +2898,6 @@ yw1Id365Wjg||Amader Shei Prem||6|363|D|10|
 VfhkWBNL3lc|তোমাকে ভালোবেসে|Tomake Bhalobeshe||7|290|D|80|c
 yK3owe6qh1U|ভালো কইরা বাজান গো|Bhalo Koira Bajao Go||9|201|K|60|f
 jCmcTGRT2Fw||Tumi Shotti Hoyeo Kolpona||11|263|K|10|
-uF7DMT87SXo|পাগলী তোরে|Pagli Tore||12|249|K|00|c
 zRpKrUbJqSM|অধিকার|Adhikar||13|1941|K|60|c
 -L-L3Ln0nO8||Din Bodol|3||358|D|80|
 nm_6HzbS0jk||Mishti Haashi|1||236|D|80|
@@ -3408,15 +2909,12 @@ dviO-dHxWT0|সিলেট-এ ইস্কুল খুইলাছে||61||15
 cBrVqIEQfDc||Ashes has been awarded 'Best Band' at the 21st QCOOM|59||140|D|10|
 mArE4HDL7hE||Skitto presents|65||174|D|10|
 0dZ4rj5c0ks||Premer Khela (Remix)|32||195|D|00|
-1BauycH6_Kg||Hridoy khan feat Sami & Alvee|47||251|D|00|
 3ipp-8uEAX4|কোন কাননের ফুল|Kon Kanoner Phool|66||253|D|10|r
-QAbwijbyJn4||Ekhaney Keu Nei- Bonolota Sen- Bappa Mazumder- Masud|34||363|D|00|
 HSIjKyArgw8||Akasher Bishalota|26|3|259|D|80|
 mPslXsa4MjQ|গুল্লি|Gulli|33||220|D|00|
 GG4k7PywCRI||Prothomo Pronoy|74||250|K|80|
 Ri8a4y9rMhY||Auporibortito|85||413|K|00|c
 PfRx37elbo0||Jolchhobi|87||232|K|10|
-6s_78N-iNsg|রাষ্ট্র ভাষা বাংলা চাই|Saju||0|265|D|10|
 4n9qvKmIB0k|বেবি নাজনিন|Dakpion|21|2|229|D|80|
 K_rwnHOZvPY|জ্যোতিষী|Jotishi||1|241|D||
 SeWKp2sbDNQ|তুমি আমার ভালোবাসা|Tumi Amar|16|7|290|D|80|c
@@ -3426,7 +2924,6 @@ gIMtixvmoZE||Jaschi Chole||3|239|D|10|
 g8emqeiHL2g|একটা কথাই জানে|Ekta Kothai Jane||7|224|D|80|c
 ZgRJoUb3cYE|লীলাবালি|Lilabali||9|196|K|60|f
 weBjzQejm6Y||Mithi Mithi||11|233|K|10|
-Ezk7FT5vmWE||Remembering Zubeen Garg||12|6045|K|00|c
 1X5V1GRx4rU|চারমূর্তি|Charmurti||13|818|K|60|c
 Egev-qQpWa8||Sritigulo|3||286|D|80|
 aESh3rYdNdg||Shaanti Nai|1||243|D|80|
@@ -3437,15 +2934,12 @@ jkHV4TdiJO8||SHUNNO SHOTO ASHA|45||241|D|00|
 bo9uKtqu3kk||Ashes live Tarabati on FEAst on WHEELS at kolabagan |59||226|D|10|
 eoH6O0G1Wgw||Rafa Feat. Sharmin-Sketchbook|65||266|D|10|
 VcZ2MAQlJZA||Dilana|32||259|D|00|
-FTKv-WHK9Xw||Shono Ai Kotha|47||245|D|00|
 pSL27q6Zqsk||Baabul Mora|66||182|D|10|
-wA7e5uekluc||Gari Chole Na- Dalchhut Live From Practice Pad|34||403|D|00|
 1BaBAvljiaA|দিনের আপন|Diner Apon|26|1|279|D|80|
 GXHg9Od15I8|মনটা যদি পাখি হইতো|Monta Jodi Pakhi Hoito|33||259|D|00|
 3qPYGo0-cKE||Milestone|74||295|K|80|
 VaEGdW-ioyw||Roddur De|85||472|K|00|
 Mh0PToIvcrQ||Zindagi Once More|87||288|K|10|
-jeGvJ3okSb4||Golpo Chilo||0|333|D|10|
 vW-5U6cyxzk|এই ছেলে|Ei Chele|21|2|268|D|80|
 DYth41i93_g|আমি সাগরের নীল|Ami Sagorer Nil||1|274|D||
 zf5kUB3GsEU|জীবনের গান আজ|Jiboner Gaan|16|7|297|D|80|c
@@ -3454,7 +2948,6 @@ WgtX7n3UGgM|কি অপরাধে|Ki Oporadhe||3|390|D|10|
 0b7MUslB85w|আর যেন ভুল না হয়|Ar Jeno Vul Na Hoy||7|315|D|80|c
 oOCHbWVvCqs||Prahlad Brahmachari||9|758|K|60|f
 srWvfh86kA0||O Sokhi||11|218|K|10|
-tCH2T4k5bbI|তুই আমার লায়লা|Tui Amar Laila||12|233|K|00|c
 VlCgSL7WyfA|অবশেষে|Aboseshe||13|675|K|60|c
 jco3RLitwm4||Brishti|3||435|D|80|
 zyTxyujZl2U||Miles-Kokhono Dekhecho Shopne|1||301|D|80|
@@ -3466,8 +2959,6 @@ ipA4VDTl4XI||17 ( BARISAL )|59||330|D|10|
 OeaBDimb2iA||Bhobogure (Rocknation 3)|65||304|D|10|
 Jfu3vpdOmPw||Thanda Coffee|32||268|D|00|
 4R3-6-b4Fno||Recent Releases|47||1334|D|00|
-my1NbFu3LGg|বাংলাদেশ||66||362|D|10|
-6V4PzTTDiUY||Amar A Duti Chokh|34||431|D|00|
 dpLGlWCI3_M|আমাদের ভালবাসা|Amader Bhalobasha|26|2|3592|D|80|
 7qcUQDHYUcc||Dukho Debe Tume Dao|33||271|D|00|
 Uo5Rm5brjKw||Reporter Dhansiri|74||108|K|80|
@@ -3492,15 +2983,11 @@ jfZUNbnf2U4||shoto asha Shunno Live Clemon beach|45||239|D|00|
 JQOZw0vuV1E||Ashes live 'Tarabati' on Concert for Ushnota at TSC |59||216|D|10|
 jB7cykwBrBo||Nikrishthto|65||267|D|10|
 eVLoo7KXAIs||Habib Wahid ft Debosrie (Antara)|32||289|D|00|
-2e2W0HxddXw||Love on guitar and vocal only|47||152|D|00|
 Izn9HHCF_xc||Saudi Arabia|66||166|D|10|
-d1Egbh7GuLU|বৃষ্টি পড়ে|Bristy Pore|34||617|D|00|
-XPcegVQyooc|ঝড়ো বাদল|Jhoro Badol|26|0|392|D|80|
 1A94K0Oyhs0||Valobashiya|33||274|D|00|
 ShGQwI2bfrg||Hai Amay Bole De|74||361|K|80|
 b2PAJbZNDic||Proshner Jhor|85||767|K|00|
 BKd-zkMhhrU||Tamalika Golder|87||298|K|10|
-wsENMyoabFw|অমীমাংসিত|||0|239|D|10|
 d2CVXBxEJ6c|কি বাত্তি|Ki Batti|21|2|271|D|80|
 98uU7G_Szzo|ছুঁয়ে দিলে ভালোবেসে|Chuye Dile Bhalobeshe||1|315|D|10|
 iW5C9y6LYFQ|তুমি ছাড়া কিছু|Tumi Chara Kichu|16|7|245|D|80|c
@@ -3508,7 +2995,6 @@ eScZ57NT78I|চলোনা ঘুরে আসি|Abar Elo Je Sondha||2|407|D|1
 05vqooPtgkw|সুঁই চলে না বন্ধু|Sui Cholena Bondhu||3|267|D|10|
 vInW7FmhCZ4|আমার জন্ম তোমার জন্য|Amar Jonmo Tomar Jonno||7|446|D|80|c
 uqkMP43RhJo|কতই রঙ্গ দেখি দুনিয়ায়|Baul Special||9|2275|K|60|f
-fcdL7CK0UFg|তোর প্রেমের বৃষ্টিতে|TorPremerBrishtite||12|222|K|00|c
 U2IQodP10x4||Best of Fakira||13|2615|K|60|f
 Kuo0k5TxgIg||Onno Bhubon|3||367|D|80|
 bbUnfbHdO3A||Firiye Dao Miles Concert at Rajshahi Cadet College,1|1||394|D|80|
@@ -3521,13 +3007,11 @@ JuQ_8UyRuXw||Nijeke harabar bhoy|65||247|D|10|
 i1rYP9bG_WU||Dhoasha|32||269|D|00|
 IFpJewYwGJo||Thats how we say goodbye to 2024|47||93|D|00|
 Q07FksK9aMo||Imran Mahmudul Concert at ShariatPur|66||226|D|10|
-Lm2BkdbIqVE||Shine On You Crazy Diamond|34||642|D|00|
 MULpKhqmcD8||Tomar Ghore Sukher|26|3|244|D|80|
 2Q_PrGRGz_U|ধানের শীষে জিয়া|Dhaaner Shishe Zia|33||219|D|00|
 LPd-NF9LNKA|চাওয়া পাওয়া|Chawa Pawa|74||120|K|80|
 rFsFp3veLKc||Khuki|85||374|K|00|
 6bIunVExDzQ||Shrinwantu Vishve|87||215|K|10|
-piL39N9hJWM|আবার এলো যে সন্ধ্যা|Abar Elo Je Sondha||0|407|D|10|c
 pL60GstZnJM|পান সুপারি|Pan Supari|21|2|270|D|80|
 cdPY9L2_9DA|আর কত দুঃখ দিবি|Ar Koto Dukkho Dibi||1|298|D|10|
 Ta-UEGwf6EM|নেইতো জীবনে আমার|Neito Jibone Amar|16|7|315|D|80|c
@@ -3546,9 +3030,7 @@ oOPWFCsZMGk||shoto asha shunno live at pabna|45||248|D|00|
 sH33go4UBPQ||Story of Nilufar Yasmin|59||563|D|10|
 u1F6maaVZKo||Protibaad|65||293|D|10|
 0MaLhx282Js||Obhimani Prem|32||265|D|00|
-z9YIxPJcPFU||Story of Mone Thake Moner Manush|47||488|D|00|
 ajXxgV9U0Pg||concert|66||565|D|10|
-3MD0-H1pENA|যদি কখনো|Jodi Kokhono|34||256|D|00|
 W04i4Lrxq4M|চিরদিনের জীবন সঙ্গিনী|Chirodiner Jibon Shongini|33||313|D|00|
 6EbTYfxUcVI|চল যাব তোকে নিয়ে|Chal Jabo Toke Niye|74||289|K|80|
 F6agqOJ5gE0||Mi Amaar Pujo|85||331|K|00|
@@ -3556,12 +3038,10 @@ E5S1TA0X42A||Tu Hi Meri Manzil|87||193|K|10|
 bXOPzvWSK7o||Tara Jola Ratritey||0|294|D|10|
 QDN9V0xo-jg|কিছু স্বপ্ন|Kichu Swapno|21|2|242|D|80|
 z07eWe2S3Bo|কার সাথে তুই বাধলি ঘর|Kar Shathe Tui Badhli Ghor||1|281|D||
-APdSMUqIrCs|প্রেম কখন মধুর|Prem Kokhono Modhur|16|0|342|D|80|
 mma5f80AA3I|ইদানিং আমার|Edaning Amar||2|355|D|10|
 9n6t7pEXUpw|দুই নয়নের আলো|Dui Noyoner Alo||3|338|D|10|
 sinSV80utQQ|আমিতো একদিন চলে যাবো|Amito Ekdin Chole||7|292|D|80|c
 ZxIi1uih-SI|সোনা বন্ধু রে|||9|2259|K|60|f
-MforDq1Sx-U|দিল দরদিয়া|Dil Daradiya||12|217|K|00|c
 9BdJ2n-uB8Q||Mone Kori Assam Jabo||13|255|K|60|f
 ktvu_syx4XE||Ojante|3||362|D|80|
 bv6HOmuFSbw||Janiye Dao|1||275|D|80|
@@ -3571,14 +3051,11 @@ ISiZoz7YKqs||SHUNNO Khachar Bhetor|45||104|D|00|
 Yn_v5jvNRhU||Ashes live at BAFSCC ROCK FEST-18|59||87|D|10|
 04HpYmzm2Zo||Bhobogure (Drumcam)|65||269|D|10|
 c46f5BsVsso||Shitol Sporsho|32||249|D|00|
-HnscJbHEbJc||Apurba|47|0|380|D|00|
 2rS1pwKd0TM||Khachar Vetor Ochin|66||138|D|10|
-5v-zTSVkK94||Ke Je Amar Moner Manush 2022-Bappa Mazumder-Bee Emmz|34||299|D|00|
 4zOH6avVLJQ||Shukhe Theko Tumi Bandhobi|33||292|D|00|
 1hVv0bln5wc|ভাগের মা নাকি গঙ্গা পায় না|Bhager Maa Naki Ganga Paay Na|74||202|K|80|
 BMexKSBbBEs||Kaalker Superstar|85||211|K|00|
 42-cCmQRKlc||Aj Shara Bela|87||80|K|10|
-Ft8rsY401wk|এখন আমি|EKHON AMI||0|296|D|10|
 Jn17Fn_KUdo|চান্দের রঙের মতোন|Chander Ronger Moton|21|2|227|D|80|
 ZdgD8rQiXz8|চন্দনা ফিরে আসবোনা|Atik Hasan||1|296|D||
 Rp7Mew89bLM|অন্তরে বাহিরে তুমি|Ontore Bahire Tumi|16|2|8423|D|80|
@@ -3586,7 +3063,6 @@ o_Lc4Z_WL1Q|এলোমেলো|Elomelo||2|249|D|10|
 KfIoghDfNck|কেউ কারও নয়|Kew Karo Noy||3|256|D|10|
 Hg2iXsw26GI|কোন ডালের পাখিরে তুই|Kon Daler Pakhire Tui||7|268|D|80|c
 shXo2OJiUs4|অমর পাল স্পেশাল|||9|2587|K|60|f
-uiw_jhPgJ3c|দু'চোখে তোমায় দেখি|Du Chokhe Tomay Dekhi||12|277|K|00|c
 abWCmftC8oE||Bondhe Maya Lagaiche||13|222|K|60|f
 fsO0Z-pLIz8||Warfaze in|3||617|D|80|
 vqIaBCtGslc||Rockstar|1||294|D|80|
@@ -3598,7 +3074,6 @@ Df0M1LjYylI||Painkiller|65||364|D|10|
 dcppbbPCLB0||Jala|32||329|D|00|
 ieBQUr425Dc|আড়াল|Aral|47|0|337|D|00|
 pmRcODD8Jnw||Tumi Shudu Amar|66||106|D|10|
-BCcrIaJyFdI||Sunglass|34||377|D|00|
 OUliO_zdeyo||Ekta Prem Dorkar|33||229|D|00|
 bVKXxh1N3do|নচিকেতা কি আর পাগলা জগাই হতে চায়?||74||95|K|80|
 WY1qzoOrc8w||Bondini Bangla Bhasha|85||428|K|00|
@@ -3611,7 +3086,6 @@ aFLyKkoaF3w|মায়াবী রাতে|Mayabi Raate||2|272|D|10|
 5PoN7TG5nas||Jeyona Dure||3|334|D|10|
 S78AR5JDD50|কই গেলা নিঠুর বন্ধুরে|Koi Gela Nithur||7|280|D|80|c
 AMkKJzGGiAg|এমন গুনের গুনবতী|||9|1949|K|60|f
-eNvTKj4FSV8|ওঠ ছুঁড়ি তোর বিয়ে হবে|OthChhuriTorBiyeHobe||12|290|K|00|c
 uoUTYAox__Q||Milon Hobe Kotodine||13|275|K|60|f
 T3CbwbusZL0||Girgiti|3||349|D|80|
 qv84TtQCwwc||Miles-Keno Ora Rajhpothey|1||254|D|80|
@@ -3622,7 +3096,6 @@ vPJUhFrPNp8||In loving memory|65||312|D|10|
 2aHZ3r8v70o||New Song|32||286|D|00|
 pkRai2hVyH8||Chaina Meye|47|3|287|D|00|
 Yy4zxfYZ82E||Italian|66||383|D|10|
-UzDB4z8YPHk|চোখের ভেতর স্বপ্ন|Chokher Bhetor Shopno|34||331|D|00|
 2KZbUWcq4c0|প্রতিশোধ নেবোনা|Protishodh Nebona|33||325|D|00|
 HjS8OOc_UjE|আকাশ যখন|Akash Jakhan|74||257|K|80|
 7dbidM_YoJs||Rupam Islam Unplugged: Itastoto Unplugged|85||373|K|00|
@@ -3635,7 +3108,6 @@ o-SZMfyBRrw|জীবনের জলছবি|Jiboner Jolchobi|16|2|327|D|80|
 haD4LJmWZqA|কি হবে সংসার করে|Neru||3|245|D|10|f
 qdqd1knhllo|লক্ষ তারার মাঝে তুমি চাঁদ|Lokkho Tarar Majhe||7|312|D|80|c
 wcSewjqWWtw|ভোলা বেশ ভালোতো মজা|||9|2075|K|60|f
-pt_P9pELg80|যদি না হই বেসামাল|Jodi Naa Hoi Beshamal||12|279|K|00|c
 eZch4x1qUu4||Tusu Bhasur Aale Jabek Nai||13|202|K|60|f
 IvlvHisyxZs||Shopno Tumi Now|3||300|D|80|
 G8JNfEFB6P4||Mone Hoy|1||290|D|80|
@@ -3645,12 +3117,10 @@ UjhfVrqwa70||And rain|65||164|D|10|
 XJlXHoh0C4M||Tor Adorey|32||200|D|00|
 sdT_moPx8C4|যাবি যদি|Jabi Jodi|47|3|318|D|00|
 mDz649-t5us||Dhaka University|66||91|D|10|
-oyEaXfJuktI||Aayna Chiruni 2022-Bappa Mazumder-Bee Emmz Workstati|34||251|D|00|
 eaENrbPGsHA||Ore Saleka Ore Maleka|33||225|D|00|
 psWjaNHInCs|মেঘেদের ভেলায়|Megheder Bhelaay|74||227|K|80|
 NEC14vpiX9M||Rupam Islam: Neel Rong Chhilo Bhison Priyo|85||186|K|00|
 t9kgaa7cw14||Mon O Mejaj|87||154|K|10|
-EHh5PN11sZM||Kheltasi||0|205|D|10|
 SWPELXMXx9k|বন্ধু তোমার চিঠি||21|2|317|D|80|
 z3oecAzylO8|বৃষ্টি পড়ে টাপুর টুপুর|Selim Chowdhury||1|3502|D||
 bf_hccHzLTA|তোমাকে বড় মনে পড়ে|Tomake Boro Mone Pore|16|2|313|D|80|
@@ -3658,7 +3128,6 @@ lnedt70D54A|প্রেম ছাড়া|Prem Chara||2|265|D|10|
 vxa3s1ABbiI||Shei Tumi||3|281|D|10|
 zIyHFbK-qL4|ও সাথীরে যেওনা|O Sathire||7|310|D|80|c
 U4BhlXI8-tE|টুসুর মাগো|||9|1431|K|60|f
-xJI_sfuTk3A|ন্যাকা ন্যাকা|Nyaka Nyaka||12|294|K|00|c
 cSmpbfdZneQ|বাংলা লোকগীতি সঙ্গে সাহানা|Sahana Bajpaie||13|3067|K|60|f
 BnFjnPQGmYo||Moharaj, the album|3||2990|D|80|
 YRjBscwKDdk||Miles-Bishmoy Jatra|1||243|D|80|
@@ -3666,14 +3135,11 @@ SoN1kSz7CBU||Obscure|2||293|D|80|
 9ShH6rdp8aQ||Jochonar Opare Shunno Live|45||259|D|00|
 D6diKdNx9OQ||Adele-Rolling in the deep cover|65||124|D|10|
 Fxkh5L_YsJk||Janina|32||210|D|00|
-UITXXlOnpi0|তুমি এলে|Tumi Ele|47|0|381|D|00|
 oDkTWdi41QM||I KINGS|66||287|D|10|
-1w1HhjGY8nk||Kokhono Ichchhe Hoy- Dalchhut Live From Practice Pad|34||297|D|00|
 aQJN2dWFb9g||Jobab Dao- (2005)|33||3447|D|00|
 y7fuOHy5RdM|রাত জাগা পাখি|Raat Jaga Pakhi|74||194|K|80|
 kbDgudn7kuo||Ekla Pothe|85||235|K|00|
 OgLn1Ng5JDw||Kagoje Mawgoje Reprise|87||216|K|10|
-K6hxSabSAT8|সত্যি বলছি|Shotti Bolchi||0|294|D|10|
 V5eLTcE1Lws||Belal Khan|21|2|2724|D|80|
 cCnfvED_IxQ|তোমার নামে গল্প|Tomar Name Golpo||1|281|D|10|
 Bd1HkGXq_a4|তুমি যদি চাঁদ হও|Tumi Jodi Chad Hou|16|2|297|D|80|
@@ -3681,7 +3147,6 @@ vlwhKyOJbs0|চিঠি পেয়েছি|Shwakat Ft. Kaniz Suborna||2|277|
 MdLDGVmSTDI||Ek Prithibi Valobasha||3|252|D|10|
 4ZnwqQZgq2E|ওরে তোর মা জননী|Ore Tor Ma Jononi||7|198|D|80|c
 osTYEMdL1MM|ভজ গৌরাঙ্গ কহো গৌরাঙ্গ|||9|4838|K|60|f
-AAsaotJZtY0|ও বন্ধু আমার|O Bondhu Amar||12|286|K|00|c
 dr6oDWyoE9E||Kee Kore Aador||13|128|K|60|
 z22f013Kxbc||Keo Nei Adharey|3||415|D|80|
 XQsNv-djZ8A||Miles-Parina Bujhatey|1||238|D|80|
@@ -3691,17 +3156,13 @@ LzIqQsgc6No||Cholo Bangladesh|65||322|D|10|
 X3diOvza4LI||Elomelo Mon (Piano Cover)|32||193|D|00|
 JA8JWkK0ygk||Rinty|47|2|1638|D|00|
 N0fqOFUsjFo||Imran Mahmudul Concert in Riyadh|66||843|D|10|
-aeadWmIuejs||Joler Dame|34||333|D|00|
 6LwxriEo13Q||Oh Rater Tarare|33||298|D|00|
 xwfjOEp7Rlg|আমি গানে গানে অমরত্বই শিখিয়ে গেছি||74||828|K|80|
 m7ranNW6MlA||ECHOES Nelson Mandela|85||606|K|00|
 uVJ522-E_Ec||Aranyaraat|87||256|K|10|
-s4BozwxNm6Q|মাটির পিঞ্জিরায়|Matir Pinjiray||0|346|D|10|
 9wlO5ZoOBDY|দুষ্টু ছেলে|Dustu Chele|21|2|315|D|80|
 QufeF_ZVs90|বিরহী প্রহর|Birohi Prohor||1|3463|D||
-oeE4i50PJxg|না না চলে যেওনা|Na Na Chole Jeona|16|0|295|D|80|
 YAvtJChf9DU|সম্ভাশন|Yousuf Mony Ft. Saoly, Honey||2|281|D|10|
-qif3mGNCwKQ||Nilima||3|303|D|10|
 HCiePtaaNOw|আমার এই পথ চাওয়াতেই আনন্দ|Rabindrasangeet||9|3832|K|60|r
 IXqv0pxFyao|তোর দুচোখে|Tor Duchokhe||12|237|K|00|c
 qpPpmzNUbig||Hey Ghanashyam||13|2003|K|60|
@@ -3713,19 +3174,15 @@ ak6O55QvsBs||Shunno Haate LIVE IN SYLHET|45||296|D|00|
 hd8k3W6-St4||Khuji Tomay|32||284|D|00|
 T2_wU7KrUCM|এই নিশি|Ei Nishi|47|2|256|D|00|
 0tP-47iU_wA|ধোঁয়া|Dhoa|66||78|D|10|
-E4OuNzvxdlk||Pori (unplugged)|34||353|D|00|
 buelA46BInQ||Dorodiyare- (2009)|33||2644|D|00|
 TCDG8QJGBMk|জন্মদিনের রাত|Hungama Hai Kyon|74||392|K|80|
 kXrFxrKF1X8||Ektu Roddur De|85||563|K|00|
 eA7_cYjABGY||Scattered Lines|87||211|K|10|
-uHgDrFem0p8||Tor Golpe||0|275|D|10|
 w5YLLtTzqcE|রিমঝিম বৃষ্টি|Rimjhim Bristi|21|2|352|D|80|
 Z4V0rJHgrLU|অপ্রত্যশিত|Conopy||1|3274|D||
 ggC90wRfwo0|গাঁয়ে ফিরা যাই|Gaye Fira Jai|16|2|310|D|80|
 qFZmOjeBjEM|তুমি আমার মনের|Tumi Amar Moner||2|201|D||
 iWQjCiQbkiE||Shonamoni Maa||3|324|D|10|
-sO9HkmFyFDU|টপ ৫০ অঞ্জন দত্ত|||9|14040|K|60|
-irTGLqHNP7U|তোমার ছোঁয়ায় এতো আগুন আছে|TomarChhowayEtoAgunAchhe||12|300|K|00|c
 O3p7BYgEVxE||SWAPNOLOK HOTE||13|204|K|60|
 bZcGwNZkX84||Nishshobde|3||343|D|80|
 cQwX_zSy0Nk||Jala Jala MILES on South Asian Bands Festival 2009 i|1||103|D|80|
@@ -3733,8 +3190,6 @@ cQwX_zSy0Nk||Jala Jala MILES on South Asian Bands Festival 2009 i|1||103|D|80|
 9uo78ZPO0l4||SHUNNO BEDONA|45||271|D|00|
 6Osg9xHzp9I||LikenShare|65||229|D|10|
 hmbWewfR2hY||kuasha (Remix)|32||281|D|00|
-dyt0Nv3xpl8|জনম জনম|Jonom Jonom|66|0|338|D|10|
-r5st1frAdbw||Aaj Brishtimukhor Din|34||226|D|00|
 1ikVTnG7KJU||Top Secret Group, Qatar|33||3034|D|00|
 dSbhVpDe3h4|চলে গেছে সাঁঝবেলা|Chole Gechhe Snajhbela|74||263|K|80|
 A7xKkmaZtiQ||Jodi Tumi Daako|85||121|K|00|
@@ -3753,8 +3208,6 @@ Pnng61JHcCw||Miles-Mon Chay|1||288|D|80|
 PECV_VrqEuA||Godhulir Opare SHUNNO LIVE Clemon Beach Concert|45||227|D|00|
 jqFzpyhGG9A||Don’t worry about me|65||218|D|10|
 S88B2VFkrBw||Asha|32||178|D|00|
-hKQlMXLejPY|হৃদয় আমার|Hridoy Amar|66|0|368|D|10|
-oV-JFjg73M8||Aadharey Jochna Hoye|34||318|D|00|
 sZ9Ne_4a6Es||Hridoye Roktokhoron|33||3354|D|00|
 rfqqRv4UpOg|করোনার পরে||74||198|K|80|
 sMfG2OvCnRQ|শুভ নববর্ষ|Pratul Mukhopadhyay|85||81|K|00|
@@ -3774,7 +3227,6 @@ vocEYb-z9ZA||Ahoban|45||264|D|00|
 7LitS4l7UdU||I wont give up (cover)|65||243|D|10|
 OOEmETzMcOE||Noorer Alo|32||200|D|00|
 wbkaF3OdrCY|এক পৃথিবী প্রেম|Ek Prithibi Prem|66|1|280|D|10|
-GKWa84Xsx9A||Kothao Keu Nei 2022-Bappa Mazumder- Rewind Vol 01- B|34||305|D|00|
 chhbsClqNiw||Amar Shara Hridoy Jure|33||265|D|00|
 qW0WWeSKUWk|মৃত্যু মস্ত ফাঁকি|Mrityu Mosto Phanki|74||157|K|80|
 -wJvJ8xXlYU||Bangladesh|85||371|K|00|
@@ -3784,15 +3236,12 @@ lcWpj8ZiyvM||Eto Shohoshay||0|319|D|10|
 jL6WpFSYqUM|ছুঁয়েছো হৃদয় আমার|Chuyecho Hridoy Amar||2|275|D|10|
 vebW193B38g||Har Mana Har||3|245|D|10|r
 EVUAeHPtNuw||Chai Sudhu Tomay||9|206|K|60|
-x4dgIB1nf9U|এই সুনসান কালো রাতিরে|Ei Sunsan Kalo Raatire||12|282|K|00|c
 2-ku4CjGSG4||Beyonet Hok Jato Dharalo||13|216|K|60|
 ZptOeUC44y4||Ontorjami|1||307|D|80|
 S0m1gsaQGRg||Shesh Bikeler Alo|2||287|D|80|
 QI01I1BMvnE||shoto asha ahoban.mpg|45||262|D|00|
 YmoHf6jMgJI||Anmone 2 Live with Fuad and Friend|65||425|D|10|
 1f_uUomZB1Y||Hawa Bodlay|32||189|D|00|
-KmGZiptjwkU|পারিনি ভুলতে তোকে|Parini Bhulte Tokey|66|1|327|D|10|
-VPQ6PfCNrX0||Ghum Ashe Na|34||391|D|00|
 IIS_8BVSVfU||Guptochor Mon|33||247|D|00|
 BnehlBQ6ZQA||Akash Alor Ujan Beye|74||76|K|80|
 yZLBt7T8ICs||Lennon-er Mrityu|85||974|K|00|
@@ -3809,8 +3258,6 @@ X4OCY0iRYDA||Eto Noy Gaan|1||334|D|80|
 xf1Y6VhWJuM||I AM YOURS JASON MRAZ (Covered|45||200|D|00|
 dLEykbNYMjo||Akromon|65||425|D|10|
 HXWz8MD9mlE||Kaane Kaane|32||211|D|00|
--uINOhvyeSY|সবাই চলে যাবে|Sobai Chole Jabe|66|1|378|D|10|
-M22ADSp44dI||Bappa Mazumder Mashup|34||214|D|00|
 vmebWw1bcDg||Keno Tumi Shukhe Thakbe- (2004)|33||3488|D|00|
 AkJumWKRHxg||Bipojjonok Harmonium|74||122|K|80|
 vuk1BxYIP-w||2019|85||90|K|00|
@@ -3826,24 +3273,18 @@ F8z14HqGbSc||Miles Oshohay|1||401|D|80|
 cYCVq4bowR8||Niruddesh|2||362|D|80|
 GjLAgIJRz5c||Shunno Live Bedona Channel I Ahoban|45||270|D|00|
 aVGgv9r9QMY||Pori|32||205|D|00|
-19EPi_I0GGg|বলনা একবার|Bolona Ekbar|66|1|281|D|10|
-BjjYA2pwtzs||Boka Ghuri|34||255|D|00|
 wxsrO5JyhDc||Ucched|33||300|D|00|
 q4hmc-LcshM||Gham|74||311|K|80|
 YGW24VgETuo||Bidaay|85||862|K|00|
 LkoI7u6Guro||Weekend Love|87||152|K|10|
-DT8xOLhgrpM|তিক্ত সত্য|Tikto Shotto||0|216|D|10|
 YHFOPUlIWhE|এ মন বোঝেনা|E Mon Bojhe Na||1|296|D||
 L82LXsJ-HoM|মন আমার|Mon Amar||2|286|D|10|
 z8naLsRaVfM||Ampata||3|292|D|10|
-3PPCgFKGoM8||Rupankar Bagchi||9|293|K|60|
-EGWq15Pdk8Q|সোনালী রোদ্দুরে|Sonali Roddure||12|308|K|00|c
 o1TqsrY5Fd0||Raja Aashe Jaay||13|221|K|60|
 3FdgF3pQ1-8||Jolrong|1||313|D|80|
 pyttKzSeA1s|মাঝি||2||299|D|80|
 WArnz2fp1dM||Asha (Reprise)|32||131|D|00|
 GCb796g6g1E|আজ ভালোবাসোনা l Music Video|Aaj Bhalobashona|66|2|321|D|10|
-EjAEpTr3bL4|তীর হারা এই ঢেউয়ের সাগর|Teer Hara Ei Dheuer Shagor|34|0|297|D|00|
 k2TGR0Ip3q4||The Last Don|33||276|D|00|
 XyKUAGUKzfY||12 AM|74||89|K|80|
 pPczffyOYos||Luhawre Budibaku|85||269|K|00|
@@ -3859,7 +3300,6 @@ JlCjYplQyJU||Rupkothar Rajotto|1||312|D|80|
 C2Mw0tgX3j0||Shararat Jegechi|2||298|D|80|
 pYvrQnSQXqE||Habib Wahid feat Zarin|32||220|D|00|
 c5PQVYuAUas|আমি নেই আমাতে|Ami Nei Amate|66|2|303|D|10|
-Ocn7fn9XVp4|সূর্যস্নানে চল|Shurjo Snane Chol|34|0|284|D|00|
 EiRAaqYyzDg||Bujlena Re Bujhlena|33||292|D|00|
 d-1wZdCKSM8|মেহফিলের প্রস্তুতি||74||98|K|80|
 rIx05BwDPTI||Videos made between 1998|85||1650|K|00|
@@ -3880,12 +3320,9 @@ e46hpVOqI1M||Dosshi|33||235|D|00|
 HxV2V6A557w|বিশ্বাসঘাতক নচিকেতা'!||74||260|K|80|
 RlAuSQ5jl3I||wo wo... & then fell the Microphone|85||154|K|00|
 goCsul6myz0||Bhojbaji|87||248|K|10|
-2YCMogTmXss|এমন হয়নি আগে|Emon Hoyni Aage||0|330|D|10|
 8o5Fta8nWWQ|কি কথা বলিবো|Ki Kotha Bolibo||1|244|D||
 DC1YyArFuI8|তুমি|Tumi||2|2940|D||
-jVyNyXdhjlo|ও বাবু ও সোনা|O Babu O Shona||3|162|D|10|
 RHstzuHzOh4||Sanat Singha||9|207|K|60|
-wFBFISJ_M-o||Dev Birthday Special||12|274|K|00|c
 TDgArwXBWbo||Ei Akash Stabdho Neel||13|277|K|60|
 jLuyhRScu_Q||Miles-Anabil Bishashey|1||280|D|80|
 PSepIm3oN4U||Shadhinotar Bijmontro|2||271|D|80|
@@ -3896,7 +3333,6 @@ efLPxSlwSyM|জন্ম তোমার যুদ্ধে যাবার|Jonm
 1rzAfE5CePg|দলছুট||74||87|K|80|
 t4ck_gd0lQE||Rupam Islam Unplugged: Home for 33 Years|85||252|K|00|
 Rr4BMzi3D_g|ঘরেতে ভ্রমর এলো|Rabindrasangeet|87||220|K|10|r
-jfFnY3xXx8c||Shobdahoron||0|366|D|10|
 Y1yKEa2kc_Q|ভালোবাসি বলেরে বন্ধু|Bhalobashi Bolere Bondhu||1|230|D||
 dPsPC1fzI90|যে প্রেম র্স্বগ থেকে|Je Prem Shorgo Theke||2|212|D|10|
 E06fRQt1ah8||Neel Neel Shari||3|280|D|10|
@@ -3916,7 +3352,6 @@ K2RVFmLU-8s||Proshno||0|318|D|10|
 veC1gPkDZDY|পৃথিবীর সব সুখ|Prithibir Sob Sukh||1|317|D||
 c_9Rl92mnKg|রুবি|Rubi||2|300|D|10|
 MRdQGnzHOko|তোমাকে ছেড়ে আমি কি নিয়ে থাকবো|Hridoyer Kotha||3|323|D|10|
-n4T7fboNNPo||Akaarane||9|1815|K|60|r
 ez6WZcogE7s||Jay Govinda Jay Gopala||12|263|K|00|c
 6Ry2L4XI3Do||Kothay Jabo||13|359|K|60|
 dK4KMPO8RRY||Bishonno Jochona|1||284|D|80|
@@ -3939,21 +3374,15 @@ yPgeqC9shSw||Miles-Michey Asha|1||286|D|80|
 ObfkLtap9IA|নিরুদ্দেশ||2||362|D|80|
 YXOPSvYCLSM||Tomar Mon Jane|32||224|D|00|
 PiV-mh7_XTE||Sona Bondhure|66|3|333|D|10|c
-uUoS_crkr8s||Tao Keno Dekhcho Na|34|0|257|D|00|
 gFeiXEan6uU||Kotodin Dekhina Tomay|33||423|D|00|
-2SsglpexdZM|সে প্রথম প্রেম আমার নীলাঞ্জনা|Se Pratham Prem Amar|74|9|357|K|80|
-XJCMSVRej8g|নীল রঙ ছিল ভীষণ প্রিয়|Neel Rang Chhilo Bhishan Priyo|85|9|393|K|00|
 mwuEw7s7vDU||Adore Theko|87||91|K|10|
-ytOTD9g_56Y|সঙ্কোচের বিহ্বলতা|Sonkocher Bihoblota||0|225|D|10|r
 nAO-lmi63us|পাঁজরের ভাজে|Pajorer Vaje||1|356|D|10|
 Va23zHsYofI|সালাম নবীজী সালাম খাজাজী|Salam Nobiji Salam Khajaji||2|287|D||
 JIL5E_sTO38||Prem Hobe Na||3|292|D|10|
 -UiMooyJk7Y|চাঁদ কেন আসে না|Chand Keno Aase Na||9|370|K|60|
-Tx_Nv4-XZDQ|আমি নায়ক হবো|Ami Nayok Hobo||12|302|K|00|c
 -CD853GTd2U||Shiber Naach||13|300|K|60|
 erm1_8QRHEI||Miles Jatiyo shongeeter ditiyo line|1||219|D|80|
 ZJFwzizU1BQ||Opekhkhay Theko|2||207|D|80|
-FM9ETjrtRjk||Adib|32||230|D|00|
 L4EUzLdrJfg||Janina Janina|66|3|283|D|10|
 PtXwJapGErw||Dari Kore Asho Jani|33||324|D|00|
 3TZvO1CjON0|যখন সময় থমকে দাঁড়ায়|Jakhan Samay Thamke Danray|74|9|285|K|80|
@@ -3963,42 +3392,32 @@ Jnq6_5_-ri4||Chakku Maira||0|319|D|10|f
 Zk6o6C4IV8k|পাখি আমার|Pakhi Amar||1|244|D|10|
 kXSKNaXB46Y|সালাম নবীজী সালাম খাজাজী|Khaled Munna||2|290|D||
 DwG-ryIQ534|অন্তর্যাত্রা|Ontorjatra||3|4955|D|10|c
-v5gO7GJfnbQ||Tania||9|276|K|60|c
-tV4qmHngIAQ|রাখবে মনে এই পৃথিবী|Rakhbe Mone Ei Prithibi||12|300|K|00|c
 8jpIXnw1Hx8||Tomari Kobi||13|2582|K|60|r
 5h2JCYs4s6o||Boishakhi TV|1||2526|D|80|
 l81J--MLK_U|তোমার আমার মন||2||268|D|80|
 OMb9cT2Yv2A||Neel Shari|32||238|D|00|
 n77vUQkVDv8||Tumi Chokh Mele Takale|66|3|338|D|10|
 y4ggXcrsh6c|জিৎতা গেছো বাজী|JITTA GECHO BAZI|33||283|D|00|
-paeKdLAdpqY|বৃদ্ধাশ্রম|Briddhashram|74|9|284|K|80|
-ylJe5n01LNY||NeelRang Chilo Bhishon Priyo|85|9|1834|K|00|
 PbChuhu3tIk||UDUMBHOOM|87||245|K|10|
 t_F9zNgMUiQ||Bidrohi||0|191|D|10|
 AL_p7_eEaD0|বুকের জমিন করলাম খালি|Tinni||1|298|D||
 B1-I91QfYEI|কি ছিলে আমার|Ki Chile Amar Tumi||2|260|D|10|
-D6cn-Kki_C0|কথা দে আমায়|Kotha De Amay||3|243|D|10|
 OUrWw59BDxU|খেলাঘর বাঁধতে লেগেছি|Khelaghar Bandhte Legechhi||9|181|K|60|r
 8ep-SdZhbmY|চুম্মা|Chumma||12|195|K|00|c
 VykWH20UqYM|আমার এ পথ|||13|2091|K|60|r
 Q-5X2P6I0e8||Bamba Live Chapter 1 Miles Jala Jala Live|1||414|D|80|
 Bba5Sc2L7bg|বাংলাদেশ|Tipu (Obscure Band) Shawkat|2|1|352|D|80|
 nVBVH16qL0k||Shiri|32||220|D|00|
-aPw1M_Ehg94|কেউ না জানুক|Keu Na Januk|66|4|426|D|10|
 LNygfX_Q6ZM||Batashe Prem Uriye Diyo- (2005)|33||3441|D|00|
-7gbfDlIs3hg|তুমি আসবে বলে|Tumi Ashbe Bole|74|9|292|K|80|
 59ZMySpkBjw||Manush Ekhono Manusher Pashe|85|10|212|K|00|
 YmIhZCNXfJE|কলকাতা|Kolkata|87|10|302|K|10|
 v2xsm_t6yoo||Maa||0|282|D|10|
 oUM5QUGlJe4|কেউ সুখী নয়|Keu Sukhi Noy||1|360|D|10|
 TYmDmSfsZ0I|ভালবাসাবাসি|Doly Shaontoni||2|3297|D||
 GdS7i5Gb3YI||Na Jeona||3|246|D|10|r
-3FycGT4hGV4||Bhalobashar Padabali||9|369|K|60|
-MnrARy0HQKM|জয় শিব শম্ভু|Jai Shiva Shambhu||12|305|K|00|c
 bq0wzJBrS88||Anup Mukhopadhyay||13|2410|K|60|
 iatdtcTB030||Miles live Masranga Tv Eid ul Fitr|1||5720|D|80|
 oXnCQiB3NDg||Badhahin Moner Golpo|32||222|D|00|
-qC5l7aV9sRI|তুমি ছাড়া|Tumi Chara|66|4|383|D|10|
 oNsa7phKKxo||Amar Dehe Dakati|33||275|D|00|
 esEcaBfvy4I|উল্টো রাজার দেশে|Ulto Rajar Deshe|74|9|317|K|80|
 IEix7SBBaoc||Ei Desh Amar|85|11|177|K|00|
@@ -4007,11 +3426,9 @@ GJaTDrtdUao|সাগরের তীর থেকে|Sagorer Teer Theke||0|320|
 sFHi2AyQR4M|ইচ্ছে করে|Icche Kore||1|223|D||
 4O1hyjyF_LU|ইসলামী নজরুল সঙ্গীত|Islami Nazrul Sangeet||2|3456|D||n
 ytifbzcGdls|দূর আকাশে|Dur Akashe||3|281|D|10|
-sx_hwiQWWac||Ganjar Chirol Chirol Pat||9|248|K|60|
 fH3xeb3hsTI|পাল তুলে দে|Pal Tule De||13|246|K|60|f
 xojvl0inm_8||Miles-Kepe Uthe Mon|1||277|D|80|
 6BMf8CnvThM||Shihoron|32||228|D|00|
-OB_nNRmH5y0|চুপি চুপি|Chupi Chupi|66|4|285|D|10|
 LM4plEYty-c||Srabon O Kosto|33||325|D|00|
 iQNRiaonyiI||Ambition|74|9|355|K|80|
 5TiqEWtJIe4|মাঝ রাতের তারা|Majhraater Tara|85|9|261|K|00|
@@ -4024,7 +3441,6 @@ LaByjK4BqFg||Chalona Dighar Saikat Chhere||9|222|K|60|
 SQC2Jc9IBpI|আধুনিক গান|Tomar Aamar Pratham||13|272|K|60|
 tr_6WIVIa5k||Miles-Pothik|1||258|D|80|
 7RoLf582nJU||Piriti Shikhaili|32||220|D|00|
-CK7npq74Fgc|না বলা কথা ২|Na Bola Kotha 2|66|4|378|D|10|
 C1_Qyo0KRvs|তুমি শুধু তোমারই মত|Tumi Shudhu Tomari Moto|33||296|D|00|
 Ow-man0VdwE||Rajashree|74|9|347|K|80|
 R_rYGzRTNok|মৃত শহরের গান|Mrito Shohorer Gaan|85|9|236|K|00|
@@ -4033,11 +3449,9 @@ ezEt-sAaYwc||Dukhini Chand||0|325|D|10|
 p9_ybdwOcw8|বন্ধু হতে চেয়ে তোমার|Bondhu Hote Cheye Tomar||1|316|D||
 8FYqBrPIWYo||Prem Sadhona||2|888|D||
 24fDa-qifek||Jodi Tumi||3|281|D|10|
-aYczIdiB_nk||Ghare Pherar Gaan||9|210|K|60|c
 rzjakrmvv-k||Kishore||13|1706|K|60|
 uKM7vbnc1vs|হারানো সুখ|Harano Shukh|1|2|2870|D|80|
 w5owxKoz7SQ||Habib Wahid feat T K Tareq|32||272|D|00|
-L5Tn-zL0xa8|আনমনা|Anmona|66|4|312|D|10|c
 aWA-SW8auls||Jane Kaise Kab Kahan|33||160|D|00|
 tVm9XiQNWUo|স্মৃতি ফাটলে|Smriti Phatoley|74|9|179|K|80|
 iaep6x8HUHQ||Tomar Chokher Kalo|85|9|310|K|00|
@@ -4046,66 +3460,50 @@ mWQ07nbbUvk||Aaj Kotha Chilo||0|297|D|10|
 Bfm3X1rfp78|ক্ষমা|Khoma||1|3230|D||
 w1EHroq7lEM|ভুলিতে পারিনা|Vulite Parina||2|259|D|10|
 p0FiRKVa-i8|ওয়ান পিস|One Piece||3|260|D|10|
-owqlT2LOg-c||Majhi re||9|220|K|60|c
 JNJX9pvhSY4||Rimjhim Rimjhim||13|208|K|60|c
 Ty88MZwWQjc|কেন এমন হলো|Keno Emon Holo|1|2|259|D|80|
 HqxiLPcHty0||Panja|32||265|D|00|
-dgn3-eYNuk4|মানে না মন|Manena Mon|66|4|263|D|10|
 ygNGZlDzkf8||Tobuo Valobashi|33||3565|D|00|
 sdE_Ra9lwbM||90's Best Trio|74|9|4591|K|80|
 AMYsLRWaBlQ||Tomar Chokher Kajol|85|9|2965|K|00|
 S5NAP_3K8go||Shaheb Bibi Golaam|87|10|317|K|10|
-U_6UaFNgUIE|মন শুধু তুই তুই করে|Mon Shudu Tui Tui Kore||0|244|D|10|
 tdlOmd4XuUQ|ঠিকানা|Thikana||1|3863|D||
 wIU9EdeUHAc|শেষ চিঠি|Sonu Nigam||2|297|D|10|
 xHKR3XSwxBk||Aj Ei Bristi Bheja Din||3|288|D|10|
-GrTTQZDU_Cs||Sujan Majhi Re||9|105|K|60|c
 tAvHYhEc564||Ei Din Jeno Protidin||13|165|K|60|c
 k3rGEGY_6lk|বলাতো হলোনা|Bolato Holona|1|2|269|D|80|
 0jMn1u-OHnk||Hok Barabari|32||328|D|00|
 LHyaQVSjD18|একটু একটু করে|Ektu Ektu Kore|66|4|286|D|10|
 aSPwcetU5OQ||Ek Fota Osru- (2008)|33||3549|D|00|
-EfHnz8xaTls||Naktala Udayan Sangha|74|9|320|K|80|
 teejMaweuB4||Bong Lets Go|85|9|345|K|00|
 m0iaaCLH87k||Je Tore Pagol Bawle|87|11|218|K|10|
-_zemWvv1Klk|সহজলভ্য নই|Shohojlovvo Noy||0|226|D|10|
 OZAC-1sBSrw|ব্যবধান|Bebodhan||1|2853|D||
 JSvsIrD4Vyo|তুমি তো আমার হলেনা|Tumi To Amar Hole Na||2|302|D|10|
 kr3E0Y3zK70|তোমার এক কথায়|Tomar Ek Kothay||3|246|D|10|
 tWMuSWK4yU8||Prabhatbeena Tabo Baje||9|234|K|60|
 gNfmNV9o2Eg||TRIBUTE TO AMRIK SINGH ARORA||13|1928|K|60|c
 MzszWyaktBM||Shimon|32||305|D|00|
-7sgyKvIxzOE|স্বপ্ন মাঝে|SHOPNO MAJHE|66|4|349|D|10|
 Bw7mhFs4B14||Kokhono Bhalobashoni|33||334|D|00|
 -QDSA8iBcYY||Ekdin Swapner Din|74|9|303|K|80|
 qRGtOBBIxuc||Aaynate|87|11|108|K|10|
-HnMYzw41Rl4||Boishakhi||0|291|D|10|
 SOxXhtKMmkE|ও আকাশ বলে দাও|O Akash Bole Dao||2|229|D|10|
 aYHhm4yfBlY||Madok||3|296|D|10|
 3932o74TBqc||Gother Rakhal Bole De Re||9|282|K|60|n
 mhGs9PNFUBg||Bristir Gaan||13|1622|K|60|
-YmdxYvLgsGg|ডুব|Doob|32|0|317|D|00|c
--cxdPjAaV1I||Sokhi Valobasha Kare Koy|66|4|323|D|10|
 12Cjun_flaE||Comilla Victorians Stage Live|33||2060|D|00|
-cTzUDDPejhI||Jibito Bibahito|74|9|324|K|80|
 _WU_YlO3Th4||Khoma Koro|87|11|244|K|10|
-foZsOMioRuc|আজ শোনাবো গান|Aj Shonabo Gaan||0|255|D|10|
 HqLGLOMkOkc|বাকা চোখ বলোনা|Baka Chokhe Bolo Na||2|243|D||
 UJQjuETBph8||Nayok Raj||3|253|D|10|
 QR5q1xhkcqo||Jodi Radha Hote Shyam||9|261|K|60|
 _ZU_RMPVOUU||Akashbhara Surjo Tara||13|175|K|60|r
 O_xFSe4fZuA|পৃথিবীর যত সুখ|Prithibir Joto Sukh|32|0|337|D|00|
-J-lnCsmY14s|আরাধনা|Aradhona|66|4|339|D|10|
 TOFNp7ANWPA||Jaan Re|33||319|D|00|
 h5uCv3ef0fw||Sarkari Karmachari|74|9|218|K|80|
 mjwWWdEbn8A||Sanjhbati|87|11|401|K|10|
-PM5NBgfprFI|শ্রাবণ|Shrabon||0|311|D|10|
 lhYBvXK3ZdU|তুমিতো আমায় ভালোবাসোনি|Tumito Amay Valobashoni||2|334|D|10|
 OZIFti8mj0c||Mon Re||3|310|D|10|
 EI65EAQGq50||Keno Janni Na Je Shudhu||9|192|K|60|
 uYj9zc9OqY4||Lorai||13|330|K|60|
-5WTZ9_joOHk|হাওয়ায় হাওয়ায় দোলনা দোলে|Hawai Hawai Dolna Dole|32|0|299|D|00|
-dU2X3p0tXaM||Valobeshe Mon Ki Pelo|66|4|297|D|10|
 bnNEnS4xd4o||Je Hridoy Ekbar|33||312|D|00|
 a2sNEI-_R3s||Ek Din Jhar Theme Jabe|74|9|364|K|80|
 qAXWLnp5bzE||Kagojer Bari|87|11|227|K|10|
@@ -4114,18 +3512,13 @@ G-BzHHaPU8I|চাই আমি তোকে|Chai Ami Toke||2|274|D|10|
 a_YGG-jQAHY|রাসূল প্রেম|Rasul Prem||3|281|D|10|
 2KbsY4qmG28||Banshi Shune Aar Kaj Nai||9|220|K|60|
 bJrGk8tqORw||Sumangal Khyapa||13|1730|K|60|
-DO5YFtfVSD0|অন্তহীন|Antohin|32|0|313|D|00|
-2zwD2T3gBqQ|নিশি রাতে চাঁদের আলো|Nishi Raate Chander Alo|66|4|322|D|10|
 T1QtU74zWfM||Akash Nilimay|33||316|D|00|
 ucJ-RRFOyKU||Ami Mukkhu Sukkhu Manush|74|9|363|K|80|
 p4B52ZJXoa4||Tumio Chaamp|87|11|208|K|10|
-ypRdc7zAiHQ|লাগে কলিজায়|Lage Kolijay||0|407|D|10|
 qJH9XYhckPA|চাঁদের বুকে|Chander Buke||2|264|D||
-t-opnrd6zbY|কলিজার আধখান -Khaled Munna|Kolijar Adhkhan||3|241|D|10|
 MCySFtBl2-8|এ যেন সেই চোখ|E Jeno Sei Chokh||9|182|K|60|
 t-Vv4hvH2jM||Menoka Mathay Dilo Ghomta||13|169|K|60|f
 DsYkJUajxdM|সখী|Sokhi|32|0|356|D|00|
-bfpHRZkYTIw|আবদার|Abdar|66|4|307|D|10|
 _EMWY5PtUMs||Life Documentry|33||3997|D|00|
 6lERCLOQcag||Anirban-Part2(Sei Phele Asha)|74|9|314|K|80|
 QJ8k1XLeeRc||Dawttok|87|11|188|K|10|
@@ -4135,7 +3528,6 @@ gQ5ODx5TptE||Valobashi Tomay||3|295|D|10|
 byswmUK6lsY||Shono Kono Ekdin||9|225|K|60|
 0OEIIDvijU4|মহালয়ার গান|Mahalayar Gaan||13|847|K|60|
 kU2FqQOn7SQ|যদি এক দেহেতে দুইজনারই|Jodi Ek Dehete Dui Jonari|32|1|332|D|00|
-DiuSnEabZXM|অবাক প্রেম|Obak Prem|66|4|397|D|10|
 ZGIY6QPe03U|তোমার অভাবে|Tomar Obhabe|33||338|D|00|
 BHG5xWNizQc||Nilame Uthchhe Desh|74|9|280|K|80|
 JRIBtiqXD3U||Bishorjon|87|11|145|K|10|
@@ -4145,7 +3537,6 @@ GICl11LR5kQ|লোহার চুড়ি|Lohar Curi||3|11178|D|10|
 ibj4nm6bEcA|ও আমার দেশের মাটি|O Amar Deser Mati||9|381|K|60|r
 EPTU_88iPXI|মেলার গান|Melar Gaan||13|213|K|60|
 BPPLC6eD4BA|আমি তোমার মনের ভিতর|Ami Tomar Moner Vitor|32|2|328|D|00|
-gJW7MQVCeKk|হৃদয়ের সীমানা|Hridoyer Shimana|66|4|310|D|10|
 yM1iqGvM63s||Amar Chokhe|33||285|D|00|
 IMoRWU2Q9kU||Nilanjana (Dulchhe Haoay)|74|9|406|K|80|
 1bQF97_OyBU||Bangali Maacher Jhol|87|11|149|K|10|
@@ -4155,9 +3546,6 @@ dauUyQb_QLo||Vuilla Gecho||3|283|D|10|
 q2GTqoKaeJI||Ami Sab Chhere Ma||9|206|K|60|
 z3jBq_F2i9w||Ansuman Roy||13|1762|K|60|f
 oU_xRIDCOl4|ফিরে আসোনা|Fire Ashona|32|2|309|D|00|
-8DLg6Q3mhrU|তুমি|TUMI|66|4|3375|D|10|
-su0DVetonRU|তুমি ছাড়া একদিন|Tumi Chara Ekdin|33|0|271|D|00|c
-Aec0mAf3hew||Anirban|74|9|317|K|80|
 BMhhsZBuF0w|হবে না দেখা|Hobe Na Dekha|87|9|214|K|10|
 _xMW9tOUj-s||Ishray Diyechi Bole||0|2001|D|10|
 cdrlNr8jZi8|মধুবনের ফুল|Modhuboner Phool||2|325|D||
@@ -4165,21 +3553,17 @@ G9M9vCecNdA|গাঙচিল ভালোবাসা|Gangchil Bhalobasha||3|3
 qzcqcZLJtBw||Pannalal Bhattacharya||9|218|K|60|
 qPQoSfpZMDU||Ebar Amar Somoy Holo||13|196|K|60|
 zQjvGFV8cBk|হারিয়ে ফেলা ভালোবাসা|Hariye Fela Bhalobasha|32|2|256|D|00|
-cOQeCn-c1FM|ঠিক বেঠিক|Thik Bethik|66|4|360|D|10|
 5e8RKI72rc4|পড়েছি প্রেমেতে ধরা|Porechi Premete Dhora|33|0|219|D|00|c
 3axGBK9Q7jg||Ekla Cholte Hoi Nachiketa|74|9|245|K|80|
 -ZmVTn_UAdQ|মা|Maa|87|9|200|K|10|c
 EVkIbsNwDDw||Rail line Er Oi Bostite||0|281|D|10|
 nCtH2A42qOs|কই রইলাই বন্ধুরে|Koi Roilai Bondhure||2|252|D|10|
 7iD0T8Pt59g||Porobash||3|316|D|10|
-e-wTFB_M6k4|এই সুন্দর স্বর্ণালী সন্ধ্যায়|Geeta Dutt||9|225|K|60|
 p2BrDV5mqK8||Best of Sujan Biswas||13|2419|K|60|f
 -AfbrHWhcO4|বলো কেন এমন হয়|Bolo Keno Emon Hoi|32|2|151|D|00|
 A8X0f1rqgS4|আগুন|Agun|66|5|209|D|10|
 BgO5jJNs6Ls|চোখেরই জলে লেখা|Chokheri Jole Lekha|33|1|308|D|00|
-CpU6UN8Pl78||Nachiketa Ambition Modern|74|9|315|K|80|
 aFBqAqYbAEg|দোষ আমার একটাই|Dosh Aamar Ektai|87|9|236|K|10|
-OAIRt_pNSs0|গাউসুল আজম বাবা|Gausul Azam Baba||0|257|D|10|
 EAKF9PgZKRQ|ডলি সায়ন্তনী|Raater Por Din||2|243|D||
 Mm_2VghixLw||Eito Besh Achi||3|293|D|10|
 cTJrtgfZQXs||Tumi Achho Eto Kachhe Tai||9|3921|K|60|
@@ -4189,33 +3573,25 @@ aiK8dQnpINQ||Ami Tomar Preme Porechi|66|5|282|D|10|
 IJY4wdFDi2g|কখনো ভালবাসনি|Kokhono Valobashoni|33|1|309|D|00|
 AGWZ9lfjR90||Nilanjana|74|9|229|K|80|
 x5NZ6_HuwIo||Phire Esho|87|9|293|K|10|
-3yJxsGN9GnE|একশটি চিঠি|Band Somoy||0|311|D|10|
 OfCrl7p2oJk|আমি চাঁদকে বলি|Ami Chadke Boli||2|275|D|10|
 asKR4oIdxr4||Bondhur Bari||3|283|D|10|
 _eKJ9gDHptw|বেঙ্গলি জেমস অফ বাপ্পী লাহিড়ী|||9|4509|K|60|
 sYX0UBW2FtI||Paraparshi Sabai Jane||13|175|K|60|f
 c58E84TeWNA|ঘুম|Ghum|32|2|244|D|00|
-UvqxVsWr7HY||Bhule Jete Shikhini|66|5|360|D|10|
 PzS1qkC0LF4|একাকী গভীর রাতে|Ekaki Govir Raate|33|1|291|D|00|
 dYq9n3R5EU8||Best Of Nachiketa Volume 2|74|9|274|K|80|
-O2POPmYnjrA|তবুও হয়নি বলা|Tobuo Hoyni Bola||0|322|D|10|
 9aWmsHBUSGA|প্রতিদিন দেখি আমি|Protidin Dekhi Ami||2|283|D||
 PdR__JC-klI||Joldi Ticket Katish||3|224|D|10|
-y6vSjikDgkA||Aaj Ei Dintake||9|4731|K|60|
 30GpPqAZSH4||Bhador O Ashino Mashe||13|255|K|60|f
 VfxiCzdL6dY|তোমারে দেখিলো|Tomare Dekhilo|32|3|303|D|00|c
-GLiZ1dTDJUM||Emon Ekta Tumi Chai|66|5|341|D|10|
 OVhghrxK-cM|জীবনের বড় পরাজয়|Jiboner Boro Porajoy|33|1|253|D|00|
-WqpvDbvyUgs|অন্তবিহীন পথ চলাই জীবন||74|9|325|K|80|
 xRFqOXXSTK0||Acho Tumi||0|295|D|10|
 mjvzOblOUdE||Boiragi Mon||3|1062|D|10|f
 UFF0vhyBS1c|সুরের জাদুকর বাপ্পী লাহিড়ী|O Babu Tomra Jatoi||9|4275|K|60|
 WbCW0CgoOkI||Ore Majhire||13|2419|K|60|
 c8-4xlGHA-Q||Shopner Cheyeo Modhur|32|3|242|D|00|
--1uHqgJPjwc|ভাবতে ঘেন্না লাগে|Vabte Ghenna Lage|66|5|390|D|10|
 nFeJ10_-XHM|কেমন আছো তুমি|Kemon Acho Tumi|33|1|264|D|00|
 4l7NmaDVC24||Ei Besh Bhalo Aachhi Nachiketa|74|9|190|K|80|
-9KgtmMLRtAY|ও প্রাণের রাজা|O Praner Raja||0|243|D|10|c
 i9z5CU1GSxI||Modhu Hoi Hoi||3|235|D|10|
 kF_NEfHMCfo|গল্পদল|Golpodol||13|302|K|60|
 Z3qHAAjTJH4||Jadu|32|3|345|D|00|
@@ -4236,116 +3612,85 @@ d2ftUXAC58w|পাঞ্জাবীওয়ালা|PANJABIWALA|32|3|257|D|00
 tIOaIlMOVEg|এতোটা আপন|Etota Apon|66|5|274|D|10|
 -ENWsiwYJqE|এত কষ্ট মেনে নেয়া যায় না|Eto Kosto Mene Neya Jai Na|33|1|274|D|00|
 _8C_KyuDeAA||Best Of Nachiketa & Anupam|74|13|467|K|80|
-X06Q8bnb99g|আসমানের ও চাঁন|Asmaner O Chan||0|302|D|10|
 FjKUevpjrJg||Putul Biye||3|2350|D|10|c
 4pANAKM1JSg||Ashoketaru Banerjee||13|230|K|60|r
 qr2mkyShgng||Moner Jure Cholse Deho|32|3|313|D|00|c
 O-u8KFmkhZM||Hridoyer Minare|66|5|274|D|10|
 1f7uz3a0NoY|ভুলে ভুলে জীবন শেষ|Vule Vule Jibon Shesh|33|1|288|D|00|
 UFyB5usB0LE||Sagore Uthlo Je Dheu|74|13|167|K|80|
-Ck2ikXfSc9U|গোলপাতারই ঘর|Golpatari Ghor||0|289|D|10|
 wMtA9bjfyqg||Na Sojoni Na||3|191|D|10|
 2CylM9liNPw|জনপ্রিয় রবীন্দ্র সংগীত|Bhenge Mor Gharer Chabi||13|222|K|60|r
 MdDK_DWKosA||BOLETO DIYECHI HRIDOYER KOTHA|32|3|280|D|00|
-sRPlYQGVD6k||Ke Koto Dure|66|5|330|D|10|
 nUGUDY3YtQ0|রঙের কারিগর|Ronger Karigor|33|1|257|D|00|
 azn8k2RiTPk||Ami To Chhilam Besh|74|9|204|K|80|
-4aNzf48kN-I|এই মনে সবখানে|Ei Mone Sob Khane||0|240|D|10|
 cjAv3KK0V0M||Sona Bondhure||3|566|D|10|
 ZIzGuk9tOyg||Mon Jodi Chay Aaj||13|351|K|60|
 OqP-Y2ehh4A||Mitthe noy|32|6|237|D|00|
 -1ZyxnBa0t0|মনের আবদার|Moner Abdar|66|5|248|D|10|
-Ed5KE55sybs|মুছে দেবো কান্না তোমার|Muche Debo Kanna Tomar|33|1|375|D|00|
 QIqEo2LRnvY||Swadhinata|74|9|228|K|80|
-10ZBC-jAuqc||School Khuilache||0|275|D|10|
-PFEvU9Fo0ns|নয়াবাড়ি|Noyabari||3|313|D|10|
 mvu_nEhAqrg||Emon Mon Byabsa||13|205|K|60|f
 e0mqUjthgGo|তোমার চোখে জল|Tomar Chokhe Jol|32|6|299|D|00|
-hyEgYIVGxgA|চলো করি প্রেম|Cholo Kori Prem|66|5|220|D|10|
 2LXXRQZLEUQ|ভুল করেছি|Vul Korechi|33|1|274|D|00|
-WSlsi4aNeWA|নরকবাসী|Norokbashi||0|280|D|10|
 Q3CSB7q22BU||Shironame||3|309|D|10|
 w0LIJdvMaKI||Bahe Nirantar Ananta Anandadhara||13|153|K|60|r
 glVOUI3EZ2A|তোমাকে ছেড়ে আমি|Tomake Chere Ami|32|8|253|D|00|c
-uziXTr-3EHg|কেন এতো চাই তোকে|Keno Eto Chai Toke|66|5|237|D|10|
 IkrklwefFzg|কখনো ভালোবাসোনি|Sagar, Trina|33|1|314|D|00|
 UF559IdZvoo||Moner Moto Mon||0|302|D|10|
 P-Nd90xu_XE|দে মা আমায় রাজা করি|De Ma Amai Raja Kori||13|242|K|60|
 _ZCNR62vi6Q|আমি বাঙ্গালী|Ami Bangali|32|1|270|D|00|
-HAYYuMCnQPs|আল্লাহ মেহেরবান|Allah Meherban|66|5|230|D|10|
 aIOUS7SEuVw|সঞ্চিতা ফিরে এসো||33|1|302|D|00|
--GP6-A6-QuE|এমন দিনে|Emon Dine||0|281|D|10|
 0CCYVkIGgf4||Agamoni||13|2562|K|60|
 PiprG_UoirE|বলছি তোমাকে|Bolchi Tomake|32|2|2543|D|00|
-94CPutoobQo|মায়ার টানে|Mayar Tane|66|5|296|D|10|
 fa5SG-jpY3o|তুমিও কাঁদবে একদিন|Tumio Kadbe Ekdin|33|1|328|D|00|
-y3MVFH_7LeI|মনের ক্যানভাসে|Moner Canvas-e||0|245|D|10|
 5YRsux04N5U||Mon Metechhe||13|2118|K|60|r
 6gFRWUfqq74|হৃদয়ে আমার বাংলাদেশ|Prodip Kumar|32|2|327|D|00|
 lKoomcbKEns||Ami Hoye Gechi Tor|66|5|269|D|10|
 yH4JKMitkAg|কেনো প্রেম হারিয়ে যায়|Keno Prem Hariye Jay|33|1|304|D|00|
-ZB8DY--eRlI|নীল নয়না|Nil Noyona||0|271|D|10|
 6LXPlFPg-b8||Aabar Asibo Phire||13|84|K|60|
 lwQALOMBwac|একজনে|Ekjone|32|2|336|D|00|
-UVJyV7Dv5ns||Kotha Dao Tumi|66|5|289|D|10|
 YoUsef2Vgts|তোমার প্রেমে|Tomar Preme|33|1|268|D|00|
 FSRvZr7Ahpk||Tumi + Tumi||0|231|D|10|
 -wckIpkBzmI|জাগো জাগো রে জাগো সঙ্গীত|Jago Jago Re Jago Sangeet||13|223|K|60|r
 jBPb5cFw1Ek|অবশেষে|Oboseshe|32|2|2525|D|00|
-u2UHKKiqqOA||Tomar Pichu Charbo Na|66|6|300|D|10|
 ZidB1uHJ3U4|একটাই প্রশ্ন আমার|Ektai Prosno Amar|33|1|276|D|00|
-SdjLr0yCPac|জি-সিরিজ 2022 সালের সেরা ১০টি গান|G Series Top 10 Songs Off The Year 2022||0|305|D|10|
 QlHS6Lyix-M||Aami Kaan Pete Roi||13|2618|K|60|r
 93FHCgG1TSU|ভালোবাসবো বাসবোরে বন্ধু|Valobashbo basbore bondhu|32|3|296|D|00|
-MplYhE0aOUc|ইশ্|Issh|66|6|280|D|10|
 M2Cn5HPf4EM|এসো হে বৈশাখ|Esho He Baishakh|33|1|275|D|00|
 PC02oVEr3bA||Classroome Boshe Shekha||0|490|D|10|
 kGZ__K38fJk||Tribute To Ansuman Roy||13|204|K|60|f
 R-jwLArO7UQ||Projapoti|32|3|271|D|00|
 ilAOM5Ru4NQ|শুধু তোমায় ঘিরে|Shudhu Tomay Ghire|66|6|476|D|10|
 hjv5aqHDqDw|নিষ্ঠুর তুমি|Nishthur Tumi|33|1|255|D|00|
-JLPycD1bRv4|পৃথিবীর আকাশে|Prithibir Akashe||0|322|D|10|
 TitAuklYHfM|সাতাশের ২৫|Dibaso Rajoni||13|319|K|60|r
 _auJUjHA0zI||Poran Pakhi|32|3|299|D|00|
 j7pWYn7PKO8|লাগে বুকে লাগে|Lage Buke Lage|66|6|286|D|10|
 JGdmP_MFmtU|বিদায় বন্ধু|Biday Bondhu|33|1|303|D|00|
-Nu0Uq6ukGS4|মন মানে নারে|Mon Mane Na Re||0|272|D|10|
 uVZMf4WYDAE|ওরে ভাই ফাগুন লেগেছে|Ore Bhai Fagun Legeche||13|1570|K|60|r
 9s9JxnUtLPQ||Ekhoni Nambe Bristy|32|3|243|D|00|
-MbvezosJddI|মেঘের খামে|Megher Khame|66|6|428|D|10|
 COQilZc9q1Q|পোড়া কাগজের মতো|Pora Kagojer Moto|33|1|280|D|00|
-HtIG5Z5Ln_A||Prince Mahmud ft Palash||0|323|D|10|
 K8jSAQ4KLdQ||E Mon Khujeche Tomake||13|286|K|60|
 7ViS2RJk88g||Audio Jukebox|32|3|2455|D|00|
 DWC0iN3wXOQ|কে রাখে আমারে|Ke Rakhe Amare|66|6|343|D|10|
 pORFOj8ppt4|তুমি কথা রাখনি|Tumi Kotha Rakhoni|33|1|3427|D|00|
 Gs4QRZt5oUQ||Shomoyer Karagar||0|3912|D|10|
 dTSVpN2tq6s||Saheb Chatterjee||13|296|K|60|r
-AzEYUHWCHGs|ধীরে ধীরে|Dhire Dhire|32|0|222|D|00|
--Zn90fGE84k||Megher Danay|66|6|255|D|10|
 AUuDbpyCj-Y|আই এম ইন লাভ|I Am In Love|33|2|243|D|00|
 GdEskog1vm4||Bhorer Shuktara||0|2843|D|10|
 Rdnci_6oqrM||Kano Gaay Na Mon||13|306|K|60|
-zHNeH6bmZcU|যে ছিল আড়ালে|Je Chilo Arale|32|0|214|D|00|
 EbKoEhkM3IE||Bhalobeshe Je Bhule Jay|66|6|320|D|10|
 rnLaolfTEOk|আমার পৃথিবী ধূসর কালো|Amar Prithibi Dhusor Kalo|33|2|263|D|00|
 nYH32UdDTiY||Kotha Chilo||0|2344|D|10|
 ptZC6WaqYiM||Ami Path Bhola Ek Pathik||13|335|K|60|r
 Qu8eCkwwsPc|র্সূযমুখী প্রেম|Surjomukhi Prem|32|2|234|D|00|
 QVz1hbGtuT4|আজানের ঐ পবিত্র সুর|Azaner Oi Pabitra Sur|66|6|254|D|10|
-hFha4DxU6Iw|আদরে আদরে|Adore Adore|33|4|256|D|00|
 KkLtETQPXWA||Beach Town||0|261|D|10|
 ixYR7I3KWgo||Satinath Mukhopadhyay Special||13|1274|K|60|
 LzgT0Yr3tuI|এক মুঠো ভালোবাসা|Ek Mutho Valobasha|32|2|255|D|00|
 UxnRpIknQCE|রাখিস আমার হাতটা ধরে|Rakhish Amar Haat Ta Dhore|66|6|290|D|10|
-d6_yi6D9Rmg|প্রেমের নদী|Premer Nodi|33|4|351|D|00|
-Zf9bZKLRCmc|আল্লাহ্ আমার প্রভু|Allah Amar Probhu||0|244|D|10|
 2LMSnLHL2lE|সতীনাথ মুখোপাধ্যায়ের সেরা গান|Best Of Satinath Mukherjee Bengali Songs||13|977|K|60|
 XP8IFvGoNB8||Guchiye Rakha Shobdomala|66|6|295|D|10|
-q57L0lNJcoA|কেঁদে কেঁদে মন|Kede Kede Mon|33|5|298|D|00|
 ppW_J5h2evU||Bristi||0|275|D|10|
 gwnt997ZQeQ||Abaro Phagun Esechhey||13|338|K|60|
-jPCSDPUchpE||Amar Icche Tomar Hok|66|6|191|D|10|
 3AFTntaFTMI|বাবা নেই|Baba Nei|33|5|329|D|00|
 tTASSbEvwgw||How Can You Fall In Love||0|304|D|10|
 5-ecQ2M869c||Sandhani Pankhi||13|333|K|60|
@@ -4354,8 +3699,6 @@ kYr7v2gQzEY|বুকের পাঁজর|Buker Pajor|33|5|301|D|00|
 uuna468FGj0||Lizzy||0|227|D|10|
 pr0iVjqnJl8||Tabo Antar Eto Manthar||13|201|K|60|
 nAixs241pJM|ভালোবাসা মরেণা|Bhalobasha Morena|66|1|246|D|10|
-6gTq4FPyyw0|মা|Maa|33|5|318|D|00|
-DIB4WnydB2Q||Bukta Kore Chin Chin||0|293|D|10|
 LJGLeG4iwy8||Sokaler Misti Gaan||13|1367|K|60|
 KgRGtGAglbA|ভালবাসা মরেনা|Valobasa Morena|66|1|232|D|10|
 LHhddbI0T2g|পাখি|Pakhi|33|5|264|D|00|
@@ -4369,7 +3712,6 @@ Zp-UVkJLkHw||Bhishonbhabe Toke|66|0|287|D|10|
 fchF-WMxWpY|ডানা ভাঙ্গা পাখি|Dana Bhanga Pakhi|33|5|343|D|00|
 hmr6XjGzrwA||Allah Namer Biz Bunechi||0|4033|D|10|
 Un-H_UsNDKc||Tribute To Dwijen Mukherjee||13|219|K|60|
-3IsHqYkRXh4|কতোদিন দেখি না তোমায়|Kotodin Dekhina Tomay|66|3|307|D|10|
 DZo3ysbDpew|দুঃখ ওয়ালা|Dukkho Wala|33|5|257|D|00|
 e6pMr2i02og||Ami Shudhu Bashbo Bhalo||0|354|D|10|
 OeM0QzlpDCY||Tomari Gehe Palichho Snehe||13|207|K|60|r
@@ -4378,51 +3720,37 @@ q-mQwKD3qnU|কি করে তোকে বোঝাই|Ki Kore Toke Bojhai|33
 YCNH3jqiYqs||And I Wonder||0|283|D|10|
 c78nMS_C3G0||Jao Jao Giri||13|207|K|60|
 yuF-sfaPx_U|কাছে এসো যদি বলো|Kache Esho Jodi Bolo|66|1|228|D|10|
-qeyU4h7Bdog||Foo|33|6|334|D|00|
 b4XaoMp-2ng||Brishtir Taale||0|1383|D|10|
 p8rGinBUeXs||Swapner Damka Haoya||13|3272|K|60|
 r3KFd1sTwZ8|পূজা রিটার্নস্|Puja Returns|66|2|3321|D|10|
-tyH9aHDn8RU||AGUN|33|6|258|D|00|
 dsvcrh337xg|ওরে ও মদিনা বলতে পারিস|Ore O Modina Bolte Parish||0|189|D|10|
 uGRpMREPAOo||Joy Joy Durga||13|3657|K|60|
-nLzV5l0Enww||Agun Pani|33|6|346|D|00|
 YRTMjj8G43U||Hariyechi Mon||0|279|D|10|
 Aa6zcDsdDOU||Amar Jiban Lipika||13|1413|K|60|
 e-eJY7Je5CI|টিপটিপ বৃষ্টি|Tip Tip Brishty|33|6|275|D|00|
 gSiXIhw-B74||Janina||0|379|D|10|
 brcUYQ8VCaA||Ei Ki Go Shesh Gaan||13|174|K|60|
-TGhkgnCEnGU||Ekla Pakhi|33|6|345|D|00|
 P-GKOKJyTuI||Tumi Kemne Eto Nithur||0|290|D|10|
 TDhuf4uSkMQ||Mayer Mahima||13|347|K|60|
-ovxxLLPVDic||Tomake Jeno Vule Jai|33|6|311|D|00|
-u8v6OCpzrPY||Tomar Moto Emon Manush||0|213|D|10|
 0hKZxdIK75s||Ami Jodi Kalo Holam||13|186|K|60|
 y9zDwXe3qcY|নেই প্রয়োজন|Nei Proyojon|33|6|308|D|00|
-Hxzq9N0YIU8|বিমূর্ত এই রাত্রি আমার|Bimurto Ei Ratri Amar||0|342|D|10|
 E27RvUPhw6E||Ekbar Chuye Ja Hridoy|33|6|257|D|00|
 NzaoTmmcSDo|নিদ্রাহীন|Nidrahin||0|293|D|10|
 0uIKBnfO-ZQ|মিথ্যা বলতে পারি না|Mittha Bolte Pari Na|33|6|230|D|00|
 NStctSYsfC0||Roud||0|1049|D|10|
 6HlObJ3zzz4|মুমিন হতে চাই|Mumin Hotey Chai|33|6|297|D|00|
 averkPlG3qg||Fokir Lalon||0|340|D|10|f
-GzvN6chO68w|চল পালাই|Chol Palai|33|6|295|D|00|
 vQm6LoH4VOE||Tumi Amar Na How||0|246|D|10|
 Aks-WoU7lbo||Prothom Dekha|33|6|255|D|00|
-N-9Zu_Dth9g|কালসাপ|Kalshap||0|343|D|10|
-MbzrxQ2fNy4|দেবদাস|Devdas|33|6|265|D|00|
-eGeLCxS452w||Ajke Tomay||0|299|D|10|
 ShvFpO7lLyU|ঠিকানা বিহীন পথে|Thikana Bihin Pothe|33|1|3540|D|00|
 q9An1p_PZMk||Apurno Prem||0|2558|D|10|
 88SdSsTITfE|তুমি এলে|Tumi Ele|33|1|294|D|00|
-xPs2SKRWvwM|তোমার চোখের মায়ায় পইরা|Tomar Chokher Mayay Poira||0|241|D|10|
 620bi9lqFWY|এতো ভালোবাসি|Eto Bhalobashi|33|1|376|D|00|
 9YmeyeqdTns||Evabe na||0|256|D|10|
 IdkyekRCCcg|স্বপ্নঘুড়ি|Shopnoghuri|33|1|301|D|00|
-DUEAfs1B_iM|বিচার দিব কাহারে|Bichar Dibo Kahare||0|376|D|10|
 elb3xkaROvg|তুমি আমার অন্তরে|Tumi Amar Ontore|33|1|268|D|00|
 w-8B_HT_H1Y||Dishehara||0|310|D|10|
 8T1gXid_KTo|অপেক্ষায় থেকো|Opekkhay Theko|33|1|3131|D|00|
-IXqDGDTxx_I|চোখের জলে|Chokher Jole||0|325|D|10|
 W1qvmOEkmnM|এক জনমে ফুরাবেনা|Ek Jonome Furabena|33|1|271|D|00|
 KUSsfACS3Rk||Rana Shadhincheta||0|319|D|10|
 e2YO1y1dbBs|প্রেম ছুঁয়েছে মন|Prem Chuyeche Mon|33|1|341|D|00|
@@ -4430,17 +3758,12 @@ yrWcjo3Ok4U||Lusai Pahar||0|255|D|10|
 HeGhMjLuUDE|আমায় বাইন্ধা রাইখো|Amay Baindha Raikho|33|1|306|D|00|
 rPi06mHvgpY||Modhur Bashori||0|1442|D|10|
 JX3xHkY9dUc|অল টাইম হিটস|Asif Akbar, Baby Naznin|33|1|1495|D|00|
-hf-53tD-3qU||Rabindra Sangeet||0|268|D|10|r
 EsuryS3umm8|সবার বাংলাদেশ||33|1|324|D|00|
-IoH0ZjmIV6w|তুমি হলে রাজকুমারী|Tumi Hole Rajkumari||0|344|D|10|
 Zt7u166YiSc|এবং আমি|Ebong Ami|33|1|1950|D|00|
-UbJEUyq5wYw||Kalnagini||0|323|D|10|
 PwNUGCaLI9o|নীল প্রজাপতি|Neel Projapoti|33|1|307|D|00|
 z6ckrSckB9U||Chader Hasi||0|261|D|10|r
 _2Le4-tC8ig|পাগলা ঘোড়া|Pagla Ghora|33|1|263|D|00|
-F5H0jxCix9M|কোথায় পাব তারে|Kothay Pabo Tarey||0|460|D|10|
 8GgnH3KnhJ8|জবাব দাও ১|Jobab Dao 1|33|1|261|D|00|
--43M9aLMBW8|লাল মাটির জমিন|Lal Matir Jomin||0|353|D|10|
 uC9frGXw-84|নিঝুম রাতে|Nijhum Rate|33|1|297|D|00|
 73C75P16IZg||Shudhu Tumi Ami CD 1||0|3659|D|10|
 r2EBYhL0Emw|বাঁচবোনা|Bachbona|33|1|290|D|00|
@@ -4448,25 +3771,702 @@ BLDcVNGHmD4||Tomaro Lagiya Re||0|3585|D|10|
 N6j8OWg2PhQ|জল পড়ে পাতা নড়ে|Jol Pore Pata Nore|33|1|298|D|00|
 USRnPAK2wm0||Amar Sokol Bhalobasha||0|2859|D|10|r
 rUm6j4dbPkY|ও আল্লাহ ও আল্লাহ|O Allah O Allah|33|1|274|D|00|
-bFiYhQNqlbw||Rock With Rabindranath||0|3057|D|10|r
 SeTUgZeWToE|জ্বালা জ্বালা|Jala Jala|33|1|223|D|00|
-hJvQ0dC9G40||Nirikh Bandore||0|305|D|10|
 nQKLG2UGf-g|আশ্রয়|Asroy|33|1|214|D|00|
-Qs_Q2biOFnk|শেষ দেখা|Sesh Dekha||0|282|D|10|
 CjuQ4Aw-BpA|কেউ জিতে যায়|Keu Jite Jay|33|1|3421|D|00|
-HpNjfTkHThQ|আমার মাঝে নেই তো আমি|Amar Majhe Nei To Ami||0|309|D|10|
 f_rSP_iiJtk|শরতের আকাশ|Asif Akbar Ft. Sonia|33|1|286|D|00|
 4Qic4nkTDeQ||Akash Maati||0|316|D|10|
 MV_2IZFYJjc|ভালোবাসা হয় যেন|Bhalobasha Hoy Jeno|33|1|279|D|00|
-Wr2oi906LbU||Tumi Acho Bole||0|330|D|10|
 efOJbo3M3qM|আমার সমস্ত অপরাধ|Amar Somosto Oporadh|33|1|305|D|00|
-T6YYZ26IX2U|আমার ছাড়া তুমি|Amar Chara Tumi||0|305|D|10|
 XhEjGEwwxdU|আমি তুমি সে|Ami Tumi Shey|33|1|3583|D|00|
-b0bnf5nE2nY|সবাই জানে|Shobai Jane||0|256|D|10|
 HOrKYxfkwTo|সাত আসমান|Saat Asman|33|1|3655|D|00|
 AynmR0xlXsE||Haat Barao||0|324|D|10|
 T7pCCLoN4fw|সাগরের সব ঢেউ|Sagorer Shob Dheu|33|2|316|D|00|
 c8YMhHCXjSI||Chinho||0|261|D|10|
 -D3-xT5yh_c|মানসী|Manoshi|33|1|3210|D|00|
 RFqIr60fiy8||Ei Gaan||0|221|D|10|
-YzT9U2PZaUI||Porahoto||0|288|D|10|`;
+YzT9U2PZaUI||Porahoto||0|288|D|10|
+agYzgxruck0||Ei Obelay|38||383|D|00||1
+wgOKYj05tzM||Obhoy|37||429|D|00||1
+a3-HFoJJPzk||BEHULA|45||267|D|00||1
+BYkNJOkbWSM||Bhalo Lage Na|47||372|D|00||1
+XOgZo66gKQA||Ami Tomakei Boley Debo|34||323|D|00||1
+QrU4pVHHeMQ|পুরোনো চাঁদ|Purono Chand|75||308|K|80||1
+u9J1gNcCmqY|নেশা|Nesha|71|0|337|D|10||1
+INKynJviuRA|জানরে তুই|Jaan Re Tui||0|325|D|10||1
+xZ9tQ8W2MgE|পাগল তোর জন্য|Pagol Tor Jonno|50|0|331|D|00||1
+C-0vOChcjHo|আলো|Alo|55|0|275|D|00||1
+1occB0n7xzw|খুঁজে খুঁজে|Khuje Khuje|51|0|342|D|00||1
+vn59ovjjE98|তুমি এমন কোন কথা|Tumi Emon Kono Kotha|76|0|325|K|80||1
+-aZZTRCu74o|বাপুরাম সাপুড়ে|Bapuram Sapure|36|0|279|D|00||1
+Z8k4zeSVhd0|ও সাথী রে|O Sathi Re|17|0|309|D|80|c|1
+64xMJPR349U|তোরে পুতুলের মতো|Tore Putuler Moto|15|0|305|D|80||1
+Xk3po1LKXdE||Mora Nodi|9|0|324|D|80|f|1
+vI0Rydd0veE|এতো কাছে আছো তুমি|Eto Kache||4|306|D|10||1
+CzMLuLwuZ00|অভিযোগ|Avijog|70|4|299|D|10||1
+JDcy4ftXL8o|আমারে ছাড়িয়া|Amare Chariya|54|4|285|D|00||1
+YTybrzpBcj0|বুক চিন চিন করছে|Buk Chin Chin Korche||5|121|D|10||1
+2vLG8RGTfMw|কি হলে কি হতো|Ki Hole Ki Hoto|35|6|267|D|00||1
+TrQir7HQYs8|চাঁদ কেন আসে না|Raghab Chatterjee||9|382|K|60||1
+rfGFIr6DdiI|তোমারই চলার পথে|Tomari Chalar Pathe|97|9|352|K|60||1
+fDwio7IO0Z0|আয় খুকু আয়|Aay Khuku Aay (Kate Na Samoy)|92|9|315|K|60||1
+prqgk6RJPDE|আমি যে কে তোমার|Ami Je Ke Tomar|94|9|329|K|60||1
+uYaVDIjZp1o|খুব জানতে ইচ্ছা করে|Khub Jante Ichchha Kare|93|9|229|K|60||1
+FvspAIXgKDw|মধুমালতী ডাকে আয়||95|9|205|K|60||1
+PWB7bRhxYOE|এই মোম জোছনায় অঙ্গ ভিজিয়ে||98|9|220|K|60||1
+AEsPRhHRcIM|চাঁদ খুজে খুজে|Chad Khuje Khuje|53|0|250|D|00||1
+V1Zxe0u71tI|বসে আছি|Boshe Achi|3|0|407|D|80||1
+NQoYoTQlmGE||Amar Proticchobi|40|0|232|D|00||1
+3WUXLeRbCew||Halud Pakhi|83|9|376|K|00||1
+IEBD9gNOQGs||Tumi Je Ki Amar|47||341|D|00||1
+AyF-P9Rma-E||Pori|34||324|D|00||1
+8CrT1k634Xs|পুরান জেলখানা|Puran Jailkhana|71|0|278|D|10||1
+nIJKzG14avU|আমি মানে তুমি|Ami Mane Tumi||0|286|D|10||1
+h8AXJC_dHWk|হৃদয়ের লেনাদেনা|Hridoyer Lenadena|52|0|262|D|00||1
+Z748r1LgNmQ|একুল ওকুল|Ekul Okul||4|338|D|10||1
+zt2zgo1v1VU|এই বুকেতে|Ei Bukete|54|4|297|D|00||1
+oJcfdIJ36xE|ডুবে ডুবে|Dube Dube||6|311|D|10||1
+Zd1XuAvWukQ|তুমি কত যে দূরে|Tumi Kato Je Dure|97|9|381|K|60||1
+5wOmqB5PAko|সেই রাতে রাত ছিল পূর্ণিমা|Sei Raate Raat Chhilo Purnima|94|9|255|K|60||1
+TkOnJtnV-Po|কতদিন দেখিনি তোমায়|Katodin Dekhini Tomay|93|9|213|K|60||1
+Wjj-mpWQ3V4|প্রিয়তম, কি লিখি তোমায়|Priyotamo Ki Likhi Tomay|96|9|234|K|60||1
+xNjjhT0UuE0|গুরুরে|Gurure|6|0|206|D|80||1
+n-dDOZDBHds||Haat Dhorechhi Hatchi Pothe|53|0|175|D|00||1
+8vDCQ1fO1Ns|পারওয়ারদিগার|Parwardigar|8|0|373|D|80||1
+SxiGJnetbSY|শ্রীকান্ত আচার্যর সেরা ৫০টি গান|50 Songs Of Srikanto Acharya|80|9|12793|K|80||1
+5EewqTj_C98||Manush-1|63||310|D|10||1
+F7S_9kNPBoE||Bhalobasha Eki Nesha|47||313|D|00||1
+i8UVSrcQvMY|||34||380|D|00||1
+IIswm5ms6FE||Selfie|49||286|D|00||1
+5XzSQxtd70Y|কাঁচের জানলা|Kancher Janla|71|0|259|D|10||1
+nuXFBa6ZSaU|ঘুম পাড়ানি বন্ধু|Ghum Parani Bondhu||0|309|D|10||1
+RPOrgwGde40|ভালোবাসো বলেই|Valobasho Bolei|50|1|378|D|00||1
+okjWEVarG1c|নুপুর ২|Nupur 2|36|0|330|D|00||1
+tNYs40KzY5I|তুইতো আমার সব|Tuito Amar Sob|69|1|275|D|10||1
+PPGFmsiI5w4|এক জীবন ২|Ek Jibon 2||4|319|D|10||1
+OgAeDSShyF4|প্রেমের পোকা|Premer Poka|54|5|215|D|00||1
+LrSOte02B5Y||Aalap|77|9|144|K|80|c|1
+bQkc9yHHF5k|তোলো ছিন্নবীণা|R.D.Burman|97|9|322|K|60||1
+jMcMDKX04xM|অলির কথা শুনে বকুল হাসে||92|9|190|K|60||1
+E58YBAUOKXE|ওপারে থাকবো আমি|Opare Thakbo Ami|94|9|227|K|60||1
+3ZKo575FzTc||Romance|96|9|2442|K|60||1
+PF2JHekIQD8|বৈশাখী ম্যাশআপ ২০২৩|Millon Mahmood|8|0|233|D|80||1
+2xDMy2s2MuQ||Sei Je Halud Pakhi|83|9|2862|K|00||1
+f2aqH6KYng0||Vande Mataram|80|9|509|K|80||1
+HGryfC_Ux7U||Ajo Aki|47||334|D|00||1
+WimtIPHDySU|কান্না|Kanna|71|0|346|D|10||1
+2BjYPFBh4Zc|ভাঙ্গা তরী ছেঁড়া পাল|Bhanga Tori Chera Pal||0|268|D|10||1
+gK7nKuzmlWU|প্রেমাতাল|Prematal|55|0|275|D|00||1
+1keDd4x9DAk|নামাজ হইলো না|Namaz Hoilona|9|0|355|D|80||1
+7achxB35mPc|আইলারে নয়া দামান|Ailare Noya Daman||3|219|D|10||1
+zKOF-qc2EOw|নাম্বার ওয়ান শাকিব খান|Number One Shakib Khan||4|9056|D|10|c|1
+jTlt7udTjXA|যদি আমি না থাকি|Jodi Ami Na Thaki||5|273|D|10||1
+KNVCJt4FkhU|মনে পড়ে রুবি রায়|Mone Pore Ruby Roy||9|216|K|60||1
+gYhv6BMwg9I|মুছে যাওয়া দিনগুলি|Muchhe Jaoa Dinguli|92|9|206|K|60|c|1
+YnvW9WTEdfw|নয়ন সরসী কেন ভরেছে জলে||94|9|223|K|60||1
+4QnPnh25mDg|শাওন রাতে যদি|Shaon Raate Jodi|93|9|286|K|60||1
+RIreqrD2pvo|কাহার মাঝে|Kahaar Maajhe|11|0|287|D|80||1
+JcbavZWNtYA|গীতি মিছিল|Geeti Michil|8|0|436|D|80||1
+HBBXV5y8PT8||Best of Indranil Sen|79|9|2246|K|80||1
+oGSjRk57Ksk||Bhebe Bhebe (Piano Version)|47||257|D|00||1
+o7p86MpJ58U|জানালার গ্লাস|Janalar Glass|34||296|D|00||1
+m3N_zUHlLxY||Priyo Jai Jai|49||257|D|00|n|1
+LOxUChIGqic||Morey Jak|67||256|D|10||1
+Q8eoeJaISYs|অতীত|Otit|71|0|256|D|10||1
+vJex2uKGt7w|বন্ধুরে তোর বুকের ভেতর|Bondhure Tor Buker Vitor||0|331|D|10||1
+2xzQPHMw2YQ|ঈর্ষা|Irsha|55|0|314|D|00||1
+ceZnk8pklFw|মা থাকে ঐ পারে|Maa Thake Oi Pare|13|0|353|D|80||1
+XPE4n9-GNuI||Akash Ke Proshno Koro|18|0|302|D|80||1
+kgDip8Fmfy8|না বলা কথা|Na Bola Kotha||4|303|D|10||1
+GxqAMS9KjVY|তোমার নামে|Tomar Naame|54|5|273|D|00||1
+-SGxozq6vqU|কোন দুঃখ নাইরে বন্ধু|Kono Dukkho Naire Bondhu||5|340|D|10||1
+feYZ47AmYL8|আছে গৌর নিতাই নদীয়াতে|Achhe Gour Nitai Nadiate|97|9|292|K|60||1
+rq83KNByIEU|আমায় প্রশ্ন করে নীল ধ্রুবতারা||92|9|206|K|60||1
+oPbE5UHDqJo|কিছু কথা ছিল চোখে|Kichhu Katha Chhilo Chokhe|94|9|338|K|60||1
+jiyvv8DW-tg||Ami Je Ke Tomar|96|9|341|K|60|c|1
+cA8fmhB-v1k||BIBIYA|45||196|D|00||1
+tdJVyKwUzyg||Lokkhishona (Unplugged Version)|47||265|D|00||1
+ffrehUCwJVw||SHYAM KALIA|34||292|D|00||1
+oa7DFnrkV5I|কার বুকেতে হাসো|Kar Bukete Haso|71|5|292|D|10||1
+1HTGhDZE4No|তোর লাগিরে|Tor Lagi Re||0|310|D|10||1
+iss_85SWLYA|প্রেম তুমি|Prem Tumi|55|4|351|D|00||1
+Wof0oWc6Ng8|আকাশ|Akash|36|0|303|D|00||1
+KSqOYWr3D-w|চাঁদের সাথে আমি দেবোনা|Chander Sathe Ami Debona|18|0|284|D|80|c|1
+XDqNYxQMKJ8|চোখটা থেকে মুখটা|Chokhta Theke Mukhta||4|306|D|10||1
+NMM7eyKyZ1M|আমার মনটারে|Amar Montare|54|0|257|D|00||1
+Vi-x-6vF1rI|বিধি তুমি বলে দাও|Bidhi Tumi Bole Dao||5|130|D|10||1
+5f47oSORx8Q||Konna Re||6|368|D|10||1
+ZHdhCYzMGuE||Achena Atithi||9|2039|K|60|c|1
+_ODEC90bLiU||Weekend Classics Radio Show|92|9|2870|K|60||1
+dH1J5-zi8is||Hridoy Khan feat Sami|47||357|D|00||1
+D3Yom39agt8||Agun lagaiya dilo koney|34||242|D|00||1
+mXwpEwqc4pg|মাটি হবোরে|Mati Hobore||0|320|D|10||1
+m4aOh6Or6dQ|ভালো আছি|Bhalo Achi|55|5|284|D|00||1
+ZsZ5aKVSQas||Amito Emoni|69|2|324|D|10||1
+IhnqEwFSJRg|বউ এনে দে|Bou Ene De||4|208|D|10||1
+ALFZmExv2GE|বন্ধ মনের দুয়ার দিয়েছি খুলে|Bandha Moner Duar Diyechhi|97|9|234|K|60||1
+GTVjdFUJJmY|আমার স্বপ্ন তুমি|Amar Swapna Tumi Ogo|94|9|254|K|60||1
+hSKgMrd1eLU|যে দেশে|Je Deshe||12|263|K|00|c|1
+WhHxquEqi94||March 29 Band|11|0|1818|D|80||1
+2DjxoneFIqA||Hridoy Khan feat. Doyeeta|47||271|D|00||1
+3hn_Phd261g||Tumi Nai|34||272|D|00||1
+ZvWN2_52vq8|ধোঁকা|Dhoka|71|6|402|D|10||1
+a1f8EHiA1_U|একটাই তুমি|Ektai Tumi|55|6|329|D|00||1
+m7JTkDgyeX4|তুমি আছো এতো কাছে তাই|Tumi Achho Eto Kachhe Tai|76|9|321|K|80||1
+f8r3FZDh3_0||Bisshas|36|0|312|D|00||1
+qBtvVY_znaY|দেয়ালে দেয়ালে|Deyale Deyale|69|4|298|D|10||1
+Xk6sNqD6uB4|তুমি নেই তাই|Tumi Nei Tai|10|0|267|D|80||1
+5LqX2I2HEUY|দুঃখ বলি|Dukkho Boli||4|326|D|10||1
+QRoBym646DE|খাঁচার ভিতর অচিন পাখি|OYSHEE||5|260|D|10|f|1
+7DJbgLNbRB8||Prithibi Sakkhi Rekhe|19|0|308|D|80||1
+Iraal5veEVo|ফেরারী মন|Pherari Mon|89|9|411|K|10|c|1
+dSLzQNXh8HE|কোন সে আলোর স্বপ্ন নিয়ে|Kon Se Alor Swapna Niye|97|9|217|K|60||1
+tfLPSTQPa8k|আশা ছিল ভালোবাসা ছিল||94|9|279|K|60||1
+0O2jq3xY-NA||Top 50 Modern Songs Of Lopamudra Mitra|81|9|12822|K|80||1
+HTd2fOm9s78|তুমি কে গো মোনালিসা|Tumi Ke Go Monalisha|28|0|251|D|80||1
+G--IMy5K6nM||Premer Baul|4|0|344|D|80|f|1
+Hmx8hR5jHsw|আসবার কালে আসলাম একা|Asbar Kale Aslam Eka|5|0|303|D|80||1
+cVJu3p08Rr0||BEHULA UNPLUGGED @ YAMAHA STUDIO|45||228|D|00||1
+V0HTD-230L0||Abegi Ay Mon|47||226|D|00||1
+c24l4RaEVFk||KHAIRIYAT|66||294|D|10||1
+HfW-LJ37H4M||Kare Dekhabo|34||292|D|00||1
+vuNGR9jJspE|ভীতর কান্দে|Vitor Kande||0|288|D|10||1
+qVGc-ATtO-k|মা|Maa|15|0|309|D|80||1
+4TcnVbA4lnk|আমি যাচ্ছি বাবা|Ami Jacchi Baba||1|302|D|10||1
+7PzcWYGPrT4|Maiya, মাইয়া|Aarshee Poribar|7|0|256|D|80||1
+oghhV9rFUg0||Rekho Tomar Kore||5|271|D|10||1
+Ildkwx8vnPI|মেঘ|Megh||6|315|D|10||1
+jWT1TdIb3Fs||Tumi Ashbey Bole|91|9|355|K|10|c|1
+HE_iYvv5mL8||Antaraley|94|9|271|K|60|c|1
+stCc_GGb-nM||Jagorane Jay Bibhabori|73|9|241|K|80|c|1
+XItB7zNtNQw||Hok Bodnam|47||289|D|00||1
+VtIACDkoZfY||Shahrukh Khan Mashup|66||246|D|10||1
+Uv6ypw-3JKQ||Shomudro Shontan|34||247|D|00||1
+hEFsnj-G_mo|কলঙ্কি|Kolonki||0|340|D|10||1
+Ae6SS1h7Pl8|তুমিময় লাগে|Tumimoy Lage|55|6|271|D|00||1
+667D4DqTLJI|কথা ছিল দেখা হবে|Kotha Chilo Dekha Hobe|36|0|218|D|00||1
+xWooVNFIE90|তুমি থাকো কতদূরে|Tumi Thako Kotodure|69|5|336|D|10||1
+Rp-lybN8TCA|যেখানে সীমান্ত তোমার|Jekhane Shimanto Tomar|15|0|355|D|80||1
+qtD0srekm_4|বান্দার হাতে|Bandar Haate|7|0|278|D|80||1
+RakXJhCWov0|জনম জনম তোমাকে|Jonom Jonom Tomake||4|342|D|10||1
+8bN5CEjMuIo|ঘুনপোকা|Ghunpoka||6|256|D|10||1
+D4OB6y0BTZo||Paal Chuteche|82|9|2628|K|00||1
+nG638NbfxkA|বাজে গো বীণা||93|9|216|K|60||1
+ovFesNx24Wc|রাত নামে দু'চোখে|RaatNaameyDuChokhe||12|321|K|00|c|1
+kGlTbL86fDo||Premer Shagor|47||274|D|00||1
+8iv9-NHJrgU||Brishti Pore|34||426|D|00||1
+vHLciOnXix0|সখি পিয়া|Sokhi Piya|49||220|D|00|f|1
+CSB8DohoFfA|Bebshar Poristhiti, ব্যবসার পরিস্থিতি|Aly Hasan||0|218|D|10||1
+Y92CMTgMB2Y|খোলা আকাশ|Khola Akash|36|0|257|D|00||1
+-O-vmLt9xxY||Ekhon Onek Raat|15|0|338|D|80||1
+xEKGX_8Okhg|মাইয়া|Maiya|7|0|253|D|80||1
+WWfUQsGlxko|চাচ্চু|Chachchu||4|8005|D|10|c|1
+51-JaB4V-po||Rabindranath Tagore|77|9|189|K|80|r|1
+EzDZgDDPmK4||Bojhaai Kora Gaaner Gaari|82|9|1920|K|00||1
+jfZ-gD_fRME|তোমাকে অভিবাদন প্রিয়তমা||73|9|275|K|80||1
+aGSnw4Orgrc||Ei Jogot Songsare Tumi|4|0|291|D|80||1
+ECh1rS2ipJw|দুঃখ বিলাস|Dukkho Bilash|37|0|402|D|00||1
+TWHLqVajlOk||GODHULIR OPARE @ DARAZ UNPLUGGED|45||235|D|00||1
+gi4qZwy6pcE||Official Audio|47||326|D|00||1
+HBfTzUE1TRI||Chokheri Joley|34||390|D|00||1
+-UDV1icWv8E|অন্য তুমি|ONNO TUMI|49||256|D|00||1
+c8RvZWF5syE|রঙ্গিলা রে|Rongila Re||0|271|D|10||1
+2IiNT26iNjs|নিশ্চুপ নিরবতা|Nischup Nirobota|55|0|264|D|00||1
+TMzV_xuQEmI|রসিক আমার|Roshik Amar|51|4|321|D|00||1
+bJ70HXEwkNQ||Sholo Koti Bangali|9|0|268|D|80||1
+yjA_oLOPg08|এতো ভালোবেসো না আমায়|Eto Bhalobesho Na Amay|22|0|285|D|80||1
+yYoiKkMX1_c|তুমি ছাড়া আমি|Tumi Chara Ami|20|0|339|D|80||1
+Rtg89FuUG2c||Bhalobaso Ar Nai Ba Baso|10|0|320|D|80||1
+X7Q39SehWpA|লাল শাড়ী পরিয়া কন্যা|Lal Shari Poriya Konna||5|267|D|10||1
+lhqbhk5tsXg||Bandhi Naire Ghor||6|297|D|10||1
+8LnsKGG8KQE||Banasree Sengupta||9|229|K|60||1
+60JmCYonhCM|ষোলো পেরিয়ে গেছি|Sholo Periye Gechhi||12|236|K|00|c|1
+Kui-sRDXnUg||Rabindra Sangeet|80|9|2012|K|80|r|1
+9731oZs-tB4||Sagarika|4|0|336|D|80||1
+0NKbQCgYA8c||Gari choley na|34||281|D|00||1
+hrbAQG1OoqY|মন মানে না|Mon Mane Na|51|4|307|D|00||1
+luwBP8wkhmE|তুমি বললে আকাশ হব|Tumi Bolle Akash Hobo|15|0|305|D|80||1
+92o3bnDY7Xc|চিরদিন তুমি যে আমার|Chirodin Tumi Je Amar|22|0|325|D|80||1
+AbF3df7cZ2E|তোমার নামে একি নেশা|Tomar Name Eki Nesha|10|0|306|D|80||1
+l2BooJEP8aM|মিথ্যা শিখালি|Mittha Shikhali||4|343|D|10||1
+AbANbq6D3J0||DIL DANCE MARE||5|225|D|10||1
+2prZz54mn3k|শোনো গো দখিন হাওয়া|Shono Go Dakhin Hawa||9|207|K|60||1
+7rvXdmIuzrw|একটু লজ্জা চোখে|Ektu Lojja Chokhe||12|297|K|00|c|1
+actqFI5I_l8|আমার তুই ছাড়া কে|Amar Tui Chara Ke|4|0|320|D|80||1
+2xrYGnQmyZA|প্রতীতি|Protiti|37|0|117|D|00||1
+I0EWxWZRTOU||Abaro|47||192|D|00||1
+8xDK7JRs7HI|বেদনা মধুর হয়ে যায়|Bedona Modhur Hoye Jay|66||246|D|10||1
+u7PamAuwJwE||Din Bari Jay|34||3007|D|00||1
+usTDm-ZYOBo|বাজার গরম|Bazar Gorom||0|297|D|10||1
+w-6mVudsnZ4|এতোটা ভালোবাসি|Etota Bhalobashi|51|4|384|D|00||1
+poVsIz3Q_pI|প্রিয়তমা মনে রেখো|Priyotama Mone Rekho|76|9|375|K|80||1
+J6ycXPgke9Q|শুভ্র তুষার|Shuvro Tushar|36|0|286|D|00||1
+7yWVuH0KGPk|রং পেন্সিল|Rong Pencil|69|6|271|D|10||1
+6iBlseVa66Q|তুমি রোজ বিকেলে|Tumi Roj Bikele|15|0|247|D|80||1
+LmWJz6RQUnc|মনে রেখ পৃথিবী|Mone Rekho Prithibi|20|0|297|D|80||1
+YttNX70xFDM|মনের দুঃখ|Moner Dukkho||6|410|D|10||1
+iLGmOh1mS6E||Shuno Sakhi|80|9|312|K|80|c|1
+Ar5wakDmzq4||Jodi Theme Jay|4|0|368|D|80||1
+2-HOiPv9LzA|বাক্স বন্দি|Baksho Bondi|37|0|417|D|00||1
+hArBLglfLGI|হীন|Hin|59||313|D|10||1
+IR5N5m0J-P0||Hridoy Khan feat. Liza|47||231|D|00||1
+GebB03LY_pA|মেঘেরও ডমরু|Meghero Domru|34||288|D|00|n|1
+ci1SqZc_N98|ঘর থাকেনা ঘরের ভেঙে গেলে খুঁটি|Amar Bondhur O Bondhu Ache||0|299|D|10||1
+Ira4o5AHLLI|ভালোবাসার পরশ|Valobashar Porosh|51|4|381|D|00||1
+0BmPOTarQc8|তুমি যদি বল|Tumi Jodi Bolo|15|0|279|D|80||1
+HqPZd8B_CkU|তুমি যেখানেই থাকো|Tumi Jekhanei Thako|20|0|305|D|80|c|1
+b117mD4NWcY|বস নাম্বার ওয়ান|Boss Number One||4|9465|D|10|c|1
+hHKbEbY9KBA||Uru Uru Mon Aar Duruduru Buk|77|9|345|K|80|c|1
+4oLpKd1XnSk|কী হতো মনের কথা জানালে|Ki Hoto Moner Kotha Janale||12|293|K|00|c|1
+fm65Wci2gAE||Ghumo Ghore Shuni Ami Kar Bani|80|9|386|K|80||1
+s4_JyhhHzYA|প্রেমের পৃথিবী|Premer Prithibi|4|0|340|D|80|c|1
+bCreP7iQpvA||Blues & Rod|39|0|303|D|00||1
+FG1zxD3pd5Y|বিপ্রতীপ|Biprotip|37|0|476|D|00||1
+XjOhUUKSHHg||Abahon|32||271|D|00||1
+4HMTH2e-iQQ||Onubhob|47||355|D|00||1
+w8oGYY58oOg|খুব সকালে|Khub Shokale|34||308|D|00||1
+nbuNSmJHeVo||Opekkha|49||288|D|00||1
+ieV3ySBsqbY|যাহার লাগি|Jahar Lagi|51|4|286|D|00||1
+ZwgDQfRUxf0|কিছুই নাকি|Kichui Naki|15|0|282|D|80||1
+zbLbdaU8j4A|ভাব কইরা তোর সনে|Bhab Koira Tor Shone||2|320|D|10||1
+sTYxVXUqASc|তুমি বন্ধু কৃষ্ণ হলে আমি হব রাধা|Tumi Bondhu Krishno Holey Ami Hobo Radha||3|230|D|10||1
+YeC8wT3kpm0|তাই তোমার খেয়াল|Tai Tomar Kheyal||4|302|D|10||1
+yCWZgbC6kwY||Anurager Chhowa|97|9|273|K|60||1
+wsVNVVQ6ZGo|স্মৃতির আয়না|Smritir Ayna|37|0|458|D|00||1
+4E93bDxjvjI||Pichutan|47||238|D|00||1
+ND_n9fBZgJM||Brishti Porey- Bappa Mazumder- Alive Experience, 23 |34||442|D|00||1
+KSctLlMhnak|জানেরে খোদা জানে|Jane Re Khoda Jane||0|315|D|10||1
+jS9Aod_ghWk|প্রথম প্রেমের আলো|Prothom Premer Alo|51|4|297|D|00||1
+4Qy6X4S_jLQ|তুমি এলেনা কেন এলেনা|Tumi Elena Keno Elena|76|9|319|K|80||1
+GtypV_tl7s8||Shukh Chara Dukh|15|0|263|D|80||1
+S9X2LHYgxaA|জিদ্দি বউ|Jiddi Bou||4|8845|D|10|c|1
+MTrRjEFzjaY||Sakhi Ki Puchhasi|77|9|286|K|80|c|1
+WlG4LV68Xms|ঝিনুক ঝিনুক মুক্তো আছে|JhinukJhinukMuktoAchhe|89|12|303|K|10|c|1
+-UVWgDPvZ78|সে যে বসে আছে|She Je Boshe Ache|39|0|234|D|00||1
+nNFvZgemG8w|অসমাপ্ত সান্তনা|Oshomapto Shantona|37|0|358|D|00||1
+znkwSQFtfiM||JOY BANGLA|45||316|D|00||1
+Wqm7Crovhi8|পবিত্র পাপ|Pobitro Pap|59||192|D|10||1
+wUya265eZjE||Bangladesh Tomari Jonno|47||322|D|00||1
+SMtAZkWe60g|না|Naa|66||278|D|10||1
+o4mLIpZWgZQ||Baazi- Dalchhut|34||318|D|00||1
+uVURNCUUsww||Bhool|49||266|D|00||1
+IMu7HFF2V00||Christmas with Danny at Chanda's Khaukswey|75||509|K|80||1
+62COBCy6mO8|ভবের বাড়ি|Bhober Bari||0|309|D|10||1
+eaecEYZdyYI|মন ছুঁয়ে দেখ|Mon Chuye Dekho|51|4|309|D|00||1
+--CTFbMJUPg|সাত পাকের জীবন|Saat Paker Jibon||4|319|D|10||1
+Al12T8I6ZqE|কলঙ্ক|Kolongko||6|417|D|10||1
+kIOsoEER34c|অতৃতীয়|Otrito|37|0|676|D|00||1
+Bw5zua8cf80||SHESH BIKEL UNPLUGGED @ YAMAHA STUDIO|45||285|D|00||1
+lqCVCYQSsxs|ভালোবাসার তানপুরা|Bhalobashar Tanpura|59||205|D|10||1
+Q3vt2KATys8||Ki Kore Bhulecho|47||256|D|00||1
+6gmW3dLF0nY||AAYAT|66||225|D|10||1
+DTLxTUn7XSw||Bijoyer Gaan|34||279|D|00||1
+HKrou2ENSe8|2441139 বেলা বোস|2441139 Bela Bose|75|9|321|K|80||1
+94o2IeenQ9g|বসন্ত হাওয়া|Boshonto Hawa||0|304|D|10||1
+hExKfW981d4|ওরে প্রিয়া|Ore Priya|51|4|328|D|00||1
+N5jdpMxT-CY|আর কতকাল আমি সইবো|Aar Katokal Ami Saibo|76|9|363|K|80||1
+1TdaNBeUAgQ|মন যেখানে হৃদয় সেখানে|Mon Jekhane Hridoy Shekhane||4|8242|D|10|c|1
+CKfhGvUPXkY|পথ চলা|Poth Chola|37|0|416|D|00||1
+aOJYulVhCWk||Kache Ashar Ei Golpe|45||211|D|00||1
+oOyr8GvhqnM||Juwari|47||265|D|00||1
+5ZJ3ntKSefI||Victory Day Special|66||398|D|10||1
+zkqyB0jkbT0||Keno Porlo Chokh|34||250|D|00||1
+e2smuEY2BOI|মেঘ মিলন|Meghomilon||0|263|D|10||1
+Tgr90xIRGDE||Ektara Bajaio Na|15|0|237|D|80||1
+hIZRaPWgpIY|পাগল পাগল মন|Pagol Pagol Mon||4|265|D|10||1
+KFBYCIEuCD8||JEET|89|12|417|K|10|c|1
+fsEjiJwK9cY||Shongshodhon|11|0|2497|D|80||1
+HZXFVzavBNw||Lo Maan Liya|66||178|D|10||1
+yUnysW40U_Q|তোমাকে|Tomakey|49||188|D|00||1
+SC2r6VW9vHo|মেরী আন||75|9|254|K|80||1
+FCVE05UP0Us|কুল ভেঙেছে|Kul Bhengeche||0|300|D|10||1
+-uAqVgcacfI|এক জবান|Ek Joban||4|9047|D|10|c|1
+R64pEcV2mTo|আলী মৌলা|Ali Maula|89|12|381|K|10|c|1
+OKi_IOti1a8||Alingon|47||244|D|00||1
+1FZ2b1V6jzo|ও মন রমজানের ঐ রোজার শেষে|O Mon Romjaner Oi Rojar Sheshe|66||282|D|10||1
+ISLo_mmLJVc||Ekta Chhaya|34||341|D|00||1
+G9jkirxTnu4||Uncensored|48||291|D|00||1
+PCblFTTa8mE|প্রিয় যাই যাই বলোনা|Priyo Jai Jai Bolona|49||232|D|00|n|1
+2U66cQpeWSo|মাফ কইরা দেন ভাই|Maaf Koira Den Bhai||0|138|D|10||1
+XYB37vZdXnk|বন্ধু রঙ্গিলা|Bondhu Rongila|15|0|296|D|80||1
+49jwmiO7A7g|লক্ষী সোনা|Lokkhi Shona||4|255|D|10||1
+38yrVIoBP24|আকাশেতে লক্ষ তারা|Akashete Lokkho Tara||5|132|D|10||1
+OjQ4wQ82qFg|ফাঁকি|Faki||6|228|D|10||1
+yn9Pnp1m650||Pagla Hawar Badol Dine|89|9|212|K|10||1
+ZtQZ_NK8bJc|হালকা হালকা|Halka Halka||12|264|K|00|c|1
+PsIEVW7STI4||Ashirbad|37|0|349|D|00||1
+2kIJ4RF7O-Y||Abujh Bhalobasha (EDM Version)|47||190|D|00||1
+qFAcne7ufys|করো ইবাদত|Koro Ibadot|66||265|D|10||1
+zefyJhdCV7U||Jochhnabihar-Bappa Mazumder- Alive Experience, 23 Se|34||386|D|00||1
+07k3NLMiHe4||Your Love|49||248|D|00||1
+kvTR-w-2kC0|আমার পরানে|Amar Porane||4|224|D|10||1
+webSOsQIGsU|দু'জনে|DuJone|86|12|180|K|00|c|1
+zbP4iIYVBvo|বঁধুয়া|Bodhua||12|279|K|00|c|1
+BvmlQjgZkvo|বেখেয়ালি স্টেশন রোডে|Bekheyali Station Road e|59||235|D|10||1
+MvI-zsWgwiU||Ochena|47||225|D|00||1
+-6eLOTY294I||Kon Kanoner Phool-Bappa Mazumder- Tagore|34||296|D|00|r|1
+tv5YdYwPVws||Top 10 Hits of Anjan Dutta|75|9|2721|K|80||1
+_w1VlBQ7yVM|সাত জনম|Saat Jonom||4|488|D|10||1
+BPONC0fG8oM||Tomar Premer Bondore||5|299|D|10||1
+DQJHIl2LhNo|ফেরারী মন|Babul Supriyo|89|9|418|K|10||1
+vH4epZEPZHk|তোমার ওই দু'টি চোখ|Tomar Oi Duti Chokh||12|257|K|00|c|1
+IvpQU-cFbFY||CHOLBE LORAI|45||166|D|00||1
+gRmB4wWtH18||Tumi Nai|47||295|D|00||1
+tiMUC28TyLs||JAAT GELO|34||327|D|00||1
+SB0hWQrFC_w|মাটির দেহ|Matir Deho||0|487|D|10||1
+YfNQCMQe9V0||Buk Vora Bhalobasha Rekhechi|76|0|358|K|80||1
+5URyxcWfMgQ|নীল নয়না|Nil Noyona||4|330|D|10||1
+OeSn-9rCT0M|আমি থাকবো না|Ami Thakbona||6|319|D|10||1
+AzoHd1l4xG8||EK SATHE EK POTHE|45||182|D|00||1
+DrxpyutG6zQ||Alto Chowa|47||261|D|00||1
+y_Wdv0nhG-4||Bappa Mazumder Ft. Tina Russell|34||284|D|00||1
+HsNQ9fhN1L4|হৃদয় আমার|Hridoy Amar|68|0|367|D|10||1
+q6mL-z17yzo|মন পাগল|Mon Pagol||0|318|D|10||1
+u39zTJGcqeg|টপ ৫০ কুমার সানু||76|9|13473|K|80||1
+M73hRSoCjkI|ভুল বোঝোনা|Vul Bujhona||4|313|D|10||1
+C2rGgyH8PyA|না থাকা জুড়ে|Na Thaka Jure||5|310|D|10||1
+onM9ihWF-YY|পান|Paan||6|331|D|10||1
+ik7RszrxsBU|সোনা দানা দামী গহনা|Sona Dana Dami Gohona||7|263|D|80|c|1
+VBvtMG5bhd0|রূপকথা সে|Rupkotha Shey|59||163|D|10||1
+dUgMlQWLD5E||Ay Hridoy|47||235|D|00||1
+WI9ajGngkfI|হার কেন মেনে নেবো|HAR KENO MENE NEBO|66||276|D|10||1
+0AvyZOumMNE||Bappa Mazumder n Friends|34||362|D|00||1
+sXOpaJA8kXs|নীলপরী|Nil Pori|49||243|D|00||1
+7nl0pH0gmcg|রঞ্জনা আমি আর আসবনা|Ranjana Ami Ar Ashbona|75|9|270|K|80||1
+CktbY6zJDhs||Kemon Kore Janina||0|257|D|10|c|1
+viTFl0nCDMw||Best of Kumar Sanu|76|9|4194|K|80||1
+seMuAA4uKhA|জানে জিগার|Jane Jigar||4|268|D|10||1
+-nAtkjusUQ8|আর কোনও কথা না বলে|AarKonoKothaNaaBole|88|12|282|K|10|c|1
+5hpPd0-sWqI|চুপচাপ সারাদিন|Chpchap Saradin|59||185|D|10||1
+6bXWsQFwC6I||Hridoy khan feat Happy|47||452|D|00||1
+oSCTtrlHvgM||Ek Muhurte|34||287|D|00||1
+LLLbehvFAJo|ভালবাসা ছেড়া ফুল|Valobasha Chera Ful||0|351|D|10||1
+0EkfRLBFtIc|প্রাণে মারিলা|Prane Marila||4|329|D|10||1
+4KfxpuaV6IM||Beche Thakar Jonne||6|378|D|10||1
+Xr5hRzHYYPk|গুঞ্জনে দোলে যে ভ্রমর|Kishore Kumar, Asha Bhosle|94|9|274|K|60||1
+PvGU6H81OQE||Bhalobasha Ki|47||196|D|00||1
+PWQViS1Cycg|তুমি কোন কাননের ফুল|Tumi Kon Kanoner phool|66||256|D|10|r|1
+zWaqPiCkTaM|নদীপথ|Nodipoth|34||261|D|00||1
+2X2TtjVEzcg|ভালোবাসে না|Bhalobashena||0|221|D|10||1
+YdKzGtLxkV4|স্বপ্ন আমার|Shopno Amar||4|423|D|10||1
+cLjELObKK7Q||PRIYO MA @ DARAZ UNPLUGGED|45||214|D|00||1
+VuC2y0QVKv0||Mone Thake Moner Manush (Reprise)|47||268|D|00||1
+Qxpwc7YXheo||Age Jodi Jantam|34||392|D|00||1
+3aisyELzt4s|মন ভুইলা|Mon Vuila|68|4|313|D|10||1
+CDn9m9TDSIo||Asamoy|75|9|2743|K|80||1
+kCXVNxEVVxs|একদিন পোড়াবে আমার অভাব|Ekdin Porabe Amar Ovab||0|311|D|10||1
+MPng9xODtYE|জমিদার|Jomidar||4|9261|D|10|c|1
+TuLgITMdwGA||Ami Jani|47||273|D|00||1
+WTUvNxkGTXQ||Tip Tip Brishti Covered|34||300|D|00||1
+zu3TsvR5BiA|জীবন গাড়ি|Jibon Gari||0|293|D|10||1
+n_lH_IbU_Zw|ওরা আমাকে ভালো হতে দিলনা|Ora Amake Valo Hote Dilona||4|9060|D|10|c|1
+gtiK1DVE9s4|খাইরুনলো তোর লম্বা মাথার কেশ|Khairun Lo||5|95|D|10||1
+ff-zvF6XGsc||Shono|47||285|D|00||1
+TDRyAXRZysY||Bhanga Gora|34||280|D|00||1
+6CTAesg7pZg||Tui Amar Mon|49|5|174|D|00||1
+zlHZvBUad40|বকুল ফুল বকুল ফুল|Bokul Ful Bokul Ful||3|299|D|10||1
+8cbB14-cIt8|এই হৃদয়ে|Ei Hridoye||4|238|D|10||1
+61_0eTXUFHQ|স্কুল জীবন|School Jibon||6|326|D|10||1
+Sw7wdaJektI|এই তো হেথায় কুঞ্জছায়ায়|Ruma Devi|94|9|210|K|60||1
+bVzWSyRt5as|কত রঙের মানুষ আছে|Koto Ronger Manush Ache|4|0|262|D|80||1
+537TSARBGNE||Mayabono Biharini|47||239|D|00||1
+ImNknmJNfSk||Koshter Journal- Bee Emmz Workstation-2018|34||261|D|00||1
+N2_n9tF9ZpA|দিল আমার|Dil Amar||0|323|D|10||1
+2A8RvoY0ZL4|দেখলে বাঁচি নইলে মরি|Dekhle Bachi Noile Mori||4|266|D|10||1
+0Fd8Y1NiiHw|পথের কাঁটা|Pother Kata||5|307|D|10||1
+TEDBeldcP9Q||Tomar Naame Likhe Dilam|4|0|340|D|80||1
+2lCYWrWh878||Ashes live at Radio Next 93.2 FM|59||6088|D|10||1
+HdL08XUgKTY||Obhiman|47||209|D|00||1
+zzIi-bYIpDU|প্রেমের মরা জ্বলে ডোবে না|Premer Mora Jole Dobe Na||0|205|D|10||1
+YYIKVUgDQz4|কুমার সানু|Weekend Classics Radio Show|76|9|5347|K|80||1
+hBET9tEqbh0||Shon Ekta Kotha Boli||4|268|D|10||1
+Lcfhh9bvnUk||Hridoyer Ayna||5|260|D|10||1
+HqaCEcpaEsE|লিখেছিআমার মনেরকবিতা|LikhechhiAmarMonerKobita||12|320|K|00|c|1
+eNYGY-Vn-_c||Bolcho Na Keno|47||494|D|00||1
+Kyn-llyEtDY|নিঃসঙ্গতা|Nishshongota|34||260|D|00||1
+d1zItGxekHc||Garden Garden|49|6|270|D|00||1
+Ymg3cOl2lgM|কথা কন ঠিক না বেঠিক, Sochi Shams|Kotha Kon Thik Na Bethik||0|137|D|10||1
+jOcg7QkO_o0|তোমার সুরে সুর বেঁধেছি||76|9|257|K|80||1
+TdY282SkTXs|সোনা পাখি ২|Sona Pakhi 2||4|368|D|10||1
+dfdJqemmtAc|দোতারা|Dotara||6|279|D|10||1
+Ov_SAJO2AYs|যেও না আমায় ছেড়ে|Jeo Naa Amay Chhere||12|300|K|00|c|1
+x85bSZZUgm4||Chakku Maira|4|0|274|D|80|c|1
+DEUXRNFV3-E||Antora Rahman|47||302|D|00||1
+FuKK4gkGq_M|Hoyto Kono Ekdin- বাপ্পা মজুমদার- হয়তো কোনো একদিন- 2025||34||196|D|00||1
+eruZOno9yn4|অনুশোচনা|Onushochona|68|0|327|D|10||1
+uGZ8KqXTL18|আর বউয়া হালা|Ar Bowa Hala||0|186|D|10||1
+F07oek8XETY|অবুঝ মন|Obujh Mon||4|346|D|10||1
+LoQKEkrGVRQ||Golpota Emoni||6|279|D|10||1
+xm0l1ph3xRs||Priyanka T||12|267|K|00|c|1
+K8Lmr3vrgWE|আসা যাওয়া|Asha Jaoa|4|0|301|D|80||1
+zd0EDGpU2No||Raater Train|34||256|D|00||1
+VKgiwUg0kjk|বাকি বাট্টা|Baki Batta||0|200|D|10||1
+dPrI2Mhp9b0|তুমি জানোনা নাকি বোঝোনা||76|9|284|K|80||1
+sP2dqDD5gco|জ্বালা|Jala||4|213|D|10||1
+KFjiSA8rDgE|আমি দিন গুনেছি|AmiDinGunechhi||12|342|K|00|c|1
+og8FpeQ6EgM||Keno|47||244|D|00||1
+Lp1_2CP77-E||Chaicho Jokhon- Bappa Mazumder|34||281|D|00||1
+k-ECe93cSDc||Ariyan|49|0|363|D|00||1
+csQSyA9Cz90|তোমার হাসিতে বঁধু||76|9|335|K|80||1
+n9EURJSmqkk|তোমার আমার ভালোবাসার|Vagge Nei Amar||3|303|D|10||1
+YOEeYZmSSpo|অতলে অতলে|OTOLE OTOLE||4|278|D|10||1
+U1l2M9A0jUo|বহুকাল|Bohukal||5|336|D|10||1
+13PSQ31fuaw||Khiladi||12|254|K|00|c|1
+_CGFk9HfYCA||Mon Deuley (Reprise)|47||206|D|00||1
+y3BCosKO28E|আমার একটা নদী ছিল|Amar Ekta Nodi Chilo|66||200|D|10||1
+BJWQitxUxa8||Elomelo Hoye Gelo- Bappa Mazumder- Bee Emmz Workstat|34||266|D|00||1
+rwU04MfnxIw|হিমেল হাওয়া|Himel Hawa|49|0|303|D|00||1
+_06rC6QMEVg|আসমানে যাইওনারে বন্ধু|Asmane Jaiona Re Bondhu||0|348|D|10||1
+HjLx0HC1K6o||Ashes live Tarabati at Radio Next|59||190|D|10||1
+5RpfDcBekIw|ভালোবাসি মা|Bhalobashi Maa|66||401|D|10||1
+3TpZTJ8sf0Y||Eki Shohore- Bappa Mazumder|34||303|D|00||1
+6d3SZ0TSIE8||Weekend Classics Radio Show|75|9|4996|K|80||1
+mYGwGazBChQ|মিনিস্টার|Minister||4|8865|D|10|c|1
+tYJWJqIMm6k||Ek Jamuna|32||289|D|00||1
+iXS9NWCdOD4||Bodle Gechi|47||295|D|00||1
+Rr4RSN7M82I||Shob Chup|34||249|D|00||1
+N78UN-E-Uo0|পাখি উড়াল দিছে রে|Pakhi Ural Diche Re||0|392|D|10||1
+h3j0nz8786w|জনম জনম|Jonom Jonom||4|338|D|10||1
+ntb-E86aL94|আমার কষ্টের জল|Amar Koshter Jol||6|297|D|10||1
+iFnx8CMEmPc|সাথী এত ভালোবাসা|Sathi Eto Bhalobasha||12|296|K|00|c|1
+Z4weGvtImT0||Hey Jibon|47||335|D|00||1
+39iqY1I90_Y|মন ভালো|Bappa Mazumder Ft. Kona|34||268|D|00||1
+jnzsFBuziVY|দেহ ডিঙ্গি|Deho Dingi||0|355|D|10||1
+6Wqun3po4M4|অল্প অল্প করে|Olpo Olpo Kore||4|276|D|10||1
+VwCjOilCtCs||Poramon||6|251|D|10||1
+k7Zv0ve24F8|সোনিয়ে তু জানিয়ে তু|Soniye Tu Janiye Tu||12|270|K|00|c|1
+DF4hOPKsESU||The Evolution of Imran Mahmudul|66||944|D|10||1
+01pa2rlxL6w||Dil Diya Jare||0|283|D|10||1
+SryOctkHNZo|একলা হলেই বুঝতে পারি|Ekla Holei Bujhte Pari||4|262|D|10||1
+03QJQzSNz3o||Mad I Am Mad||12|234|K|00|c|1
+XaaS18HrMAE||Ki Je Jatona|47||304|D|00||1
+Jh95Bg7rRDQ|ফিরে এসো||34||324|D|00||1
+mNp9tZXcRLg|যৌবন গেলে আর প্রেম হবে না|Joubon Gele Prem Hobena||0|271|D|10||1
+FmVzAlcf8UE|ভাইজান ঈদে এলো রে|Shakib Khan||12|221|K|00|c|1
+aPwgCPONThk||Hey Jibon (Piano Version)|47||296|D|00||1
+2gJbRNuZjMs|যদি হাতটা ধরো|Jodi Hatta Dhoro|66||222|D|10||1
+rL0M1450C-c||Legends of Rock|34||321|D|00||1
+3zrDvcT-hKE||Purono Guitar|75|9|294|K|80||1
+dqpk6Dqlj4A|যৌবন কালে সোয়ামী পাইলাম না|Joubonkale Shuyami Pailam Na||0|276|D|10||1
+4_Gci0JnQX8||Baul Sukumar||3|246|D|10|f|1
+iz3r7RcKdSE||Nirbhik Joddha|47||319|D|00||1
+AInjscBqfG0||Bioscope|34||311|D|00||1
+cV6sXtmMDdA|হোমিওপ্যাথির ডোজ|Homeopathir Dose||0|306|D|10||1
+NExyM2MWMcY||Ashes live 'Kemon Acho' on FEAst on WHEELS at kolaba|59||389|D|10||1
+dpb108bDCSM||She Je Kaar|47||281|D|00||1
+KNtwMNATAo8||Baji|34||353|D|00||1
+m2yUtl5EEik|তোমার উঁকিঝুঁকি|Tomar Ukijhuki||6|250|D|10||1
+1cewSFViVcM|খেলবো হোলি তোমার সাথে|Prosenjit,Rachna||12|324|K|00|c|1
+kj8BIEHrxZ8||The Silver Play Button from YouTube|47||121|D|00||1
+qcpcP9AkxV4||Je Kota Din|66||229|D|10||1
+l-kbwkhjqpc|পরান বান্ধিয়া|Poran Bandhia||0|429|D|10||1
+wuWS885hRXM|মন বানজারা|Mon Banjaara||12|293|K|00|c|1
+mSqcg4dMVW4||Mon Boleche|47||223|D|00||1
+oqpQ1Xjz37U||Bangladesh (Joan Baez ), an Instrumental covered|34||268|D|00||1
+cGmLeHkkxXs|পিরিতের রাধা|Piriter Radha||0|272|D|10||1
+Ez86R-Mg9nw|মাগো তুমি একবার|Maa Go Tumi Ekbar||12|286|K|00|c|1
+vQ1GMhBV6_o||Osthir Meye|47||244|D|00||1
+9vnWsCsOFbk||Mon Boshena Porar Table E||6|362|D|10||1
+-AmkBF2yHQY||Hridoy Khan feat Raisa|47||312|D|00||1
+OTG4SzbYaBI||Amar Sathe Chol- Bappa Mazumder ft Fuad|34||286|D|00||1
+7B0o9ySJowc||Rongin Shopno||0|278|D|10||1
+nz0pByomNyM|সাত পাকে বাঁধা|Saat Pake Bandha||12|281|K|00|c|1
+2yx2tsMpy2o||Ashes Live Tamak Pata at Bheramara, Kushtia|59||143|D|10||1
+dNGRqT91QEc||Pichutan (in Concert)|47||232|D|00||1
+J-OJ7PG7E5w||Chaicho Jokhon|34||280|D|00||1
+bGCyKRKrQRk|ল্যায়লা|LayLa||6|199|D|10||1
+tgYfyvplw5Y|বলো না গো|Bolo Naa Go||12|303|K|00|c|1
+iKIO2y2Syq4||Ashes Band Live at Dhaka University TSC Auditorium|59||285|D|10||1
+xJNON4k44yQ||Hridoy khan feat Oishy|47||331|D|00||1
+3LWMC2qBzQ4|মন দাবাড়ু|MON DABARU|34||269|D|00||1
+OnHEX_ELx8I|আমি যদি মরে যাই|||0|285|D|10||1
+jU1N6Utd6aw||Chole Aay||6|251|D|10||1
+WEA2lhRWudM||Hridoy khan feat Farabee|47||244|D|00||1
+fjhArzDe1BM|দোলা দে|Dola De|48|0|286|D|00||1
+cSPbjsfxhVM|এই যে শুনি মিহি সুরে|||0|278|D|10||1
+uF7DMT87SXo|পাগলী তোরে|Pagli Tore||12|249|K|00|c|1
+1BauycH6_Kg||Hridoy khan feat Sami & Alvee|47||251|D|00||1
+QAbwijbyJn4||Ekhaney Keu Nei- Bonolota Sen- Bappa Mazumder- Masud|34||363|D|00||1
+6s_78N-iNsg|রাষ্ট্র ভাষা বাংলা চাই|Saju||0|265|D|10||1
+Ezk7FT5vmWE||Remembering Zubeen Garg||12|6045|K|00|c|1
+FTKv-WHK9Xw||Shono Ai Kotha|47||245|D|00||1
+wA7e5uekluc||Gari Chole Na- Dalchhut Live From Practice Pad|34||403|D|00||1
+jeGvJ3okSb4||Golpo Chilo||0|333|D|10||1
+tCH2T4k5bbI|তুই আমার লায়লা|Tui Amar Laila||12|233|K|00|c|1
+my1NbFu3LGg|বাংলাদেশ||66||362|D|10||1
+6V4PzTTDiUY||Amar A Duti Chokh|34||431|D|00||1
+2e2W0HxddXw||Love on guitar and vocal only|47||152|D|00||1
+d1Egbh7GuLU|বৃষ্টি পড়ে|Bristy Pore|34||617|D|00||1
+XPcegVQyooc|ঝড়ো বাদল|Jhoro Badol|26|0|392|D|80||1
+wsENMyoabFw|অমীমাংসিত|||0|239|D|10||1
+fcdL7CK0UFg|তোর প্রেমের বৃষ্টিতে|TorPremerBrishtite||12|222|K|00|c|1
+Lm2BkdbIqVE||Shine On You Crazy Diamond|34||642|D|00||1
+piL39N9hJWM|আবার এলো যে সন্ধ্যা|Abar Elo Je Sondha||0|407|D|10|c|1
+z9YIxPJcPFU||Story of Mone Thake Moner Manush|47||488|D|00||1
+3MD0-H1pENA|যদি কখনো|Jodi Kokhono|34||256|D|00||1
+APdSMUqIrCs|প্রেম কখন মধুর|Prem Kokhono Modhur|16|0|342|D|80||1
+MforDq1Sx-U|দিল দরদিয়া|Dil Daradiya||12|217|K|00|c|1
+HnscJbHEbJc||Apurba|47|0|380|D|00||1
+5v-zTSVkK94||Ke Je Amar Moner Manush 2022-Bappa Mazumder-Bee Emmz|34||299|D|00||1
+Ft8rsY401wk|এখন আমি|EKHON AMI||0|296|D|10||1
+uiw_jhPgJ3c|দু'চোখে তোমায় দেখি|Du Chokhe Tomay Dekhi||12|277|K|00|c|1
+BCcrIaJyFdI||Sunglass|34||377|D|00||1
+eNvTKj4FSV8|ওঠ ছুঁড়ি তোর বিয়ে হবে|OthChhuriTorBiyeHobe||12|290|K|00|c|1
+UzDB4z8YPHk|চোখের ভেতর স্বপ্ন|Chokher Bhetor Shopno|34||331|D|00||1
+pt_P9pELg80|যদি না হই বেসামাল|Jodi Naa Hoi Beshamal||12|279|K|00|c|1
+oyEaXfJuktI||Aayna Chiruni 2022-Bappa Mazumder-Bee Emmz Workstati|34||251|D|00||1
+EHh5PN11sZM||Kheltasi||0|205|D|10||1
+xJI_sfuTk3A|ন্যাকা ন্যাকা|Nyaka Nyaka||12|294|K|00|c|1
+UITXXlOnpi0|তুমি এলে|Tumi Ele|47|0|381|D|00||1
+1w1HhjGY8nk||Kokhono Ichchhe Hoy- Dalchhut Live From Practice Pad|34||297|D|00||1
+K6hxSabSAT8|সত্যি বলছি|Shotti Bolchi||0|294|D|10||1
+AAsaotJZtY0|ও বন্ধু আমার|O Bondhu Amar||12|286|K|00|c|1
+aeadWmIuejs||Joler Dame|34||333|D|00||1
+s4BozwxNm6Q|মাটির পিঞ্জিরায়|Matir Pinjiray||0|346|D|10||1
+oeE4i50PJxg|না না চলে যেওনা|Na Na Chole Jeona|16|0|295|D|80||1
+qif3mGNCwKQ||Nilima||3|303|D|10||1
+E4OuNzvxdlk||Pori (unplugged)|34||353|D|00||1
+uHgDrFem0p8||Tor Golpe||0|275|D|10||1
+sO9HkmFyFDU|টপ ৫০ অঞ্জন দত্ত|||9|14040|K|60||1
+irTGLqHNP7U|তোমার ছোঁয়ায় এতো আগুন আছে|TomarChhowayEtoAgunAchhe||12|300|K|00|c|1
+dyt0Nv3xpl8|জনম জনম|Jonom Jonom|66|0|338|D|10||1
+r5st1frAdbw||Aaj Brishtimukhor Din|34||226|D|00||1
+hKQlMXLejPY|হৃদয় আমার|Hridoy Amar|66|0|368|D|10||1
+oV-JFjg73M8||Aadharey Jochna Hoye|34||318|D|00||1
+GKWa84Xsx9A||Kothao Keu Nei 2022-Bappa Mazumder- Rewind Vol 01- B|34||305|D|00||1
+x4dgIB1nf9U|এই সুনসান কালো রাতিরে|Ei Sunsan Kalo Raatire||12|282|K|00|c|1
+KmGZiptjwkU|পারিনি ভুলতে তোকে|Parini Bhulte Tokey|66|1|327|D|10||1
+VPQ6PfCNrX0||Ghum Ashe Na|34||391|D|00||1
+-uINOhvyeSY|সবাই চলে যাবে|Sobai Chole Jabe|66|1|378|D|10||1
+M22ADSp44dI||Bappa Mazumder Mashup|34||214|D|00||1
+19EPi_I0GGg|বলনা একবার|Bolona Ekbar|66|1|281|D|10||1
+BjjYA2pwtzs||Boka Ghuri|34||255|D|00||1
+DT8xOLhgrpM|তিক্ত সত্য|Tikto Shotto||0|216|D|10||1
+3PPCgFKGoM8||Rupankar Bagchi||9|293|K|60||1
+EGWq15Pdk8Q|সোনালী রোদ্দুরে|Sonali Roddure||12|308|K|00|c|1
+EjAEpTr3bL4|তীর হারা এই ঢেউয়ের সাগর|Teer Hara Ei Dheuer Shagor|34|0|297|D|00||1
+Ocn7fn9XVp4|সূর্যস্নানে চল|Shurjo Snane Chol|34|0|284|D|00||1
+2YCMogTmXss|এমন হয়নি আগে|Emon Hoyni Aage||0|330|D|10||1
+jVyNyXdhjlo|ও বাবু ও সোনা|O Babu O Shona||3|162|D|10||1
+wFBFISJ_M-o||Dev Birthday Special||12|274|K|00|c|1
+jfFnY3xXx8c||Shobdahoron||0|366|D|10||1
+n4T7fboNNPo||Akaarane||9|1815|K|60|r|1
+uUoS_crkr8s||Tao Keno Dekhcho Na|34|0|257|D|00||1
+2SsglpexdZM|সে প্রথম প্রেম আমার নীলাঞ্জনা|Se Pratham Prem Amar|74|9|357|K|80||1
+XJCMSVRej8g|নীল রঙ ছিল ভীষণ প্রিয়|Neel Rang Chhilo Bhishan Priyo|85|9|393|K|00||1
+ytOTD9g_56Y|সঙ্কোচের বিহ্বলতা|Sonkocher Bihoblota||0|225|D|10|r|1
+Tx_Nv4-XZDQ|আমি নায়ক হবো|Ami Nayok Hobo||12|302|K|00|c|1
+FM9ETjrtRjk||Adib|32||230|D|00||1
+v5gO7GJfnbQ||Tania||9|276|K|60|c|1
+tV4qmHngIAQ|রাখবে মনে এই পৃথিবী|Rakhbe Mone Ei Prithibi||12|300|K|00|c|1
+paeKdLAdpqY|বৃদ্ধাশ্রম|Briddhashram|74|9|284|K|80||1
+ylJe5n01LNY||NeelRang Chilo Bhishon Priyo|85|9|1834|K|00||1
+D6cn-Kki_C0|কথা দে আমায়|Kotha De Amay||3|243|D|10||1
+aPw1M_Ehg94|কেউ না জানুক|Keu Na Januk|66|4|426|D|10||1
+7gbfDlIs3hg|তুমি আসবে বলে|Tumi Ashbe Bole|74|9|292|K|80||1
+3FycGT4hGV4||Bhalobashar Padabali||9|369|K|60||1
+MnrARy0HQKM|জয় শিব শম্ভু|Jai Shiva Shambhu||12|305|K|00|c|1
+qC5l7aV9sRI|তুমি ছাড়া|Tumi Chara|66|4|383|D|10||1
+sx_hwiQWWac||Ganjar Chirol Chirol Pat||9|248|K|60||1
+OB_nNRmH5y0|চুপি চুপি|Chupi Chupi|66|4|285|D|10||1
+CK7npq74Fgc|না বলা কথা ২|Na Bola Kotha 2|66|4|378|D|10||1
+aYczIdiB_nk||Ghare Pherar Gaan||9|210|K|60|c|1
+L5Tn-zL0xa8|আনমনা|Anmona|66|4|312|D|10|c|1
+owqlT2LOg-c||Majhi re||9|220|K|60|c|1
+dgn3-eYNuk4|মানে না মন|Manena Mon|66|4|263|D|10||1
+U_6UaFNgUIE|মন শুধু তুই তুই করে|Mon Shudu Tui Tui Kore||0|244|D|10||1
+GrTTQZDU_Cs||Sujan Majhi Re||9|105|K|60|c|1
+EfHnz8xaTls||Naktala Udayan Sangha|74|9|320|K|80||1
+_zemWvv1Klk|সহজলভ্য নই|Shohojlovvo Noy||0|226|D|10||1
+7sgyKvIxzOE|স্বপ্ন মাঝে|SHOPNO MAJHE|66|4|349|D|10||1
+HnMYzw41Rl4||Boishakhi||0|291|D|10||1
+YmdxYvLgsGg|ডুব|Doob|32|0|317|D|00|c|1
+-cxdPjAaV1I||Sokhi Valobasha Kare Koy|66|4|323|D|10||1
+cTzUDDPejhI||Jibito Bibahito|74|9|324|K|80||1
+foZsOMioRuc|আজ শোনাবো গান|Aj Shonabo Gaan||0|255|D|10||1
+J-lnCsmY14s|আরাধনা|Aradhona|66|4|339|D|10||1
+PM5NBgfprFI|শ্রাবণ|Shrabon||0|311|D|10||1
+5WTZ9_joOHk|হাওয়ায় হাওয়ায় দোলনা দোলে|Hawai Hawai Dolna Dole|32|0|299|D|00||1
+dU2X3p0tXaM||Valobeshe Mon Ki Pelo|66|4|297|D|10||1
+DO5YFtfVSD0|অন্তহীন|Antohin|32|0|313|D|00||1
+2zwD2T3gBqQ|নিশি রাতে চাঁদের আলো|Nishi Raate Chander Alo|66|4|322|D|10||1
+ypRdc7zAiHQ|লাগে কলিজায়|Lage Kolijay||0|407|D|10||1
+t-opnrd6zbY|কলিজার আধখান -Khaled Munna|Kolijar Adhkhan||3|241|D|10||1
+bfpHRZkYTIw|আবদার|Abdar|66|4|307|D|10||1
+DiuSnEabZXM|অবাক প্রেম|Obak Prem|66|4|397|D|10||1
+gJW7MQVCeKk|হৃদয়ের সীমানা|Hridoyer Shimana|66|4|310|D|10||1
+8DLg6Q3mhrU|তুমি|TUMI|66|4|3375|D|10||1
+su0DVetonRU|তুমি ছাড়া একদিন|Tumi Chara Ekdin|33|0|271|D|00|c|1
+Aec0mAf3hew||Anirban|74|9|317|K|80||1
+cOQeCn-c1FM|ঠিক বেঠিক|Thik Bethik|66|4|360|D|10||1
+e-wTFB_M6k4|এই সুন্দর স্বর্ণালী সন্ধ্যায়|Geeta Dutt||9|225|K|60||1
+CpU6UN8Pl78||Nachiketa Ambition Modern|74|9|315|K|80||1
+OAIRt_pNSs0|গাউসুল আজম বাবা|Gausul Azam Baba||0|257|D|10||1
+3yJxsGN9GnE|একশটি চিঠি|Band Somoy||0|311|D|10||1
+UvqxVsWr7HY||Bhule Jete Shikhini|66|5|360|D|10||1
+O2POPmYnjrA|তবুও হয়নি বলা|Tobuo Hoyni Bola||0|322|D|10||1
+y6vSjikDgkA||Aaj Ei Dintake||9|4731|K|60||1
+GLiZ1dTDJUM||Emon Ekta Tumi Chai|66|5|341|D|10||1
+WqpvDbvyUgs|অন্তবিহীন পথ চলাই জীবন||74|9|325|K|80||1
+-1uHqgJPjwc|ভাবতে ঘেন্না লাগে|Vabte Ghenna Lage|66|5|390|D|10||1
+9KgtmMLRtAY|ও প্রাণের রাজা|O Praner Raja||0|243|D|10|c|1
+X06Q8bnb99g|আসমানের ও চাঁন|Asmaner O Chan||0|302|D|10||1
+Ck2ikXfSc9U|গোলপাতারই ঘর|Golpatari Ghor||0|289|D|10||1
+sRPlYQGVD6k||Ke Koto Dure|66|5|330|D|10||1
+4aNzf48kN-I|এই মনে সবখানে|Ei Mone Sob Khane||0|240|D|10||1
+Ed5KE55sybs|মুছে দেবো কান্না তোমার|Muche Debo Kanna Tomar|33|1|375|D|00||1
+10ZBC-jAuqc||School Khuilache||0|275|D|10||1
+PFEvU9Fo0ns|নয়াবাড়ি|Noyabari||3|313|D|10||1
+hyEgYIVGxgA|চলো করি প্রেম|Cholo Kori Prem|66|5|220|D|10||1
+WSlsi4aNeWA|নরকবাসী|Norokbashi||0|280|D|10||1
+uziXTr-3EHg|কেন এতো চাই তোকে|Keno Eto Chai Toke|66|5|237|D|10||1
+HAYYuMCnQPs|আল্লাহ মেহেরবান|Allah Meherban|66|5|230|D|10||1
+-GP6-A6-QuE|এমন দিনে|Emon Dine||0|281|D|10||1
+94CPutoobQo|মায়ার টানে|Mayar Tane|66|5|296|D|10||1
+y3MVFH_7LeI|মনের ক্যানভাসে|Moner Canvas-e||0|245|D|10||1
+ZB8DY--eRlI|নীল নয়না|Nil Noyona||0|271|D|10||1
+UVJyV7Dv5ns||Kotha Dao Tumi|66|5|289|D|10||1
+u2UHKKiqqOA||Tomar Pichu Charbo Na|66|6|300|D|10||1
+SdjLr0yCPac|জি-সিরিজ 2022 সালের সেরা ১০টি গান|G Series Top 10 Songs Off The Year 2022||0|305|D|10||1
+MplYhE0aOUc|ইশ্|Issh|66|6|280|D|10||1
+JLPycD1bRv4|পৃথিবীর আকাশে|Prithibir Akashe||0|322|D|10||1
+Nu0Uq6ukGS4|মন মানে নারে|Mon Mane Na Re||0|272|D|10||1
+MbvezosJddI|মেঘের খামে|Megher Khame|66|6|428|D|10||1
+HtIG5Z5Ln_A||Prince Mahmud ft Palash||0|323|D|10||1
+AzEYUHWCHGs|ধীরে ধীরে|Dhire Dhire|32|0|222|D|00||1
+-Zn90fGE84k||Megher Danay|66|6|255|D|10||1
+zHNeH6bmZcU|যে ছিল আড়ালে|Je Chilo Arale|32|0|214|D|00||1
+hFha4DxU6Iw|আদরে আদরে|Adore Adore|33|4|256|D|00||1
+d6_yi6D9Rmg|প্রেমের নদী|Premer Nodi|33|4|351|D|00||1
+Zf9bZKLRCmc|আল্লাহ্ আমার প্রভু|Allah Amar Probhu||0|244|D|10||1
+q57L0lNJcoA|কেঁদে কেঁদে মন|Kede Kede Mon|33|5|298|D|00||1
+jPCSDPUchpE||Amar Icche Tomar Hok|66|6|191|D|10||1
+6gTq4FPyyw0|মা|Maa|33|5|318|D|00||1
+DIB4WnydB2Q||Bukta Kore Chin Chin||0|293|D|10||1
+3IsHqYkRXh4|কতোদিন দেখি না তোমায়|Kotodin Dekhina Tomay|66|3|307|D|10||1
+qeyU4h7Bdog||Foo|33|6|334|D|00||1
+tyH9aHDn8RU||AGUN|33|6|258|D|00||1
+nLzV5l0Enww||Agun Pani|33|6|346|D|00||1
+TGhkgnCEnGU||Ekla Pakhi|33|6|345|D|00||1
+ovxxLLPVDic||Tomake Jeno Vule Jai|33|6|311|D|00||1
+u8v6OCpzrPY||Tomar Moto Emon Manush||0|213|D|10||1
+Hxzq9N0YIU8|বিমূর্ত এই রাত্রি আমার|Bimurto Ei Ratri Amar||0|342|D|10||1
+GzvN6chO68w|চল পালাই|Chol Palai|33|6|295|D|00||1
+N-9Zu_Dth9g|কালসাপ|Kalshap||0|343|D|10||1
+MbzrxQ2fNy4|দেবদাস|Devdas|33|6|265|D|00||1
+eGeLCxS452w||Ajke Tomay||0|299|D|10||1
+xPs2SKRWvwM|তোমার চোখের মায়ায় পইরা|Tomar Chokher Mayay Poira||0|241|D|10||1
+DUEAfs1B_iM|বিচার দিব কাহারে|Bichar Dibo Kahare||0|376|D|10||1
+IXqDGDTxx_I|চোখের জলে|Chokher Jole||0|325|D|10||1
+hf-53tD-3qU||Rabindra Sangeet||0|268|D|10|r|1
+IoH0ZjmIV6w|তুমি হলে রাজকুমারী|Tumi Hole Rajkumari||0|344|D|10||1
+UbJEUyq5wYw||Kalnagini||0|323|D|10||1
+F5H0jxCix9M|কোথায় পাব তারে|Kothay Pabo Tarey||0|460|D|10||1
+-43M9aLMBW8|লাল মাটির জমিন|Lal Matir Jomin||0|353|D|10||1
+bFiYhQNqlbw||Rock With Rabindranath||0|3057|D|10|r|1
+hJvQ0dC9G40||Nirikh Bandore||0|305|D|10||1
+Qs_Q2biOFnk|শেষ দেখা|Sesh Dekha||0|282|D|10||1
+HpNjfTkHThQ|আমার মাঝে নেই তো আমি|Amar Majhe Nei To Ami||0|309|D|10||1
+Wr2oi906LbU||Tumi Acho Bole||0|330|D|10||1
+T6YYZ26IX2U|আমার ছাড়া তুমি|Amar Chara Tumi||0|305|D|10||1
+b0bnf5nE2nY|সবাই জানে|Shobai Jane||0|256|D|10||1`;
