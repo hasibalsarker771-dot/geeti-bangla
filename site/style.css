@@ -197,3 +197,4 @@ main:not(:only-child) .stage{margin:0}#layout:not(.solo) .stage{margin:0}
 a.door{text-decoration:none;color:inherit}.door small{color:var(--soft);font-size:.82rem}.play{grid-template-columns:repeat(auto-fill,minmax(134px,1fr))}.play .door{border-radius:70px 70px 6px 6px}.play .door:hover{background:color-mix(in srgb,var(--mari) 34%,var(--paper))}
 .reader p{cursor:pointer}.wordpop{position:absolute;z-index:8;width:220px;background:var(--ink);color:var(--paper);padding:12px 16px 14px;border-top:4px solid var(--mari)}.wordpop b{display:block;font:400 1.6rem/1.4 var(--serif)}.wordpop small{color:inherit;opacity:.8}.wordpop span{font-size:.9rem}.wordpop .btn{margin:8px 0 0;padding:5px 14px}.pick2{display:inline-flex;flex-wrap:wrap;gap:8px}
 .pic svg{display:block;width:100%;height:100%;overflow:visible}.pic{width:60px;height:60px}.big>svg:not(.art){width:110px;height:110px;display:block;margin:auto}
+.wordpop i{font-style:normal;font-size:1.1rem;opacity:.75}
