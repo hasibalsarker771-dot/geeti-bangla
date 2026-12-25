@@ -22,7 +22,17 @@ def cer(t,a):
 torch.set_num_threads(os.cpu_count());m=OmniVoice.from_pretrained('k2-fsa/OmniVoice',device_map='cpu',dtype=torch.float32)
 REFL='ষোলোই ডিসেম্বরে সারা দেশ বিজয়োল্লাসে মেতেছিল, অথচ তখনও রাজশাহী শহর হানাদারদের দখলে। অর্থাৎ বিজয়ের পতাকা উড়তে রাজশাহীর মানুষকে অপেক্ষা করতে হয়েছিল।'
 P={v:m.create_voice_clone_prompt(ref_audio=f'tools/speech/ref/{v}.wav',ref_text=REFL if v=='l' else REF) for v in VS}
-jobs=[(v,i) for i in range(len(L)) for v in VS][SH::N];out={};end=time.time()+130*60
+def have(v):
+    o=set()
+    for c in range(0,len(L),60):
+        try:
+            t=open(f'site/voice/{v}-{c//60}.js').read();a=json.loads(t[t.index('=')+1:t.rindex(';')])
+        except Exception:continue
+        for j,x in enumerate(a):
+            if x:o.add(c+j)
+    return o
+H={v:have(v) for v in VS};print({v:len(H[v]) for v in VS},flush=True)
+jobs=[(v,i) for i in range(len(L)) for v in VS if i not in H[v]][SH::N];out={};end=time.time()+130*60
 for n,(v,i) in enumerate(jobs):
     t=L[i];say=NAME.get(t,t);say=say if re.search('[।?!]$',say) else say+'।';best=None
     for a in range(4):
