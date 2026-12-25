@@ -3,7 +3,9 @@ import json,base64,os,glob,sys
 L=json.load(open('tools/speech/lines.json'));D='site/voice';os.makedirs(D,exist_ok=True);S={}
 for f in glob.glob('clips/score-*.json'):S.update(json.load(open(f)))
 miss=[]
-for v in'wm':
+import glob as _g
+VS=sorted({f.split('/')[-1][6] for f in _g.glob('clips/score-*.json')} or {'w','m'})
+for v in VS:
     for c in range(0,len(L),60):
         l=[]
         for i in range(c,min(c+60,len(L))):
