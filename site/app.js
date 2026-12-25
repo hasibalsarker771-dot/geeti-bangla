@@ -21,7 +21,7 @@ const h=(tag,attrs={},...kids)=>{const e=document.createElement(tag);for(const[k
 const span=(c,t)=>{const a=window.ART?.[t],e=h('span',{class:c},a?'':t);if(a)e.innerHTML=`<svg class="art" viewBox="0 0 32 32" aria-hidden="true">${a}</svg>`;return e},ico=n=>{const e=h('span',{class:'ico'});e.innerHTML=`<svg viewBox="0 0 24 24" aria-hidden="true">${window.ICO[n]}</svg>`;return e}, small=t=>h('small',{},t);
 const card=(audio,...kids)=>h('button',{class:'card',onclick:e=>say(audio,e.currentTarget)},...kids);
 const grid=items=>h('div',{class:'grid'},...items);
-const title=(t,p)=>{if(typeof ui!=='undefined'&&ui==='bn'){const m=/\(([^)]*[\u0980-\u09ff][^)]*)\)$/.exec(t);if(m)t=m[1]}main.append(h('h1',{},t),h('p',{},p))};
+const title=(t,p)=>{if(typeof ui!=='undefined'&&ui==='bn'){const m=/\(([^)]*[\u0980-\u09ff][^)]*)\)$/.exec(t);if(m)t=m[1]}const w=$('#world .wt'),to=w&&document.body.dataset.page!=='home'?w:main;if(to===w)w.replaceChildren();to.append(h('h1',{},t),h('p',{},p))};
 const h2=t=>main.append(h('h2',{},t));
 const btn=(t,fn,c='')=>h('button',{class:'btn '+c,onclick:fn},t);
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -161,14 +161,14 @@ function home(){title('Learn Bengali, from অ to conversation','Choose a unit. 
   main.append(h('p',{},`${heard.size} of ${Object.keys(AUDIO).length} sounds heard · Best quiz: ${store.get('best',0)}/10`));
   for(const[tab,[name,subs]]of Object.entries(TABS)){if(tab==='voice')continue;h2(name);main.append(grid(subs.map(s=>h('a',{class:'card',href:`#${tab}-${s.id}`},h('b',{},s.name),s.items.length?meter(s.items):small('Open')))))}}
 function route(){let[t,s]=location.hash.slice(1).split('-');if(!TABS[t])t='home';queue++;player.pause();window.speechSynthesis?.cancel();
-  const cur_=k=>k===t?{'aria-current':'page'}:{};$('#nav').replaceChildren(...Object.entries(TABS).filter(([k])=>!['uploads','voice','me','card','report'].includes(k)).map(([k,v])=>h('a',{href:'#'+k,...cur_(k)},v[0])));
+  const cur_=k=>k===t?{'aria-current':'page'}:{};$('#nav').replaceChildren(...Object.entries(TABS).filter(([k])=>!['uploads','voice','me','card','report','find'].includes(k)).map(([k,v])=>h('a',{href:'#'+k,...cur_(k)},v[0])));
   $('#dock').replaceChildren(...[['home','house','Home'],['learn','book-open'],['practice','pencil-line'],['library','library'],['me','user-round','Profile']].map(([k,i,n])=>h('a',{href:'#'+k,...cur_(k)},ico(i),n||TABS[k][0])));document.body.dataset.page=t;
   const side=$('#side');main.replaceChildren();side.replaceChildren();
   const subs=TABS[t]?.[1],cur=subs&&(subs.find(x=>x.id===s)||subs[0]);
   side.hidden=!subs||subs.length<2;$('#layout').classList.toggle('solo',side.hidden);
   if(subs)side.append(...subs.map(x=>h('a',{href:`#${t}-${x.id}`,...(x===cur?{'aria-current':'page'}:{})},x.name,x.items.length?meter(x.items):null)));
   cur?cur.fn():home();scrollTo(0,0);side.querySelector('[aria-current]')?.scrollIntoView({block:'nearest',inline:'center'})}
-addEventListener('hashchange',route);
+addEventListener('hashchange',()=>route());
 
 if(window.self===window.top){
   if('serviceWorker' in navigator&&!window.Capacitor&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
