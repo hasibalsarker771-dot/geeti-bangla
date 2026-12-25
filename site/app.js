@@ -21,7 +21,7 @@ const h=(tag,attrs={},...kids)=>{const e=document.createElement(tag);for(const[k
 const span=(c,t)=>{const a=window.ART?.[t],e=h('span',{class:c},a?'':t);if(a)e.innerHTML=`<svg class="art" viewBox="0 0 32 32" aria-hidden="true">${a}</svg>`;return e},ico=n=>{const e=h('span',{class:'ico'});e.innerHTML=`<svg viewBox="0 0 24 24" aria-hidden="true">${window.ICO[n]}</svg>`;return e}, small=t=>h('small',{},t);
 const card=(audio,...kids)=>h('button',{class:'card',onclick:e=>say(audio,e.currentTarget)},...kids);
 const grid=items=>h('div',{class:'grid'},...items);
-const title=(t,p)=>{if(typeof ui!=='undefined'&&ui==='bn'){const m=/\(([^)]*[\u0980-\u09ff][^)]*)\)$/.exec(t);if(m)t=m[1]}const w=$('#world .wt'),to=w&&document.body.dataset.page!=='home'?w:main;if(to===w)w.replaceChildren();to.append(h('h1',{},t),h('p',{},p))};
+const title=(t,p)=>{if(typeof ui!=='undefined'&&ui==='bn'){const m=/\(([^)]*[\u0980-\u09ff][^)]*)\)$/.exec(t);if(m)t=m[1]}const w=$('#world .wt'),to=w&&document.body.dataset.page!=='home'&&!document.body.classList.contains('kid')?w:main;if(to===w)w.replaceChildren();to.append(h('h1',{},t),h('p',{},p))};
 const h2=t=>main.append(h('h2',{},t));
 const btn=(t,fn,c='')=>h('button',{class:'btn '+c,onclick:fn},t);
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
