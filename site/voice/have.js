@@ -1,1 +1,1 @@
-window.HAVEV=['l'];
+window.HAVEV=["w","m"];
