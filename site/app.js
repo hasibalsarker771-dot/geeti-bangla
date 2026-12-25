@@ -160,7 +160,7 @@ function home(){title('Learn Bengali, from অ to conversation','Choose a unit. 
   main.append(h('p',{},`${heard.size} of ${Object.keys(AUDIO).length} sounds heard · Best quiz: ${store.get('best',0)}/10`));
   for(const[tab,[name,subs]]of Object.entries(TABS)){if(tab==='voice')continue;h2(name);main.append(grid(subs.map(s=>h('a',{class:'card',href:`#${tab}-${s.id}`},h('b',{},s.name),s.items.length?meter(s.items):small('Open')))))}}
 function route(){let[t,s]=location.hash.slice(1).split('-');if(!TABS[t])t='home';queue++;player.pause();window.speechSynthesis?.cancel();
-  const cur_=k=>k===t?{'aria-current':'page'}:{};$('#nav').replaceChildren(...Object.entries(TABS).filter(([k])=>!['uploads','voice','me','card','report','find','tour'].includes(k)).map(([k,v])=>h('a',{href:'#'+k,...cur_(k)},v[0])));
+  const cur_=k=>k===t?{'aria-current':'page'}:{};$('#nav').replaceChildren(...Object.entries(TABS).filter(([k])=>!['uploads','voice','me','card','report','find','tour','native','history'].includes(k)).map(([k,v])=>h('a',{href:'#'+k,...cur_(k)},v[0])));
   $('#dock').replaceChildren(...[['home','house','Home'],['learn','book-open'],['kids','flame',T('ছোটদের','Children')],['library','library'],['me','user-round','Profile']].map(([k,i,n])=>h('a',{href:'#'+k,...cur_(k)},ico(i),n||TABS[k][0])));document.body.dataset.page=t;document.body.classList.toggle('kid',t==='kids');
   const side=$('#side');main.replaceChildren();side.replaceChildren();
   const subs=TABS[t]?.[1],cur=subs&&(subs.find(x=>x.id===s)||subs[0]);

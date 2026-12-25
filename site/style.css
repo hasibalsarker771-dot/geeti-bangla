@@ -262,3 +262,6 @@ body.kid .fine{font-size:.95rem}
 #dock a[href='#kids'][aria-current]{color:var(--sun)}
 .film{max-height:72vh;margin:auto}
 @media(min-width:821px){.filmbox{display:grid;justify-items:center}}
+.allidx{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:0}
+.allidx a{text-decoration:none;border-top:3px solid var(--line);padding:12px 14px 14px 0;margin-right:-1px}
+.allidx a:hover{border-top-color:var(--sun)}.allidx b{display:block;font:400 1.2rem/1.4 var(--serif)}
