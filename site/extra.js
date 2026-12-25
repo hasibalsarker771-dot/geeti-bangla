@@ -37,11 +37,11 @@ async function parseBook(blob,name){const ext=name.split('.').pop().toLowerCase(
 function reader(key,name,chapters,back){main.replaceChildren();const out=h('article',{class:'reader'});let i=Math.min(store.get('pos-'+key,0),chapters.length-1),size=store.get('size',1.15);
   const sel=h('select',{'aria-label':'Chapter'},...chapters.map((c,n)=>h('option',{value:n},`${n+1}. ${c[0].slice(0,50)}`)));
   const show=()=>{sel.value=i;store.set('pos-'+key,i);queue++;window.speechSynthesis?.cancel();out.style.fontSize=size+'rem';
-    out.replaceChildren(...chapters[i][1].map(t=>h('p',{onclick:e=>{const v=bnVoices()[0];if(!v)return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.voice=v;u.lang=v.lang;u.rate=rate*.9;speechSynthesis.speak(u)}},t)));};
+    out.replaceChildren(...chapters[i][1].map(t=>h('p',{},t)));};
   const go=d=>{i=Math.max(0,Math.min(chapters.length-1,i+d));show();out.scrollIntoView()};
   sel.onchange=()=>{i=+sel.value;show()};
   main.append(btn('All books',back,'alt'),h('h1',{},name),sel,h('div',{},btn('A−',()=>{size=Math.max(.9,size-.15);store.set('size',size);show()},'alt'),btn('A+',()=>{size=Math.min(2,size+.15);store.set('size',size);show()},'alt')),
-    small('Your place is saved. With a Bangla voice on your device, tap a paragraph to hear it.'),out,btn('Previous',()=>go(-1),'alt'),btn('Next',()=>go(1)));show();scrollTo(0,0)}
+    small('Your place is saved. Tap any word to hear it.'),out,btn('Previous',()=>go(-1),'alt'),btn('Next',()=>go(1)));show();scrollTo(0,0)}
 const loadBook=id=>new Promise((ok,no)=>{if(window.BOOKS?.[id])return ok(window.BOOKS[id]);const s=h('script',{src:`shelf/${id}.js`});s.onload=()=>ok(window.BOOKS[id]);s.onerror=no;document.head.append(s)});
 const bookCard=([id,name,au,kind,ch],back)=>h('button',{class:'card book',onclick:async e=>{const c=e.currentTarget;c.classList.add('playing');try{reader(id,name,await loadBook(id),back)}catch{c.append(small('Could not load. Connect to the internet once to open it.'))}}},h('span',{class:'bn'},name),small(au),small(`${kind} · ${ch} parts`));
 function books(){main.replaceChildren();title('Books (বই)','Full books to read here, and your own uploads.');

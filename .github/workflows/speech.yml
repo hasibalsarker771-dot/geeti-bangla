@@ -1,6 +1,6 @@
 # Speaks the sentences again whenever the list of sentences changes. Runs by hand too.
 name: Sentences spoken
-on: {workflow_dispatch: {}, push: {branches: [main], paths: ['tools/speech/lines.json', 'tools/speech/speak.py']}}
+on: {workflow_dispatch: {}, push: {branches: [main], paths: ['tools/speech/lines.json']}}
 permissions: {contents: write}
 concurrency: {group: speech, cancel-in-progress: true}
 jobs:
@@ -19,12 +19,3 @@ jobs:
       - run: python tools/speech/speak.py ${{ matrix.s }} 18
       - uses: actions/upload-artifact@v4
         with: {name: 'clips-${{ matrix.s }}', path: clips}
-  gather:
-    needs: speak
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with: {pattern: 'clips-*', path: clips, merge-multiple: true}
-      - env: {GH_TOKEN: '${{ github.token }}'}
-        run: ls clips | wc -l && zip -q clips.zip clips/* && gh release upload speech-trial clips.zip --clobber

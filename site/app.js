@@ -34,7 +34,10 @@ put('আসসালামু নমস্কার ধন্যবাদ দয
 put('মা বাবা ভাই বোন দাদা দাদি নানা নানি ছেলে মেয়ে','👩 👨 👦 👧 👴 👵 👴 👵 👦 👧');
 put('মাংস সবজি রুটি পানি দুধ চা মিষ্টি বাড়ি স্কুল বাজার হাসপাতাল রাস্তা টাকা সময় আজ গতকাল আগামীকাল','🍗 🥦 🫓 🚰 🥛 🍵 🍬 🏡 🏫 🛒 🏥 🛣️ 💵 ⏰ 📅 ⏪ ⏩');
 put('নীল সবুজ সাদা কালো হলুদ শনিবার রবিবার সোমবার মঙ্গলবার বুধবার বৃহস্পতিবার শুক্রবার','🔵 🟢 ⚪ ⚫ 🟡 🗓️ 🗓️ 🗓️ 🗓️ 🗓️ 🗓️ 🗓️');
-const pic=w=>{const p=PIC[w]||PIC[w.split(' ')[0]];return p?span('pic',p):null};
+// our own drawing when there is one; no smileys or gesture symbols
+const NOFACE=/[\u{1F600}-\u{1F64F}\u{1F910}-\u{1F92F}\u{1F970}-\u{1F97A}\u{1F440}-\u{1F44F}\u{1F91A}-\u{1F91F}\u{1F932}\u{1F338}\u{1F490}\u{1F31E}\u2705\u274C\u23EA\u23E9]|🗓/u;
+const drawn=(w,c)=>{if(typeof OBJ==='undefined'||!OBJ[w])return null;const e=h('span',{class:c});e.innerHTML=objSvg(w);return e};
+const pic=(w,c='pic')=>{const d=drawn(w,c);if(d)return d;const p=(D.pics||{})[w]||PIC[w]||PIC[w.split(' ')[0]];return p&&(!NOFACE.test(p)||p==='🌸'||p==='👄')?span(c,p):null};
 const pages={
 home(){title('Learn Bengali, from অ to conversation','Tap anything to hear it. Work through the steps in order.');
   const n=heard.size,total=Object.keys(AUDIO).length;
@@ -87,12 +90,8 @@ quiz(){title('Listening quiz','Listen, then pick what you heard. 10 questions.')
       box.replaceChildren(h('h2',{},`Question ${i+1} of ${qs.length}`),btn('Play sound',()=>say(q[0])),grid(cards),next);say(q[0])};
     ask()}}
 ,
-voice(){title(T('কণ্ঠ','Voice'),T('একক শব্দে মাতৃভাষীর রেকর্ডিং, বাক্যে কম্পিউটার কণ্ঠ।','Single words use recordings of native speakers. Sentences use a computer voice.'));h2(T('গীতির কণ্ঠ','Voices in গীতি'));main.append(voicePick(),btn(T('বাক্যে শুনুন','Hear a sentence'),()=>say('আমি আমার গ্রামকে ভালোবাসি।'),'alt'));
-  h2('Or use a voice from your device');const s=h('select',{'aria-label':'Voice'}),info=small('');
-  const fill=()=>{const v=bnVoices();s.replaceChildren(h('option',{value:''},'The voice chosen above'),...v.map(x=>h('option',{value:x.voiceURI},x.name)));s.value=store.get('voice','');if(!s.value)s.value='';info.textContent=v.length?'Device voices found. Try each and keep the best; "Natural" or "Google" voices usually sound most human.':'No Bangla voice found on this device. Android: add Bangla in Text-to-speech settings. Windows: open in Microsoft Edge.'};
-  s.onchange=()=>{store.set('voice',s.value);say('আপনি কেমন আছেন?')};if(window.speechSynthesis)speechSynthesis.onvoiceschanged=()=>{if(s.isConnected)fill()};fill();
-  main.append(s,' ',btn('Test',()=>say('আপনি কেমন আছেন?')),info);
-  h2('Record your own voice');main.append(h('p',{},'Ask a native speaker to record items. Their recording replaces the computer voice on this device. Export the file and put it in the app folder as voices.js to give everyone that voice.'));
+voice(){title(T('কণ্ঠ','Voice'),T('শব্দ বলেন মাতৃভাষীরা। বাক্য শোনায় একটি স্বাভাবিক কণ্ঠ।','Words are spoken by native speakers. Sentences use one natural-sounding voice.'));h2(T('কার কণ্ঠে শুনবেন?','Whose voice would you like?'));main.append(voicePick(),h('div',{},btn(T('শব্দ শুনুন','Hear a word'),()=>say('স্বাধীনতা'),'alt'),btn(T('বাক্য শুনুন','Hear a sentence'),()=>say('আমার গ্রামের পাশে একটি নদী আছে।'),'alt')),h('p',{class:'fine'},T('বাক্যের কণ্ঠটি কোনো মানুষের নকল নয়, বর্ণনা থেকে তৈরি। প্রতিটি বাক্য আলাদা করে যাচাই করা। আপনার নিজের কণ্ঠ দিলে সেটাই আগে বাজবে।','The sentence voice is generated and copies no real person. Every sentence was checked. If you record your own voice, yours plays first.')));
+  h2('Record your own voice');main.append(h('p',{},'Ask a native speaker to record items. Their recording plays instead on this device. Export the file and put it in the app folder as voices.js to give everyone that voice.'));
   const list=Object.keys(AUDIO),p=h('select',{'aria-label':'Item'},...list.map((t,i)=>h('option',{value:i},t))),st=small(''),cur=()=>list[p.value];
   const count=()=>st.textContent=`${Object.keys(mine).length} of ${list.length} recorded`;count();
   const saved=b=>{keep(cur(),b);setTimeout(count,400)};

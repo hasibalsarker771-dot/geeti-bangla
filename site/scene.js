@@ -65,3 +65,11 @@ function mixPage(){title(T('বর্ণ মেলান','Mix the letters'),T('
   let first=2;main.append(h('div',{class:'mixer'},wheel(C,0,i=>{c=i;draw(first-->0)},T('ব্যঞ্জন','Consonant')),wheel(V.map(x=>x[0]?'◌'+x[0]:'অ'),1,i=>{v=i;draw(first-->0)},T('কার','Vowel sign')),big),out);draw(1)}
 TABS.learn[1].splice(1,0,sub('scene',T('দৃশ্যে শেখা','Learn in a scene'),scenePage),sub('mix',T('বর্ণ মেলান','Mix the letters'),mixPage));TABS.learn[1].push(sub('things',T('জিনিসপত্র','Things of Bangla'),thingsPage));
 BADGES.push(['obj1','সংগ্রাহক','Collector','দশটি জিনিস খুঁজে পান','Find 10 things',()=>found().size,10,60],['obj2','শোভাযাত্রা','The whole procession','সবগুলো জিনিস খুঁজে পান','Find every thing',()=>found().size,38,300],['song1','সুরের যাত্রী','Song traveller','২৫টি গান চালান','Play 25 songs',()=>statOf('songs'),25,80]);
+
+// tap any word in a book: hear a person say it, see what it means
+document.addEventListener('click',e=>{if(e.target.closest('button,a,input,select'))return;const r=e.target.closest('.reader');document.querySelector('.wordpop')?.remove();if(!r||String(getSelection()).length)return;
+  const p=document.caretRangeFromPoint?.(e.clientX,e.clientY)||(q=>q&&{startContainer:q.offsetNode,startOffset:q.offset})(document.caretPositionFromPoint?.(e.clientX,e.clientY));if(!p||p.startContainer.nodeType!==3)return;
+  const t=p.startContainer.data,ok=/[\u0980-\u09ff\u200c\u200d]/;let a=p.startOffset,b=a;while(a>0&&ok.test(t[a-1]))a--;while(b<t.length&&ok.test(t[b]))b++;const w=t.slice(a,b).normalize('NFC');if(w.length<1)return;
+  const m=Object.values(D.words).flat().find(x=>nfc(x[0])===w),pop=h('div',{class:'wordpop',style:`left:${Math.max(12,Math.min(innerWidth-232,e.clientX-110))}px;top:${e.clientY+scrollY+18}px`},h('b',{},w),small(m?m[2]:GKB.roman(w).replace(/\./g,'o').replace(/~/g,'')),h('span',{},T('খোঁজা হচ্ছে…','Looking…')));document.body.append(pop);bump('looked');
+  wordUrl(w).then(u=>{if(!pop.isConnected)return;const s=pop.lastChild;if(!u){s.textContent=T('এখনো কেউ রেকর্ড করেননি','Nobody has recorded it yet');return}s.replaceWith(h('button',{class:'btn',onclick:x=>playOne(u,x.currentTarget)},T('আবার শুনুন','Hear again')));playOne(u,pop)})});
+{const r=route;route=()=>{document.querySelector('.wordpop')?.remove();r()}}
