@@ -8,4 +8,4 @@ window.GEETI_APK='https://github.com/geeti-bangla/geeti-bangla.github.io/release
 window.GEETI_REPO='geeti-bangla/geeti-bangla.github.io';
 window.GEETI_SITE='https://geeti-bangla.github.io/';
 // Where "Give it to গীতি" sends things: the web app in tools/inbox. Leave blank to fall back to GitHub issues.
-window.GEETI_INBOX='';
+window.GEETI_INBOX='https://script.google.com/macros/s/AKfycbwwYTPPkDPO5YY7y8vHMf2iDmj_DQHoo37NeDpMUJI-dzpAqNe-4NgL7X7O1sWnBgm2/exec';
