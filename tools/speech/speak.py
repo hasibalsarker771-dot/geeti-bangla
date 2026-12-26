@@ -2,7 +2,7 @@
 # description, not copied from any person. A speech recogniser listens to each clip; unclear ones are made again.
 import os,sys,json,time,re,glob,subprocess,unicodedata,numpy as np,soundfile as sf,torch,sherpa_onnx
 from omnivoice import OmniVoice
-SH,N=int(sys.argv[1]),int(sys.argv[2]);VS=sys.argv[3] if len(sys.argv)>3 else 'wm';L=json.load(open('tools/speech/lines.json'));os.makedirs('clips',exist_ok=True)
+SH,N=int(sys.argv[1]),int(sys.argv[2]);VS=sys.argv[3] if len(sys.argv)>3 else 'wm';STEPS=int(os.environ.get('STEPS','32'));SPEED=float(os.environ.get('SPEED','.68'));FRESH=os.environ.get('FRESH','')=='1';L=json.load(open('tools/speech/lines.json'));os.makedirs('clips',exist_ok=True)
 REF='আজ সকালে আমি নদীর ধারে হাঁটতে গিয়েছিলাম। আকাশ ছিল পরিষ্কার, আর বাতাসে ছিল শিউলি ফুলের গন্ধ।'
 NAME={'ং':'অনুস্বার','ঃ':'বিসর্গ','ঁ':'চন্দ্রবিন্দু'}
 G=lambda k:glob.glob(f'sherpa-onnx-streaming-zipformer-bn*/**/{k}',recursive=True)[0]
@@ -31,13 +31,13 @@ def have(v):
         for j,x in enumerate(a):
             if x:o.add(c+j)
     return o
-H={v:have(v) for v in VS};print({v:len(H[v]) for v in VS},flush=True)
+H={v:(set() if FRESH else have(v)) for v in VS};print({v:len(H[v]) for v in VS},flush=True)
 jobs=[(v,i) for i in range(len(L)) for v in VS if i not in H[v]][SH::N];out={};end=time.time()+130*60
 for n,(v,i) in enumerate(jobs):
     t=L[i];say=NAME.get(t,t);say=say if re.search('[।?!]$',say) else say+'।';best=None
     for a in range(4):
         if time.time()>end and best is not None:break
-        torch.manual_seed(1000*a+i);w=np.asarray(m.generate(text=say,language='bn',voice_clone_prompt=P[v],num_step=20,speed=.94)[0]).squeeze()
+        torch.manual_seed(1000*a+i);w=np.asarray(m.generate(text=say,language='bn',voice_clone_prompt=P[v],num_step=STEPS,speed=SPEED)[0]).squeeze()
         c,h=cer(NAME.get(t,t),w)
         if best is None or c<best[0]:best=(c,h,w)
         if c<=.02 or (len(nz(t))<4 and a):break
