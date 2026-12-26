@@ -19,7 +19,11 @@ def cer(t,a):
     s=R.create_stream();z=np.zeros(9600);s.accept_waveform(24000,np.concatenate([z,a,z,z]).astype('float32'));s.input_finished()
     while R.is_ready(s):R.decode_stream(s)
     h=R.get_result(s);return lev(nz(t),nz(h))/max(1,len(nz(t))),h
-torch.set_num_threads(os.cpu_count());m=OmniVoice.from_pretrained('k2-fsa/OmniVoice',device_map='cpu',dtype=torch.float32)
+DEV=os.environ.get('DEVICE','cpu')
+if DEV=='cpu':torch.set_num_threads(os.cpu_count())
+DT=torch.float32 if DEV=='cpu' else (torch.float16 if DEV=='cuda' else torch.float32)
+m=OmniVoice.from_pretrained('k2-fsa/OmniVoice',device_map=DEV,dtype=DT)
+print('device',DEV,'steps',STEPS,'speed',SPEED,flush=True)
 REFL='ষোলোই ডিসেম্বরে সারা দেশ বিজয়োল্লাসে মেতেছিল, অথচ তখনও রাজশাহী শহর হানাদারদের দখলে। অর্থাৎ বিজয়ের পতাকা উড়তে রাজশাহীর মানুষকে অপেক্ষা করতে হয়েছিল।'
 P={v:m.create_voice_clone_prompt(ref_audio=f'tools/speech/ref/{v}.wav',ref_text=REFL if v=='l' else REF) for v in VS}
 def have(v):
@@ -33,7 +37,9 @@ def have(v):
     return o
 H={v:(set() if FRESH else have(v)) for v in VS};print({v:len(H[v]) for v in VS},flush=True)
 jobs=[(v,i) for i in range(len(L)) for v in VS if i not in H[v]][SH::N];out={};end=time.time()+130*60
+RESUME=os.environ.get('RESUME','')=='1'
 for n,(v,i) in enumerate(jobs):
+    if RESUME and os.path.exists(f'clips/{v}-{i}.mp3') and os.path.getsize(f'clips/{v}-{i}.mp3')>900:continue
     t=L[i];say=NAME.get(t,t);say=say if re.search('[।?!]$',say) else say+'।';best=None
     for a in range(4):
         if time.time()>end and best is not None:break
