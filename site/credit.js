@@ -17,7 +17,24 @@ function giftRow(it){
       h('small',{},'@'+(it.user?.login||'')+(kinds.length?' · '+T(GKIND[kinds[0]][0],GKIND[kinds[0]][1]):''))),
     h('span',{class:'gw'},when),stamp(took));
 }
-function creditPage(){
+async function serverGifts(){
+  // when গীতি runs on its own server, the register comes from there, not from GitHub
+  title(T('যাঁরা দিয়েছেন','The people who gave'),T('গীতি কারও একার নয়। যে যা দিয়েছেন, তার হিসাব।','গীতি belongs to no one person. Here is the account of what people have given.'));
+  const box=h('div',{},h('p',{},T('আনা হচ্ছে…','Fetching…')));main.append(box);
+  try{
+    const {top}=await api('leaders');
+    const out=document.createDocumentFragment();
+    if(top&&top.length){out.append(h('h2',{},T('নামের তালিকা','The roll')));
+      out.append(h('div',{class:'cwall'},...top.map(p=>h('span',{class:'cperson'},mark(p.name||p.n||'?'),h('b',{},p.name||p.n||''),h('small',{},bn(String(p.points||p.p||0))+T(' পয়েন্ট',' points'))))))}
+    else out.append(h('p',{},T('এখনো কেউ কিছু দেননি — প্রথমজন আপনিই হোন।','Nobody has given anything yet — be the first.')));
+    box.replaceChildren(out)}
+  catch{box.replaceChildren(h('p',{},T('তালিকাটা এখন আনা গেল না।','Could not fetch the roll just now.')))}
+  main.append(h('div',{class:'wgo'},h('a',{href:'#me-share'},T('আপনিও কিছু দিন','Give something too')),
+    h('a',{href:'#library-community'},T('সবার সংগ্রহ দেখুন','See what people shared'))));
+}
+async function creditPage(){
+  try{await Promise.race([window.READY,new Promise(r=>setTimeout(r,1500))])}catch{}
+  if(server)return serverGifts();
   title(T('যাঁরা দিয়েছেন','The people who gave'),T('গীতি কারও একার নয়। যে যা দিয়েছেন — একটি কণ্ঠ, একটি শব্দ, একটি ভুল ধরা — সবই এখানে খোলা খাতায় লেখা থাকে।','গীতি belongs to no one person. Every gift — a voice, a word, a correction — is written in this open ledger.'));
   const C=window.CREDIT||{people:[],total:0,accepted:0};
   main.append(h('div',{class:'tally'},
