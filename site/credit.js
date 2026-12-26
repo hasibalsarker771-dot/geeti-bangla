@@ -7,15 +7,30 @@ const GKIND={voice:['কণ্ঠ','A voice'],word:['শব্দ','A word'],dia
 const initials=s=>(s||'?').trim().replace(/^@/,'').slice(0,2);
 const stamp=(ok)=>h('span',{class:'stamp '+(ok?'took':'read')},ok?T('নেওয়া হয়েছে','Taken in'):T('দেখা হচ্ছে','Being read'));
 const mark=(login)=>{const c=h('span',{class:'mark'},initials(login));c.style.setProperty('--h',String([...String(login)].reduce((a,x)=>a+x.charCodeAt(0),0)%360));return c};
+// what someone attached to their gift, so it can be heard or seen here and not only on GitHub
+const SND=/https:\/\/[^\s)"']+\.(?:mp3|m4a|ogg|wav|webm|opus)/ig,IMG=/https:\/\/[^\s)"']+\.(?:png|jpe?g|webp|gif)/ig,ATT=/https:\/\/github\.com\/user-attachments\/assets\/[\w-]+/ig;
+function attached(body){
+  const t=String(body||''),out=[];
+  for(const u of new Set(t.match(SND)||[]))out.push(h('audio',{controls:'',preload:'none',src:u}));
+  for(const u of new Set(t.match(IMG)||[]))out.push(h('img',{src:u,alt:'',loading:'lazy',class:'gimg'}));
+  if(!out.length)for(const u of new Set(t.match(ATT)||[]))out.push(h('a',{href:u,target:'_blank',rel:'noopener'},T('যা পাঠিয়েছেন, খুলুন','Open what they sent')));
+  return out;
+}
 function giftRow(it){
   const kinds=(it.labels||[]).map(l=>l.name).filter(n=>GKIND[n]);
   const took=(it.labels||[]).some(l=>l.name==='accepted')||it.state==='closed';
   const when=new Date(it.created_at).toLocaleDateString(T('bn-BD','en-GB'),{day:'numeric',month:'short',year:'numeric'});
-  return h('a',{class:'gift',href:it.html_url,target:'_blank',rel:'noopener'},
+  const said=String(it.body||'').replace(/https?:\/\/\S+/g,'').replace(/[*_`#>]/g,'').split('\n').map(x=>x.trim()).filter(x=>x&&!/^(কণ্ঠ|শব্দ|গান|গল্প|ভুল|আঞ্চলিক|A voice|A word|A song|A story|A correction|Regional)/.test(x)).slice(0,2).join(' · ').slice(0,180);
+  const med=attached(it.body);
+  const row=h('div',{class:'gift'},
     mark(it.user?.login),
     h('span',{class:'gt'},h('b',{},it.title.replace(/^\[গীতি\]\s*/,'')),
-      h('small',{},'@'+(it.user?.login||'')+(kinds.length?' · '+T(GKIND[kinds[0]][0],GKIND[kinds[0]][1]):''))),
-    h('span',{class:'gw'},when),stamp(took));
+      said?h('span',{class:'gsaid'},said):'',
+      h('small',{},'@'+(it.user?.login||'')+(kinds.length?' · '+T(GKIND[kinds[0]][0],GKIND[kinds[0]][1]):'')),
+      ...(med.length?[h('span',{class:'gmed'},...med)]:[])),
+    h('span',{class:'gw'},when),stamp(took),
+    h('a',{class:'glink',href:it.html_url,target:'_blank',rel:'noopener'},T('খুলুন','Open')));
+  return row;
 }
 async function serverGifts(){
   // when গীতি runs on its own server, the register comes from there, not from GitHub

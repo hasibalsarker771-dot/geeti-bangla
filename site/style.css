@@ -308,18 +308,18 @@ body.kid .fine{font-size:.95rem}
 .roll{max-width:36rem;line-height:2.1;font-family:var(--serif);font-size:1.05rem}
 .roll sup{font-size:.62em;color:var(--soft);margin-left:1px}
 .gifts{display:grid;gap:0;border-top:1px solid var(--line);max-width:40rem}
-.gift{display:grid;grid-template-columns:auto 1fr auto auto;gap:12px;align-items:center;
+.gift{display:grid;grid-template-columns:auto 1fr auto auto auto;gap:12px;align-items:start;
   padding:10px 4px;border-bottom:1px dotted var(--line);text-decoration:none;color:inherit}
 .gift:hover,.gift:focus-visible{background:var(--mist);outline:none}
 .gift .gt{display:flex;flex-direction:column;min-width:0}
-.gift .gt b{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gift .gt b{font-weight:600}
 .gift .gt small,.gift .gw{color:var(--soft);font-size:.85rem}
 .mark{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:.72rem;font-weight:700;
   background:hsl(var(--h) 46% 90%);color:hsl(var(--h) 60% 26%);border:1.5px solid hsl(var(--h) 46% 72%)}
 .stamp{font-size:.72rem;padding:3px 9px;border-radius:40px;white-space:nowrap;border:1.5px solid}
 .stamp.took{color:var(--green);border-color:var(--green)}
 .stamp.read{color:var(--soft);border-color:var(--line)}
-@media(max-width:620px){.gift{grid-template-columns:auto 1fr auto}.gift .gw{display:none}}
+@media(max-width:620px){.gift{grid-template-columns:auto 1fr auto}.gift .gw{display:none}.gift .glink{grid-column:2}}
 
 /* the ledger of gifts */
 .ctotal{font-family:var(--serif);font-size:1.1rem}
@@ -392,3 +392,8 @@ body.plain td:first-child{font-family:var(--serif);font-size:1.25rem;width:3rem}
 body.plain article{padding:14px 0;border-bottom:1px dotted var(--line)}
 body.plain article h2{margin:0 0 6px;font-size:1.15rem}
 body.plain footer{border-top:1px solid var(--line);padding:18px;text-align:center}
+.gsaid{display:block;color:var(--soft);font-size:.92rem;margin:2px 0 1px}
+.gmed{display:block;margin:7px 0 2px}
+.gmed audio{width:min(100%,22rem);height:34px;display:block;margin:4px 0}
+.gmed .gimg{max-width:min(100%,14rem);border-radius:4px;display:block;margin:4px 0}
+.glink{font-weight:600;white-space:nowrap}
