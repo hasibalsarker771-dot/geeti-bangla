@@ -19,7 +19,7 @@ const page=(file,title,desc,hash,body)=>{
 <link rel="canonical" href="${BASE}${file}">
 <meta property="og:title" content="${esc(title)} — গীতি"><meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${BASE}${file}"><meta property="og:image" content="${BASE}icon-512.png">
-<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon-192.png"><link rel="stylesheet" href="style.css">
 </head>
 <body class="plain">
 <header><div class="bar"><a class="mark" href="./">গীতি</a></div></header>
@@ -57,14 +57,18 @@ if(w.BOOKLIST){
  const [SRC,ERA]=new Function(cut('const W_BP','// [year in Bangla')+cut('const GBOOK','const srcLinks')+'return [GSRC,GBOOK]')();
  out.push(page('book-history.html','বাংলা বইয়ের ইতিহাস','শিলালিপি থেকে ফোনের পর্দা: বাংলা লিপি, পুঁথি, ছাপাখানা, সংবাদপত্র ও গ্রন্থাগারের ইতিহাস, সূত্রসহ।','library-story',
   ERA.map(([n,l])=>`<h2>${esc(n[0])}</h2>`+l.map(x=>`<h3>${esc(x[0])}: ${esc(x[2])}</h3><p>${esc(x[4])}</p><p class="fine">সূত্র: ${x[6].split(' ').map(k=>/^k\d+$/.test(SRC[k][2])?esc(SRC[k][0]):`<a href="${esc(SRC[k][2])}">${esc(SRC[k][0])}</a>`).join(' · ')}</p>`).join('')).join('')))}
+// 3c. why গীতি exists, in both languages, from the page inside the app
+{const a=fs.readFileSync(S+'about.js','utf8'),[H,A,E]=new Function(a.slice(0,a.indexOf('// end of the words'))+'return [ABOUT_HEAD,ABOUT,ABOUT_END]')();
+ const words=i=>A.map(x=>`<h2>${esc(x[i])}</h2>`+x[2+i].map(p=>`<p>${esc(p)}</p>`).join('')).join('\n')+`<p class="last">${esc(E[i])}</p>`;
+ out.push(page('about.html',H[0],H[2],'about',`<p><a href="#en">In English</a></p><div class="about">${words(0)}</div><hr><section id="en" lang="en" class="about"><h1>${esc(H[1])}</h1><p>${esc(H[3])}</p>${words(1)}</section>`))}
 // 4. the writers
 if(w.WRITERS){
   const W=w.WRITERS;
   out.push(page('writers.html','বাংলা সাহিত্যের লেখকেরা',`${W.length} জন লেখকের জীবন ও কাজ — আখতারুজ্জামান ইলিয়াস, আহমদ ছফা, শওকত আলী, শহীদুল জহির, অদ্বৈত মল্লবর্মণ, মানিক আর অন্যরা।`,'library-writers',
    W.map(x=>`<article><h2 lang="bn">${esc(x[1])} <small>(${x[3]}–${x[4]||''})</small></h2>${x[7].split('\n').map(t=>`<p>${esc(t)}</p>`).join('')}<p class="fine">${x[9].map(y=>esc(y[0])+(y[1]?' ('+y[1]+')':'')).join(' · ')}</p></article>`).join('')))}
 // the chapters of history
-{const src=fs.readFileSync(S+'chapters.js','utf8'),C=new Function(src.slice(0,src.indexOf('function chaptersPage'))+';return CHAPTERS')();
-  out.push(page('history.html','বাংলার ইতিহাস','প্রাচীন জনপদ থেকে আজ পর্যন্ত বাংলার ইতিহাস: পাল, সুলতানি, পলাশী, মন্বন্তর, কৃষক বিদ্রোহ, দেশভাগ, ভাষা আন্দোলন আর একাত্তর।','history-chapters',
+{const src=fs.readFileSync(S+'chapters.js','utf8'),C=new Function(src.slice(0,src.indexOf('const chPics'))+';'+fs.readFileSync(S+'chapters-more.js','utf8')+';return CHAPTERS')();
+  out.push(page('history.html','বাংলার ইতিহাস','প্রাচীন জনপদ থেকে আজ পর্যন্ত বাংলার ইতিহাস: ওলন্দাজ বাণিজ্য, আমস্টারডাম ও লন্ডনের শেয়ারবাজার, পাল, সুলতানি, পলাশী, মন্বন্তর, কৃষক বিদ্রোহ, দেশভাগ, ভাষা আন্দোলন আর একাত্তর।','history-chapters',
    C.map(c=>`<article><h2>${esc(c[4])} <small>(${esc(c[2])})</small></h2>${c[6].split('\n').map(t=>`<p>${esc(t)}</p>`).join('')}</article>`).join('')))}
 // 5. the children's room — its own page, so a share has its own face
 out.push(page('kids.html','ছোটদের জন্য','ছোটদের বাংলা শেখার ঘর — বর্ণ চেনা, শুনে খুঁজে বের করা, রং করা, গুনতে শেখা, ছড়া, গল্প আর গান। বিনামূল্যে, বিজ্ঞাপন ছাড়া।','kids',

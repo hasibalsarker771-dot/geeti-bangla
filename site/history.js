@@ -13,14 +13,15 @@ const ERAS=[
  ['স্বাধীন বাংলাদেশ','Independent Bangladesh','স্বাধীনতার পরে দেশ সংসদীয় গণতন্ত্র, সামরিক শাসন আর তত্ত্বাবধায়ক ও অন্তর্বর্তী সরকারের ভেতর দিয়ে গেছে। একই সঙ্গে পোশাকশিল্প বড় হয়েছে, শিক্ষা ও স্বাস্থ্যে বড় উন্নতি এসেছে। ২০২৪ সালের পরের ঘটনাগুলো এখনো টাটকা, তা নিয়ে তর্কও চলছে।','The country has moved between parliamentary government, military rule and caretaker or interim administrations. It has also grown a large garment industry and made big gains in schooling and health. Political events since 2024 are recent, and accounts of them are still debated.']];
 function timeline(){title(T('কালপঞ্জি','Timeline'),T('প্রাচীন নগর থেকে আজ পর্যন্ত। ১২০০ সালের আগের তারিখগুলো আনুমানিক।','From early cities to today. Dates before 1200 are approximate.'));const q=h('input',{type:'search',placeholder:T('সাল বা ঘটনা খুঁজুন','Search a year or event'),'aria-label':T('ইতিহাসে খুঁজুন','Search history')}),out=h('ol',{class:'time'});
   const draw=()=>out.replaceChildren(...TIMELINE.filter(r=>r.join(' ').toLowerCase().includes(q.value.toLowerCase())).map(([y,t])=>h('li',{},h('b',{},y),h('span',{},t))));q.oninput=draw;main.append(q,out);draw()}
-function eras(){title(T('যুগে যুগে','Era by era'),T('প্রতিটি যুগের সংক্ষিপ্ত কথা, সঙ্গে সেকালের একটি ছবি।','A short account of each age, with a picture of the time.'));
+// which chapter's real picture stands for each age
+const ERA_PIC={'প্রাচীন বাংলা':'pala','সুলতানি ও মুঘল আমল':'sultans','ঔপনিবেশিক যুগ':'bubble','ভাষা আন্দোলন':'pakistan','মুক্তিযুদ্ধ':'genocide','স্বাধীন বাংলাদেশ':'since'};
+function eras(){title(T('যুগে যুগে','Era by era'),T('প্রতিটি যুগের সংক্ষিপ্ত কথা, সঙ্গে একটি আসল ছবি।','A short account of each age, with a real picture.'));
   for(const[k,ken,txt,en]of ERAS){
-    const pic=window.eraArt?window.eraArt(k):null;
+    const real=chPics(ERA_PIC[k])[0],pic=real?chFig(real):window.eraArt?window.eraArt(k):null;
     const d=h('details',{class:'card gap era'},h('summary',{},T(k,ken)));
     if(pic)d.append(pic);
     d.append(h('p',{},T(txt,en)));
-    main.append(d)}
-  main.append(small(T('ছবিগুলো গীতির নিজের আঁকা, কোনো ছবি ধার করা হয়নি।','The pictures are drawn by গীতি itself; none is borrowed.')))}
+    main.append(d)}}
 
 // ---------- wire up the tabs ----------
 delete LIB.books;delete LIB.history;

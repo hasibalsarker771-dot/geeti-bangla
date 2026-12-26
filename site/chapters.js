@@ -189,20 +189,39 @@ This silt gives so much rice, and this river mouth brings so many storms. Bakerg
 In 1975 India opened the Farakka Barrage. In May 1976 the aged Maulana Bhashani led a long march from Rajshahi in protest. A thirty-year Ganges treaty was signed in 1996. It expired on 12 December 2026 with no new one agreed. There is no treaty on the Tista either.
 Tube wells brought cholera down, and then arsenic was found in their water. Now the salt of the sea is entering coastal fields. The delta is still being made, and still being broken.`]
 ];
+// a period picture with its caption and credit; HPIC is in history-pics.js
+const chPics=id=>(typeof HPIC!=='undefined'&&HPIC[id])||[];
+// the famine photograph shows the dead, so it is seen only inside the chapter
+const chThumb=id=>id!=='famine'&&chPics(id)[0];
+const licName=l=>{const cc=/^CC BY(-SA)? ([\d.]+)$/.exec(l);
+  if(cc)return h('a',{href:`https://creativecommons.org/licenses/by${cc[1]?'-sa':''}/${cc[2]}/`,target:'_blank',rel:'noopener'},T(`সিসি বাই${cc[1]?'-এসএ':''} ${cc[2].replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d])}`,l));
+  if(l==='GODL-India')return T('ভারত সরকারের উন্মুক্ত তথ্য লাইসেন্স','Government Open Data License, India');
+  return l==='CC0'?T('সিসি শূন্য, সবার জন্য উন্মুক্ত','CC0'):T('সবার জন্য উন্মুক্ত','Public domain')};
+const chFig=p=>h('figure',{class:'hfig'},h('img',{src:'img/history/'+p[0]+'.webp',alt:T(p[1],p[2]),loading:'lazy',width:p[6],height:p[7]}),
+  h('figcaption',{},T(p[1],p[2]),h('small',{},h('a',{href:p[5],target:'_blank',rel:'noopener'},T(...p[3].split('|'))),' · ',licName(p[4]))));
 function chaptersPage(){
-  title(T('ইতিহাসের অধ্যায়','Chapters of history'),T(`জনপদ থেকে আজ পর্যন্ত, ${num(CHAPTERS.length)}টি অধ্যায়ে। শুধু রাজাদের নয়, কৃষক, নারী আর পাহাড়ের মানুষের কথাও।`,`From the first settlements to today, in ${CHAPTERS.length} chapters. Not only kings: farmers, women and the peoples of the hills too.`));
-  main.append(h('div',{class:'chaps'},...CHAPTERS.map((c,i)=>h('a',{class:'chap',href:'#history-chapters',onclick:e=>{e.preventDefault();chapterPage(i)}},
-    h('span',{class:'cn'},num(i+1)),h('span',{},h('b',{},T(c[4],c[5])),h('small',{},T(c[2],c[3])))))));
+  title(T('ইতিহাসের অধ্যায়','Chapters of history'),T(`${num(CHAPTERS.length)}টি অধ্যায়। শুধু রাজাদের নয়, তাঁতি, কৃষক, নারী, নাবিক আর পাহাড়ের মানুষের কথাও।`,`${CHAPTERS.length} chapters. Not only kings: weavers, farmers, women, seamen and the peoples of the hills too.`));
+  let last=-1;
+  CHAPTERS.forEach((c,i)=>{const part=chPart(c[0]);
+    if(part!==last){last=part;const P=CH_PARTS[part];main.append(h('h2',{},T(P[0],P[1])),h('p',{class:'chintro'},T(P[2],P[3])),h('div',{class:'chaps'}))}
+    const pic=chThumb(c[0]);
+    main.lastElementChild.append(h('a',{class:'chap',href:'#history-chapters',onclick:e=>{e.preventDefault();chapterPage(i)}},
+      pic?h('img',{src:'img/history/'+pic[0]+'-s.webp',alt:'',loading:'lazy',width:96,height:72}):h('span',{class:'cn'},num(i+1)),h('span',{},h('b',{},T(c[4],c[5])),h('small',{},T(c[2],c[3])))))});
   main.append(h('p',{class:'fine'},T('যেখানে সংখ্যা বা ব্যাখ্যা নিয়ে ইতিহাসবিদদের মত আলাদা, সেখানে সেটা বলে দেওয়া আছে। ভুল চোখে পড়লে জানাবেন।','Where historians differ on numbers or meaning, the text says so. If you find a mistake, please tell us.')));
 }
 function chapterPage(i){
   const c=CHAPTERS[i];main.replaceChildren();document.body.classList.add('reading');
   const leave=f=>()=>{document.body.classList.remove('reading');main.replaceChildren();f();scrollTo(0,0)};
-  main.append(btn(T('সব অধ্যায়','All chapters'),leave(chaptersPage),'alt'));
+  main.append(h('div',{class:'chapgo top'},btn(T('সব অধ্যায়','All chapters'),leave(chaptersPage),'alt'),btn(T('প্রবাহে দেখুন','See it in the flow'),leave(flowPage),'alt')));
   main.append(h('header',{class:'whead'},h('h1',{},T(c[4],c[5])),h('p',{class:'wmeta'},T(c[2],c[3]))));
-  const p=window.eraArt?window.eraArt(c[1]):null;if(p)main.append(p);
-  main.append(h('article',{class:'wlife'},...T(c[6],c[7]).split('\n').map(t=>h('p',{},t))));
-  main.append(h('div',{class:'chapgo'},i?btn('← '+T(CHAPTERS[i-1][4],CHAPTERS[i-1][5]),()=>chapterPage(i-1),'alt'):'',i<CHAPTERS.length-1?btn(T(CHAPTERS[i+1][4],CHAPTERS[i+1][5])+' →',()=>chapterPage(i+1)):''));
+  const pics=chPics(c[0]),art=!pics.length&&window.eraArt?window.eraArt(c[1]):null;
+  if(pics[0])main.append(chFig(pics[0]));else if(art)main.append(art);
+  // the other pictures sit between paragraphs, evenly spread
+  const text=T(c[6],c[7]).split('\n'),rest=pics.slice(1),step=text.length/(rest.length+1),at=new Map(rest.map((p,n)=>[Math.max(1,Math.round(step*(n+1))),p]));
+  main.append(h('article',{class:'wlife'},...text.flatMap((t,n)=>at.has(n)?[chFig(at.get(n)),h('p',{},t)]:[h('p',{},t)]),...[...at].filter(([n])=>n>=text.length).map(([,p])=>chFig(p))));
+  main.append(chapterNotes(c[0]));
+  const go=(j,l)=>btn(l,()=>chapterPage(j),j<i?'alt':'');
+  main.append(h('div',{class:'chapgo'},i?go(i-1,'← '+T(CHAPTERS[i-1][4],CHAPTERS[i-1][5])):'',i<CHAPTERS.length-1?go(i+1,T(CHAPTERS[i+1][4],CHAPTERS[i+1][5])+' →'):''));
   scrollTo(0,0);
 }
 TABS.history[1].unshift(sub('chapters',T('অধ্যায়','Chapters'),chaptersPage));

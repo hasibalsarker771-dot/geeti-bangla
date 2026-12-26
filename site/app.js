@@ -157,7 +157,7 @@ const TABS={
 const done=items=>items.length?Math.round(100*items.filter(t=>heard.has(t)).length/items.length):0;
 const meter=items=>h('progress',{max:100,value:done(items),'aria-label':done(items)+'% heard'});
 function route(){let[t,s]=location.hash.slice(1).split('-');if(!TABS[t])t='home';queue++;player.pause();window.speechSynthesis?.cancel();
-  const cur_=k=>k===t?{'aria-current':'page'}:{};$('#nav').replaceChildren(...Object.entries(TABS).filter(([k])=>!['uploads','voice','me','card','report','find','tour','native'].includes(k)).map(([k,v])=>h('a',{href:'#'+k,...cur_(k)},v[0])));
+  const cur_=k=>k===t?{'aria-current':'page'}:{};$('#nav').replaceChildren(...Object.entries(TABS).filter(([k])=>!['uploads','voice','me','card','report','find','tour','about','native'].includes(k)).map(([k,v])=>h('a',{href:'#'+k,...cur_(k)},v[0])));
   $('#dock').replaceChildren(...[['home','house','Home'],['learn','book-open'],['kids','flame',T('ছোটদের','Children')],['library','library'],['me','user-round','Profile']].map(([k,i,n])=>h('a',{href:'#'+k,...cur_(k)},ico(i),n||TABS[k][0])));document.body.dataset.page=t;document.body.classList.toggle('kid',t==='kids');
   const side=$('#side');main.replaceChildren();side.replaceChildren();
   const subs=TABS[t]?.[1],cur=subs&&(subs.find(x=>x.id===s)||subs[0]);
