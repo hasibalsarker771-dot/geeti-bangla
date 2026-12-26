@@ -3,15 +3,17 @@ const WORLDS={home:['#004d38','নৌকা রিকশা ঘুড়ি শ�
 const MOVE={'নৌকা':'go','রিকশা':'go','ট্রাম':'go','ইলিশ':'go','হাতি':'go','বাঘ':'go','ঘুড়ি':'fly','দোয়েল':'fly','চাঁদ':'rise','সূর্য':'rise','প্রদীপ':'rise','লাটিম':'spin','আলপনা':'spin','পাখা':'spin'};
 const found=()=>new Set(store.get('objs',[])),still=matchMedia('(prefers-reduced-motion:reduce)');
 function meet(k,el){say(k,el);el?.classList.remove('hop');void el?.offsetWidth;el?.classList.add('hop');const f=found();if(f.has(k))return;f.add(k);store.set('objs',[...f]);store.set('xp',store.get('xp',0)+5);refresh();parade();toast(T(`পেলেন: ${k}। ${num(f.size)}/${num(Object.keys(OBJ).length)}`,`Found: ${k}, ${OBJ[k][0]}. ${f.size} of ${Object.keys(OBJ).length}`))}
+// a picture’s name: Bangla alone for Bangla readers; the history pages keep to one language in English too
+const objCap=k=>ui==='bn'?[h('b',{},k)]:location.hash.startsWith('#history')?[h('b',{},OBJ[k][0])]:[h('b',{},k),small(OBJ[k][0])];
 const objBtn=(k,c='')=>{const b=h('button',{class:'ob '+c,'data-k':k,'aria-label':`${k}, ${OBJ[k][0]}`,onclick:e=>meet(k,e.currentTarget)});b.innerHTML=objSvg(k);return b};
 // the painted band at the top of each page
 function band(t,i){const w=$('#world'),[c,o]=WORLDS[t]||WORLDS.home,l=o.split(' ');document.documentElement.style.setProperty('--w',c);w.hidden=t==='home';if(t==='home')return;const n=Math.max(0,i)%l.length;
   $('#world .wo').replaceChildren(...[0,1,2,3].map(j=>objBtn(l[(n+j)%l.length],'w'+j)))}
 // things that come along while you scroll
 function strew(t,i){if(['practice','card','keyboard','find'].includes(t)||document.body.classList.contains('reading'))return;const l=(WORLDS[t]||WORLDS.home)[1].split(' ');let n=i+4;const next=()=>l[n++%l.length];
-  const inter=k=>{const d=h('div',{class:`inter m-${MOVE[k]||'sway'}`},objBtn(k),h('p',{},h('b',{},k),small(OBJ[k][0])));return d};
+  const inter=k=>{const d=h('div',{class:`inter m-${MOVE[k]||'sway'}`},objBtn(k),h('p',{},...objCap(k)));return d};
   [...main.querySelectorAll(':scope>h2')].forEach((x,j)=>{if((j%2||t==='home'&&j>1)&&!x.previousElementSibling?.classList.contains('inter'))x.before(inter(next()))});
-  main.querySelectorAll('.grid').forEach(g=>{const c=[...g.children];if(c.length>13)for(let j=12;j<c.length-3;j+=15){const k=next(),d=h('div',{class:'gob m-'+(MOVE[k]||'sway')},objBtn(k),h('b',{},k),small(OBJ[k][0]));c[j].before(d)}});
+  main.querySelectorAll('.grid').forEach(g=>{const c=[...g.children];if(c.length>13)for(let j=12;j<c.length-3;j+=15){const k=next(),d=h('div',{class:'gob m-'+(MOVE[k]||'sway')},objBtn(k),...objCap(k));c[j].before(d)}});
   if(!main.querySelector('.inter,.gob')&&main.children.length>2)main.append(inter(next()))}
 // the procession before the footer: found things in colour, the rest in shadow
 const placeOf=k=>Object.entries(WORLDS).find(([t,v])=>v[1].split(' ').includes(k)&&TABS[t]&&!['card','find','me','uploads','voice'].includes(t));
@@ -53,7 +55,7 @@ function sceneBox(at,only){let id=store.get('scene','gram');const tabs=h('div',{
   wrap.onclick=e=>{const m=drag?.m;drag=null;if(m)return;const g=e.target.closest('.thing');if(g)tap(g)};wrap.onkeydown=e=>{const g=e.target.closest('.thing');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();tap(g)}};draw()}
 // the collection
 function thingsPage(){const f=found(),all=Object.keys(OBJ);title(T('জিনিসপত্র','Things of Bangla'),T(`${num(all.length)}টি জিনিস, হাতে আঁকা। নাম বলেছেন মাতৃভাষীরা। আপনি পেয়েছেন ${num(f.size)}টি।`,`${all.length} things, drawn by hand and named by native speakers. You have found ${f.size}.`));
-  main.append(h('div',{class:'things'},...all.map(k=>{const d=h('div',{},objBtn(k),h('b',{},k),small(OBJ[k][0]));return d})));h2(T('পাঁচটির নাম বলুন','Name five of them'));const box=h('div');main.append(box);
+  main.append(h('div',{class:'things'},...all.map(k=>{const d=h('div',{},objBtn(k),...objCap(k));return d})));h2(T('পাঁচটির নাম বলুন','Name five of them'));const box=h('div');main.append(box);
   const go=()=>{const q=shuffle(all).slice(0,5);let i=0,ok=0;const ask=()=>{if(i===5){reward(ok*3);box.replaceChildren(h('p',{class:'word'},`${num(ok)}/${num(5)}`),btn(T('আবার','Again'),go));return}const k=q[i],o=shuffle([k,...shuffle(all.filter(x=>x!==k)).slice(0,2)]),pic_=h('div',{class:'quizob'});pic_.innerHTML=objSvg(k);let miss=0;
     box.replaceChildren(pic_,h('div',{class:'chips'},...o.map(x=>h('button',{class:'chip bn',onclick:e=>{if(x===k){if(!miss)ok++;e.currentTarget.classList.add('ok');say(k);setTimeout(()=>{i++;ask()},900)}else{miss=1;e.currentTarget.classList.add('no')}}},x))))};ask()};box.append(btn(T('শুরু','Start'),go))}
 // two wheels: a consonant and a vowel sign make a sound

@@ -54,8 +54,12 @@ if(w.BOOKLIST){
 // 4. the writers
 if(w.WRITERS){
   const W=w.WRITERS;
-  out.push(page('writers.html','বাংলা সাহিত্যের লেখকেরা',`${W.length} জন লেখকের জীবন ও কাজ — মানিক, শরৎচন্দ্র, আহমদ ছফা, আখতারুজ্জামান ইলিয়াস, আবুল মনসুর আহমদ আর অন্যরা।`,'library-writers',
-   W.map(x=>`<article><h2 lang="bn">${esc(x[1])} <small>(${x[3]}–${x[4]||''})</small></h2><p>${esc(x[7])}</p><p class="fine">${x[9].map(y=>esc(y[0])+' ('+y[1]+')').join(' · ')}</p></article>`).join('')))}
+  out.push(page('writers.html','বাংলা সাহিত্যের লেখকেরা',`${W.length} জন লেখকের জীবন ও কাজ — আখতারুজ্জামান ইলিয়াস, আহমদ ছফা, শওকত আলী, শহীদুল জহির, অদ্বৈত মল্লবর্মণ, মানিক আর অন্যরা।`,'library-writers',
+   W.map(x=>`<article><h2 lang="bn">${esc(x[1])} <small>(${x[3]}–${x[4]||''})</small></h2>${x[7].split('\n').map(t=>`<p>${esc(t)}</p>`).join('')}<p class="fine">${x[9].map(y=>esc(y[0])+(y[1]?' ('+y[1]+')':'')).join(' · ')}</p></article>`).join('')))}
+// the chapters of history
+{const src=fs.readFileSync(S+'chapters.js','utf8'),C=new Function(src.slice(0,src.indexOf('function chaptersPage'))+';return CHAPTERS')();
+  out.push(page('history.html','বাংলার ইতিহাস','প্রাচীন জনপদ থেকে আজ পর্যন্ত বাংলার ইতিহাস: পাল, সুলতানি, পলাশী, মন্বন্তর, কৃষক বিদ্রোহ, দেশভাগ, ভাষা আন্দোলন আর একাত্তর।','history-chapters',
+   C.map(c=>`<article><h2>${esc(c[4])} <small>(${esc(c[2])})</small></h2>${c[6].split('\n').map(t=>`<p>${esc(t)}</p>`).join('')}</article>`).join('')))}
 // 5. the children's room — its own page, so a share has its own face
 out.push(page('kids.html','ছোটদের জন্য','ছোটদের বাংলা শেখার ঘর — বর্ণ চেনা, শুনে খুঁজে বের করা, রং করা, গুনতে শেখা, ছড়া, গল্প আর গান। বিনামূল্যে, বিজ্ঞাপন ছাড়া।','kids',
  `<h2>ঘরে যা যা আছে</h2>
