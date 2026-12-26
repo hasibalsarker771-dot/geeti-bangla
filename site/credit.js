@@ -32,6 +32,19 @@ function giftRow(it){
     h('a',{class:'glink',href:it.html_url,target:'_blank',rel:'noopener'},T('খুলুন','Open')));
   return row;
 }
+// a gift sent from inside গীতি; its recording is fetched only when someone wants to hear it
+function dropRow(it){
+  const k=GKIND[it.kind]||['একটি ভাবনা','An idea'],who=it.name||T('নাম জানাননি','Name not given');
+  const hear=h('span',{class:'gmed'});
+  if(it.audio){const b=btn(T('শুনুন','Listen'),async()=>{b.disabled=true;b.textContent=T('আনা হচ্ছে…','Fetching…');
+    try{const d=await dropGet({a:'audio',id:it.id}),a=h('audio',{controls:'',src:URL.createObjectURL(new Blob([Uint8Array.from(atob(d.audio),c=>c.charCodeAt(0))],{type:d.type}))});hear.replaceChildren(a);a.play().catch(()=>{})}
+    catch{b.disabled=false;b.textContent=T('আনা গেল না, আবার চাপুন','Could not fetch it, press again')}},'alt');hear.append(b)}
+  return h('div',{class:'gift'},mark(who),
+    h('span',{class:'gt'},h('b',{},(it.audio&&it.line)||it.text.slice(0,80)),
+      it.text&&it.audio?h('span',{class:'gsaid'},it.text.slice(0,180)):'',
+      h('small',{},[who,it.place,T(k[0],k[1])].filter(Boolean).join(' · ')),hear),
+    h('span',{class:'gw'},new Date(it.at).toLocaleDateString(T('bn-BD','en-GB'),{day:'numeric',month:'short',year:'numeric'})),stamp(true));
+}
 async function serverGifts(){
   // when গীতি runs on its own server, the register comes from there, not from GitHub
   title(T('যাঁরা দিয়েছেন','The people who gave'),T('গীতি কারও একার নয়। যে যা দিয়েছেন, তার হিসাব।','গীতি belongs to no one person. Here is the account of what people have given.'));
@@ -52,7 +65,9 @@ async function creditPage(){
   if(server)return serverGifts();
   title(T('যাঁরা দিয়েছেন','The people who gave'),T('গীতি কারও একার নয়। যে যা দিয়েছেন — একটি কণ্ঠ, একটি শব্দ, একটি ভুল ধরা — সবই এখানে খোলা খাতায় লেখা থাকে।','গীতি belongs to no one person. Every gift — a voice, a word, a correction — is written in this open ledger.'));
   const C=window.CREDIT||{people:[],total:0,accepted:0};
-  const nums=[C.people.length,C.total,C.accepted].map(n=>h('b',{},bn(String(n))));
+  // two sources, one count: the open GitHub ledger, and what was given inside গীতি
+  let gh={p:C.people,n:[C.people.length,C.total,C.accepted]},own={p:[],n:[0,0,0]};
+  const nums=[0,1,2].map(()=>h('b',{}));
   main.append(h('div',{class:'tally'},
     ...[T('জন','people'),T('দান','gifts'),T('সাইটে নেওয়া হয়েছে','taken into the site')]
       .map((l,i)=>h('div',{},nums[i],h('span',{},l)))));
@@ -60,27 +75,31 @@ async function creditPage(){
   const roll=h('p',{class:'roll'});
   const setRoll=p=>{rollH.className=p.length?'':'gone';
     roll.replaceChildren(...p.flatMap((x,i)=>[
-      h('a',{href:'https://github.com/'+x[0],target:'_blank',rel:'noopener'},x[1]||('@'+x[0])),
+      x[0]?h('a',{href:'https://github.com/'+x[0],target:'_blank',rel:'noopener'},x[1]||('@'+x[0])):x[1],
       x[2]>1?h('sup',{},bn(String(x[2]))):'',i<p.length-1?', ':'।']))};
-  setRoll(C.people);
+  const paint=()=>{nums.forEach((b,i)=>b.textContent=bn(String(gh.n[i]+own.n[i])));setRoll([...gh.p,...own.p])};paint();
   main.append(rollH,roll);
   const retally=l=>{const by={};let took=0;
     for(const it of l){const u=(it.user||{}).login;if(!u)continue;by[u]=(by[u]||0)+1;
       if((it.labels||[]).some(x=>x.name==='accepted')||it.state==='closed')took++}
     const p=Object.keys(by).sort((a,b)=>by[b]-by[a]).map(u=>[u,'@'+u,by[u]]);
-    [p.length,l.length,took].forEach((n,i)=>nums[i].textContent=bn(String(n)));
-    setRoll(p)};
+    gh={p,n:[p.length,l.length,took]};paint()};
   main.append(h('h2',{},T('সবশেষ যা এসেছে','What has come in')));
   const list=h('div',{class:'gifts'},h('p',{},T('খাতা খুলছে…','Opening the ledger…')));main.append(list);
+  const mine=h('div',{class:'gifts',hidden:''});
+  if(DROP){list.before(mine);dropGet({a:'list'}).then(d=>{if(!d.items.length)return;
+    const by={};d.items.forEach(x=>x.name&&(by[x.name]=(by[x.name]||0)+1));const p=Object.keys(by).sort((a,b)=>by[b]-by[a]).map(n=>['',n,by[n]]);
+    own={p,n:[p.length,d.total,d.total]};mine.replaceChildren(...d.items.map(dropRow));mine.hidden=false;list.querySelector('.none')?.remove();paint()}).catch(()=>{})}
   GH('issues',{labels:'contribution',state:'all',per_page:'30',sort:'created',direction:'desc'})
     .then(a=>{const l=a.filter(x=>!x.pull_request);
-      list.replaceChildren(...(l.length?l.map(giftRow):[h('p',{},T('এখনো কিছু আসেনি। প্রথমটা আপনারই হোক।','Nothing yet. Let the first one be yours.'))]));
+      list.replaceChildren(...(l.length?l.map(giftRow):!mine.hidden?[]:[h('p',{class:'none'},T('এখনো কিছু আসেনি। প্রথমটা আপনারই হোক।','Nothing yet. Let the first one be yours.'))]));
       if(l.length)retally(l)})
     .catch(()=>{const r=(window.CREDIT||{}).rows||[];list.replaceChildren(...(r.length?r.map(giftRow):[h('p',{},T('খাতাটা এখন আনা গেল না। একটু পরে দেখুন।','Could not fetch the ledger just now. Try again shortly.'))]));
       if(r.length&&!C.people.length)retally(r)});
   main.append(h('div',{class:'wgo'},
     h('a',{href:'#me-share'},T('আপনিও কিছু দিন','Give something too')),
+    ...(DROP?[h('a',{href:'https://drive.google.com/drive/folders/1xWbQNN6oG372VEgAQ2e42LaElVkZsGNB',target:'_blank',rel:'noopener'},T('সব কণ্ঠ গুগল ড্রাইভে','All the voices on Google Drive'))]:[]),
     h('a',{href:`https://github.com/${GREPO}/issues?q=label%3Acontribution`,target:'_blank',rel:'noopener'},T('পুরো খাতা GitHub-এ','The whole ledger on GitHub'))));
-  main.append(h('p',{class:'fine'},T('দান জমা পড়ে একটি খোলা ইস্যুতে, আপনার নিজের GitHub অ্যাকাউন্ট থেকে — তাই কে কী দিয়েছেন সবাই দেখতে পান, আর কৃতিত্বও থাকে আপনারই নামে।','A gift lands as an open issue from your own GitHub account, so everyone can see who gave what, and the credit stays yours.')));
+  main.append(h('p',{class:'fine'},DROP?T('গীতির ভেতর থেকে যা আসে, আগে গোপনে জমা থাকে; যাচাইয়ের পর এখানে দেখা যায়। আগের কিছু দান এসেছে GitHub থেকে।','What is sent from inside গীতি is kept private first and appears here once it has been checked. Some earlier gifts came through GitHub.'):T('দান জমা পড়ে একটি খোলা ইস্যুতে, আপনার নিজের GitHub অ্যাকাউন্ট থেকে — তাই কে কী দিয়েছেন সবাই দেখতে পান, আর কৃতিত্বও থাকে আপনারই নামে।','A gift lands as an open issue from your own GitHub account, so everyone can see who gave what, and the credit stays yours.')));
 }
 TABS.library[1].push(sub('gave',T('যাঁরা দিয়েছেন','Who gave'),creditPage));
