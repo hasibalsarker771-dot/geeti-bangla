@@ -397,3 +397,4 @@ body.plain footer{border-top:1px solid var(--line);padding:18px;text-align:cente
 .gmed audio{width:min(100%,22rem);height:34px;display:block;margin:4px 0}
 .gmed .gimg{max-width:min(100%,14rem);border-radius:4px;display:block;margin:4px 0}
 .glink{font-weight:600;white-space:nowrap}
+.gone{display:none}

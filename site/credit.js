@@ -52,21 +52,32 @@ async function creditPage(){
   if(server)return serverGifts();
   title(T('যাঁরা দিয়েছেন','The people who gave'),T('গীতি কারও একার নয়। যে যা দিয়েছেন — একটি কণ্ঠ, একটি শব্দ, একটি ভুল ধরা — সবই এখানে খোলা খাতায় লেখা থাকে।','গীতি belongs to no one person. Every gift — a voice, a word, a correction — is written in this open ledger.'));
   const C=window.CREDIT||{people:[],total:0,accepted:0};
+  const nums=[C.people.length,C.total,C.accepted].map(n=>h('b',{},bn(String(n))));
   main.append(h('div',{class:'tally'},
-    ...[[C.people.length,T('জন','people')],[C.total,T('দান','gifts')],[C.accepted,T('সাইটে নেওয়া হয়েছে','taken into the site')]]
-      .map(([n,l])=>h('div',{},h('b',{},bn(String(n))),h('span',{},l)))));
-  if(C.people.length){
-    main.append(h('h2',{},T('নামের তালিকা','The roll')));
-    main.append(h('p',{class:'roll'},...C.people.flatMap((p,i)=>[
-      h('a',{href:'https://github.com/'+p[0],target:'_blank',rel:'noopener'},p[1]||('@'+p[0])),
-      p[2]>1?h('sup',{},bn(String(p[2]))):'',i<C.people.length-1?', ':'।'])));
-  }
+    ...[T('জন','people'),T('দান','gifts'),T('সাইটে নেওয়া হয়েছে','taken into the site')]
+      .map((l,i)=>h('div',{},nums[i],h('span',{},l)))));
+  const rollH=h('h2',{class:C.people.length?'':'gone'},T('নামের তালিকা','The roll'));
+  const roll=h('p',{class:'roll'});
+  const setRoll=p=>{rollH.className=p.length?'':'gone';
+    roll.replaceChildren(...p.flatMap((x,i)=>[
+      h('a',{href:'https://github.com/'+x[0],target:'_blank',rel:'noopener'},x[1]||('@'+x[0])),
+      x[2]>1?h('sup',{},bn(String(x[2]))):'',i<p.length-1?', ':'।']))};
+  setRoll(C.people);
+  main.append(rollH,roll);
+  const retally=l=>{const by={};let took=0;
+    for(const it of l){const u=(it.user||{}).login;if(!u)continue;by[u]=(by[u]||0)+1;
+      if((it.labels||[]).some(x=>x.name==='accepted')||it.state==='closed')took++}
+    const p=Object.keys(by).sort((a,b)=>by[b]-by[a]).map(u=>[u,'@'+u,by[u]]);
+    [p.length,l.length,took].forEach((n,i)=>nums[i].textContent=bn(String(n)));
+    setRoll(p)};
   main.append(h('h2',{},T('সবশেষ যা এসেছে','What has come in')));
   const list=h('div',{class:'gifts'},h('p',{},T('খাতা খুলছে…','Opening the ledger…')));main.append(list);
   GH('issues',{labels:'contribution',state:'all',per_page:'30',sort:'created',direction:'desc'})
     .then(a=>{const l=a.filter(x=>!x.pull_request);
-      list.replaceChildren(...(l.length?l.map(giftRow):[h('p',{},T('এখনো কিছু আসেনি। প্রথমটা আপনারই হোক।','Nothing yet. Let the first one be yours.'))]))})
-    .catch(()=>{const r=(window.CREDIT||{}).rows||[];list.replaceChildren(...(r.length?r.map(giftRow):[h('p',{},T('খাতাটা এখন আনা গেল না। একটু পরে দেখুন।','Could not fetch the ledger just now. Try again shortly.'))]))});
+      list.replaceChildren(...(l.length?l.map(giftRow):[h('p',{},T('এখনো কিছু আসেনি। প্রথমটা আপনারই হোক।','Nothing yet. Let the first one be yours.'))]));
+      if(l.length)retally(l)})
+    .catch(()=>{const r=(window.CREDIT||{}).rows||[];list.replaceChildren(...(r.length?r.map(giftRow):[h('p',{},T('খাতাটা এখন আনা গেল না। একটু পরে দেখুন।','Could not fetch the ledger just now. Try again shortly.'))]));
+      if(r.length&&!C.people.length)retally(r)});
   main.append(h('div',{class:'wgo'},
     h('a',{href:'#me-share'},T('আপনিও কিছু দিন','Give something too')),
     h('a',{href:`https://github.com/${GREPO}/issues?q=label%3Acontribution`,target:'_blank',rel:'noopener'},T('পুরো খাতা GitHub-এ','The whole ledger on GitHub'))));
