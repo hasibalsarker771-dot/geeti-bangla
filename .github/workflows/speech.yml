@@ -1,6 +1,6 @@
 # Speaks the sentences again whenever the list of sentences changes. Runs by hand too.
 name: Sentences spoken
-on: {workflow_dispatch: {inputs: {voices: {description: 'which voices', default: 'l'}, fresh: {description: 'read everything again', default: '0'}}}, push: {branches: [main], paths: ['tools/speech/lines.json']}}
+on: {workflow_dispatch: {inputs: {voices: {description: 'which voices', default: 'l'}, fresh: {description: 'read everything again', default: '0'}, again: {description: 'file listing the lines to read again', default: ''}}}, push: {branches: [main], paths: ['tools/speech/lines.json']}}
 permissions: {contents: write}
 concurrency: {group: speech, cancel-in-progress: true}
 jobs:
@@ -13,10 +13,10 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
       - run: |
-          pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu && pip install -q omnivoice soundfile sherpa-onnx
+          pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu && pip install -q omnivoice soundfile sherpa-onnx praat-parselmouth
           command -v ffmpeg >/dev/null || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
           curl -sL https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-streaming-zipformer-bn-vosk-2026-02-09.tar.bz2 | tar xj
       - run: python tools/speech/speak.py ${{ matrix.s }} 18 ${{ inputs.voices || 'l' }}
-        env: {FRESH: "${{ inputs.fresh || '0' }}", STEPS: '32', SPEED: '0.68'}
+        env: {FRESH: "${{ inputs.fresh || '0' }}", STEPS: '24', AGAIN: "${{ inputs.again }}"}
       - uses: actions/upload-artifact@v4
         with: {name: 'clips-${{ matrix.s }}', path: clips}

@@ -7,13 +7,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q numpy soundfile
+      - run: pip install -q numpy soundfile praat-parselmouth
+      - run: command -v ffmpeg >/dev/null || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
       - env: {GH_TOKEN: '${{ github.token }}'}
         run: |
           id=${{ github.event.workflow_run.id || '51746604146' }}
           mkdir -p clips && gh run download $id -p 'clips-*' -D raw && find raw -type f -exec cp {} clips/ \;
           python3 tools/speech/pack.py | tee report.txt
-          python3 tools/speech/ease.py | tee -a report.txt
+          python3 tools/speech/even.py | tee -a report.txt
           zip -q clips.zip clips/* && gh release upload speech-trial clips.zip report.txt --clobber
           git config user.name github-actions && git config user.email 41898282+github-actions[bot]@users.noreply.github.com
           git add site/voice tools/speech/unclear.json && (git diff --cached --quiet || (git commit -qm "Sentences in the natural voice" && git pull -q --rebase && git push -q))
