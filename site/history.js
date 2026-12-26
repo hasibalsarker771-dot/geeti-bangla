@@ -1,62 +1,26 @@
 // ---------- বাংলার ইতিহাস ----------
-const TIMELINE=[
- ['c. 3rd century BCE','An inscription found at Mahasthangarh (Pundranagara) records an early city of North Bengal.'],
- ['c. 600–637','Shashanka rules Gauda, an early independent kingdom of Bengal.'],
- ['c. 750','Gopala founds the Pala dynasty, which rules for about four centuries and supports Buddhist learning.'],
- ['c. 781 onwards','The great monastery at Paharpur (Somapura Mahavihara) flourishes under King Dharmapala.'],
- ['12th century','The Sena dynasty rules Bengal.'],
- ['c. 1204','Bakhtiyar Khalji takes Nadia, beginning Turkic rule.'],
- ['1352','Shamsuddin Ilyas Shah unites Bengal as an independent sultanate.'],
- ['1494–1519','Alauddin Husain Shah’s reign, a high period for Bangla literature.'],
- ['1576','The Mughals defeat the last Karrani sultan and take Bengal.'],
- ['1610','Dhaka becomes the Mughal capital of Bengal.'],
- ['1757','Battle of Plassey: the East India Company defeats Nawab Siraj-ud-Daulah.'],
- ['1770','A great famine kills a very large part of the population.'],
- ['1793','The Permanent Settlement creates a class of zamindar landlords.'],
- ['1831','Titumir’s bamboo fort at Narkelbaria falls to British forces.'],
- ['1857','Revolt against Company rule; the British Crown takes over in 1858.'],
- ['1905','Bengal is partitioned; the Swadeshi movement rises.'],
- ['1911','The partition of Bengal is reversed.'],
- ['1913','Rabindranath Tagore wins the Nobel Prize in Literature.'],
- ['1943','The Bengal famine kills millions.'],
- ['1947','British rule ends; Bengal is divided and the east joins Pakistan.'],
- ['21 February 1952','Police fire on Language Movement protesters in Dhaka.'],
- ['1966','Sheikh Mujibur Rahman presents the Six-Point demand for autonomy.'],
- ['1969','A mass uprising forces President Ayub Khan from power.'],
- ['1970','The Awami League wins a majority in Pakistan’s general election.'],
- ['7 March 1971','Sheikh Mujib’s speech at the Racecourse calls the people to prepare for struggle.'],
- ['25–26 March 1971','The Pakistan army attacks in Dhaka; independence is declared.'],
- ['16 December 1971','Pakistani forces surrender in Dhaka. Victory Day.'],
- ['1972','Bangladesh adopts its constitution.'],
- ['August 1975','Sheikh Mujibur Rahman and most of his family are killed in a military coup.'],
- ['1977–1981','Ziaur Rahman is president until his assassination.'],
- ['1982–1990','General H. M. Ershad rules until a mass movement removes him.'],
- ['1991','Elections restore parliamentary government; Khaleda Zia becomes the first woman prime minister.'],
- ['1996–2001','Sheikh Hasina’s first term as prime minister.'],
- ['1999','UNESCO declares 21 February International Mother Language Day.'],
- ['2001–2006','Khaleda Zia’s government returns.'],
- ['2007–2008','A military-backed caretaker government holds power.'],
- ['2009–2024','Sheikh Hasina’s long second period in office.'],
- ['July–August 2024','A student-led mass uprising, met with deadly force, ends Hasina’s government on 5 August.'],
- ['August 2024','An interim government led by Muhammad Yunus takes office.'],
- ['February 2026','The BNP wins the general election on 12 February; Tarique Rahman becomes prime minister on 17 February.']];
-const ERAS={
- 'প্রাচীন বাংলা · Ancient':['বাংলার প্রাচীন জনপদগুলোর নাম ছিল পুণ্ড্র, বঙ্গ, গৌড়, সমতট, হরিকেল ও রাঢ়।','Early Bengal was a set of regions such as Pundra, Vanga, Gauda, Samatata, Harikela and Radha, not one state. Mahasthangarh and Wari-Bateshwar show early urban life and trade. Shashanka, and later the Palas and Senas, built larger kingdoms. The Charyapada songs come from this world.'],
- 'সুলতানি ও মুঘল · Sultanate and Mughal':['সুলতানি আমলে বাংলা ভাষা রাজদরবারের পৃষ্ঠপোষকতা পায়।','Independent sultans supported Bangla writing, including retellings of the epics. Sufi and Vaishnava movements shaped popular faith and song. Under the Mughals, Bengal became one of the richest provinces, famous for muslin, silk and rice.'],
- 'ঔপনিবেশিক যুগ · Colonial':['পলাশীর যুদ্ধের পর বাংলায় কোম্পানির শাসন শুরু হয়।','Company and then Crown rule changed land, trade and schooling. Famines were severe. The 19th century saw reformers such as Rammohan Roy, Vidyasagar and Begum Rokeya (early 20th century), a modern prose literature, and growing nationalist politics.'],
- 'ভাষা আন্দোলন · Language Movement':['১৯৫২ সালের ২১শে ফেব্রুয়ারি রাষ্ট্রভাষা বাংলার দাবিতে ছাত্ররা প্রাণ দেন।','After 1947 the Pakistani government pushed Urdu as the only state language, although most Pakistanis spoke Bangla. On 21 February 1952 police fired on protesters; Salam, Barkat, Rafiq and Jabbar are among those remembered. Bangla became a state language in the 1956 constitution. The Shaheed Minar honours them.'],
- 'মুক্তিযুদ্ধ · 1971':['১৯৭১ সালে নয় মাসের যুদ্ধে বাংলাদেশ স্বাধীন হয়।','After the army crackdown of 25 March, Bengalis fought a nine-month war, with a government formed at Mujibnagar and India joining in December. The toll is disputed: Bangladesh’s official figure is three million dead, while some researchers estimate far fewer. Around ten million refugees fled to India, and very many women suffered violence. Intellectuals were targeted in December.'],
- 'স্বাধীন বাংলাদেশ · Since 1971':['স্বাধীনতার পর দেশ নানা রাজনৈতিক পরিবর্তনের মধ্য দিয়ে গেছে।','The country has moved between parliamentary government, military rule and caretaker or interim administrations. It has also grown a large garment industry and made big gains in schooling and health. Political events since 2024 are recent, and accounts of them are still debated.']};
-function timeline(){title('বাংলার ইতিহাস','From early cities to today. Dates before 1200 are approximate.');const q=h('input',{type:'search',placeholder:'Search a year or event','aria-label':'Search history'}),out=h('ol',{class:'time'});
+const TIMELINE=[]; // filled in past.js: [year, event], each in the language being read
+// names of people and places, for readers of English
+const NAME_EN={"১৯৪৭, সেপ্টেম্বর":"September 1947","১৯৪৮, ১১ মার্চ":"11 March 1948","১৯৪৮, ২১ ও ২৪ মার্চ":"21 and 24 March 1948","১৯৫২, ২৬ জানুয়ারি":"26 January 1952","১৯৫২, ২১ ফেব্রুয়ারি":"21 February 1952","১৯৫২, ২৩ ফেব্রুয়ারি":"23 February 1952","১৯৫৬":"1956","১৯৯৯":"1999","১ মার্চ":"1 March","২ মার্চ":"2 March","৭ মার্চ":"7 March","২৫ মার্চ":"25 March","২৬ মার্চ":"26 March","১০–১৭ এপ্রিল":"10–17 April","এপ্রিল–জুন":"April–June","২৫ মে":"25 May","১ আগস্ট":"1 August","১৫ আগস্ট":"15 August","সেপ্টেম্বর–নভেম্বর":"September–November","৩ ডিসেম্বর":"3 December","১৪ ডিসেম্বর":"14 December","১৬ ডিসেম্বর":"16 December","১৮ ডিসেম্বর":"18 December","১০ জানুয়ারি ১৯৭২":"10 January 1972","৬ ডিসেম্বর":"6 December","১৫ ডিসেম্বর":"15 December","১১ ডিসেম্বর":"11 December","১৭ ডিসেম্বর":"17 December","মৌর্য ও গুপ্ত":"Maurya and Gupta","গৌড় (শশাঙ্ক)":"Gauda (Shashanka)","পাল":"Pala","সেন":"Sena","দিল্লি ও স্বাধীন সুলতান":"Delhi and the independent sultans","আফগান ও কররানি":"Afghans and Karranis","মুঘল সুবা":"The Mughal province","নবাবি":"The nawabs","কোম্পানি ও ব্রিটিশ রাজ":"The Company and the Raj","পাকিস্তান আমল":"Pakistan","বাংলাদেশ":"Bangladesh","মহাস্থানগড়":"Mahasthangarh","পাহাড়পুর":"Paharpur","উয়ারী-বটেশ্বর":"Wari-Bateshwar","ময়নামতি":"Mainamati","গৌড়":"Gaur","পাণ্ডুয়া":"Pandua","সোনারগাঁও":"Sonargaon","বাগেরহাট":"Bagerhat","ঢাকা":"Dhaka","মুর্শিদাবাদ":"Murshidabad","পলাশী":"Plassey","কলকাতা":"Kolkata","নবদ্বীপ":"Nabadwip","শান্তিনিকেতন":"Santiniketan","চট্টগ্রাম":"Chittagong","রাজশাহী":"Rajshahi","নাচোল":"Nachole","সিলেট":"Sylhet","কুষ্টিয়া":"Kushtia","সুন্দরবন":"Sundarbans","কক্সবাজার":"Cox’s Bazar","বিষ্ণুপুর":"Bishnupur","যশোর":"Jashore","ষাটগম্বুজ মসজিদ":"Sixty Dome Mosque","লালবাগ কেল্লা":"Lalbagh Fort","শিলাইদহ কুঠিবাড়ি":"Shilaidaha Kuthibari","কেন্দ্রীয় শহীদ মিনার":"Central Shaheed Minar","জাতীয় স্মৃতিসৌধ":"National Martyrs’ Memorial","পহেলা বৈশাখ":"Pohela Boishakh","একুশে ফেব্রুয়ারি":"Ekushey February","নবান্ন":"Nabanna","পৌষ সংক্রান্তি":"Poush Sankranti","দুর্গাপূজা":"Durga Puja","ঈদ":"Eid","পহেলা ফাল্গুন":"Pohela Falgun","অমর একুশে বইমেলা":"Amar Ekushey Book Fair","চট্টগ্রাম ও পার্বত্য":"Chittagong and the Hill Tracts","নোয়াখালী, কুমিল্লা":"Noakhali, Cumilla","হবিগঞ্জ, ব্রাহ্মণবাড়িয়া":"Habiganj, Brahmanbaria","সিলেটের পূর্ব":"East of Sylhet","সিলেটের উত্তর":"North of Sylhet","রংপুর, দিনাজপুর":"Rangpur, Dinajpur","রাজশাহী, পাবনা":"Rajshahi, Pabna","কুষ্টিয়া, যশোর":"Kushtia, Jashore","বরিশাল, পটুয়াখালী":"Barishal, Patuakhali","নৌ-কমান্ডো":"Naval commandos","ময়মনসিংহ, টাঙ্গাইল":"Mymensingh, Tangail","বরেন্দ্র / পুণ্ড্র":"Varendra / Pundra","বঙ্গ":"Vanga","সমতট / হরিকেল":"Samatata / Harikela","হরিকেল":"Harikela","রাঢ় / গৌড়":"Rarh / Gauda","সমতট":"Samatata","চণ্ডীদাস":"Chandidas","শ্রীচৈতন্য":"Sri Chaitanya","আলাওল":"Alaol","লালন শাহ":"Lalon Shah","রামমোহন রায়":"Rammohan Roy","ঈশ্বরচন্দ্র বিদ্যাসাগর":"Ishwar Chandra Vidyasagar","মাইকেল মধুসূদন দত্ত":"Michael Madhusudan Dutt","বঙ্কিমচন্দ্র চট্টোপাধ্যায়":"Bankim Chandra Chattopadhyay","স্বর্ণকুমারী দেবী":"Swarnakumari Devi","জগদীশচন্দ্র বসু":"Jagadish Chandra Bose","রবীন্দ্রনাথ ঠাকুর":"Rabindranath Tagore","শরৎচন্দ্র চট্টোপাধ্যায়":"Sarat Chandra Chattopadhyay","রোকেয়া সাখাওয়াত হোসেন":"Rokeya Sakhawat Hossain","মুহম্মদ শহীদুল্লাহ্‌":"Muhammad Shahidullah","সুকুমার রায়":"Sukumar Ray","সুনীতিকুমার চট্টোপাধ্যায়":"Suniti Kumar Chatterji","কাজী নজরুল ইসলাম":"Kazi Nazrul Islam","জীবনানন্দ দাশ":"Jibanananda Das","জসীমউদ্‌দীন":"Jasimuddin","মানিক বন্দ্যোপাধ্যায়":"Manik Bandyopadhyay","সুফিয়া কামাল":"Sufia Kamal","জয়নুল আবেদিন":"Zainul Abedin","সত্যজিৎ রায়":"Satyajit Ray","শামসুর রাহমান":"Shamsur Rahman","জাহানারা ইমাম":"Jahanara Imam","হুমায়ূন আহমেদ":"Humayun Ahmed"};
+const nameOf=n=>typeof ui!=='undefined'&&ui!=='bn'&&NAME_EN[n.normalize('NFC')]||n;
+for(const k of Object.keys(NAME_EN))NAME_EN[k.normalize('NFC')]=NAME_EN[k];
+const ERAS=[
+ ['প্রাচীন বাংলা','Ancient Bengal','বাংলার প্রাচীন জনপদগুলোর নাম ছিল পুণ্ড্র, বঙ্গ, গৌড়, সমতট, হরিকেল ও রাঢ়। তখনো এক দেশ হয়নি। মহাস্থানগড় ও উয়ারী-বটেশ্বরে নগর আর বাণিজ্যের চিহ্ন মিলেছে। শশাঙ্ক, তারপর পাল ও সেন রাজারা বড় রাজ্য গড়েন। চর্যাপদের গান এই সময়েরই।','Early Bengal was a set of regions such as Pundra, Vanga, Gauda, Samatata, Harikela and Rarh, not one state. Mahasthangarh and Wari-Bateshwar show early urban life and trade. Shashanka, and later the Palas and Senas, built larger kingdoms. The Charyapada songs come from this world.'],
+ ['সুলতানি ও মুঘল আমল','Sultanate and Mughal Bengal','স্বাধীন সুলতানেরা বাংলায় লেখার পৃষ্ঠপোষক ছিলেন, রামায়ণ-মহাভারতের বাংলা রূপও এই সময়ে হয়। সুফি ও বৈষ্ণব সাধকেরা মানুষের বিশ্বাস আর গান বদলে দেন। মুঘল আমলে মসলিন, রেশম আর চালের জন্য বাংলা হয়ে ওঠে সবচেয়ে ধনী সুবাগুলোর একটি।','Independent sultans supported Bangla writing, including retellings of the epics. Sufi and Vaishnava movements shaped popular faith and song. Under the Mughals, Bengal became one of the richest provinces, famous for muslin, silk and rice.'],
+ ['ঔপনিবেশিক যুগ','The colonial age','পলাশীর পরে কোম্পানি, তারপর ব্রিটিশ রাজ। জমি, বাণিজ্য আর শিক্ষা বদলে যায়, দুর্ভিক্ষ আসে বারবার। উনিশ শতকে রামমোহন ও বিদ্যাসাগর সমাজ সংস্কার করেন, বিশ শতকের গোড়ায় রোকেয়া মেয়েদের শিক্ষার পথ খোলেন। আধুনিক গদ্য দাঁড়ায়, জাতীয়তাবাদী রাজনীতি জোরালো হয়।','Company and then Crown rule changed land, trade and schooling. Famines were severe. The 19th century saw reformers such as Rammohan Roy and Vidyasagar, and early in the 20th Begum Rokeya opened the way for girls\u2019 education. A modern prose literature grew, and nationalist politics with it.'],
+ ['ভাষা আন্দোলন','The Language Movement','পাকিস্তানের বেশির ভাগ মানুষ বাংলায় কথা বললেও ১৯৪৭-এর পরে সরকার শুধু উর্দুকে রাষ্ট্রভাষা করতে চায়। ১৯৫২ সালের ২১ ফেব্রুয়ারি পুলিশ মিছিলে গুলি চালায়। সালাম, বরকত, রফিক, জব্বারসহ কয়েকজন শহীদ হন। ১৯৫৬ সালের সংবিধানে বাংলা রাষ্ট্রভাষার মর্যাদা পায়। শহীদ মিনার তাঁদের স্মরণে।','After 1947 the Pakistani government pushed Urdu as the only state language, although most Pakistanis spoke Bangla. On 21 February 1952 police fired on protesters; Salam, Barkat, Rafiq and Jabbar are among those remembered. Bangla became a state language in the 1956 constitution. The Shaheed Minar honours them.'],
+ ['মুক্তিযুদ্ধ','The Liberation War','২৫ মার্চের গণহত্যার পরে নয় মাস যুদ্ধ চলে। মুজিবনগরে সরকার গঠিত হয়, ডিসেম্বরে ভারত যোগ দেয়। সরকারি হিসাবে শহীদ ত্রিশ লাখ, কোনো কোনো গবেষকের হিসাব অনেক কম। প্রায় এক কোটি মানুষ ভারতে আশ্রয় নেন, বহু নারী নির্যাতনের শিকার হন। ডিসেম্বরে বেছে বেছে বুদ্ধিজীবীদের হত্যা করা হয়।','After the army crackdown of 25 March, Bengalis fought a nine-month war, with a government formed at Mujibnagar and India joining in December. The toll is disputed: Bangladesh\u2019s official figure is three million dead, while some researchers estimate far fewer. Around ten million refugees fled to India, and very many women suffered violence. Intellectuals were targeted in December.'],
+ ['স্বাধীন বাংলাদেশ','Independent Bangladesh','স্বাধীনতার পরে দেশ সংসদীয় গণতন্ত্র, সামরিক শাসন আর তত্ত্বাবধায়ক ও অন্তর্বর্তী সরকারের ভেতর দিয়ে গেছে। একই সঙ্গে পোশাকশিল্প বড় হয়েছে, শিক্ষা ও স্বাস্থ্যে বড় উন্নতি এসেছে। ২০২৪ সালের পরের ঘটনাগুলো এখনো টাটকা, তা নিয়ে তর্কও চলছে।','The country has moved between parliamentary government, military rule and caretaker or interim administrations. It has also grown a large garment industry and made big gains in schooling and health. Political events since 2024 are recent, and accounts of them are still debated.']];
+function timeline(){title(T('কালপঞ্জি','Timeline'),T('প্রাচীন নগর থেকে আজ পর্যন্ত। ১২০০ সালের আগের তারিখগুলো আনুমানিক।','From early cities to today. Dates before 1200 are approximate.'));const q=h('input',{type:'search',placeholder:T('সাল বা ঘটনা খুঁজুন','Search a year or event'),'aria-label':T('ইতিহাসে খুঁজুন','Search history')}),out=h('ol',{class:'time'});
   const draw=()=>out.replaceChildren(...TIMELINE.filter(r=>r.join(' ').toLowerCase().includes(q.value.toLowerCase())).map(([y,t])=>h('li',{},h('b',{},y),h('span',{},t))));q.oninput=draw;main.append(q,out);draw()}
-function eras(){title('যুগে যুগে · Era by era',T('প্রতিটি যুগের সংক্ষিপ্ত কথা, সঙ্গে সেকালের একটি ছবি।','A short account of each age, with a picture of the time.'));
-  for(const[k,[bn,en]]of Object.entries(ERAS)){
+function eras(){title(T('যুগে যুগে','Era by era'),T('প্রতিটি যুগের সংক্ষিপ্ত কথা, সঙ্গে সেকালের একটি ছবি।','A short account of each age, with a picture of the time.'));
+  for(const[k,ken,txt,en]of ERAS){
     const pic=window.eraArt?window.eraArt(k):null;
-    const d=h('details',{class:'card gap era'},h('summary',{},k));
+    const d=h('details',{class:'card gap era'},h('summary',{},T(k,ken)));
     if(pic)d.append(pic);
-    d.append(h('p',{class:'bn'},bn),h('p',{},en));
+    d.append(h('p',{},T(txt,en)));
     main.append(d)}
-  main.append(small(T('ছবিগুলো গীতির নিজের আঁকা — কোনো ছবি ধার করা হয়নি।','The pictures are drawn by গীতি itself; none is borrowed.')))}
+  main.append(small(T('ছবিগুলো গীতির নিজের আঁকা, কোনো ছবি ধার করা হয়নি।','The pictures are drawn by গীতি itself; none is borrowed.')))}
 
 // ---------- wire up the tabs ----------
 delete LIB.books;delete LIB.history;

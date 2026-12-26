@@ -20,7 +20,7 @@ Use it without an account. Log in to keep your progress on every device and to s
 
 Audio is computer-generated. Dialect spellings are approximate.
 
-COPYRIGHT: © 2026 গীতি (Geeti)
+COPYRIGHT: © 2026 Al Hasib Rizon
 LICENCE: https://geeti-bangla.github.io/licence.html
 
 CATEGORY: Education      PRICE: Free      ADS: None
