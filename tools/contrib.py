@@ -15,7 +15,7 @@ while page<=10:
     for i in b:
         if 'pull_request' in i:continue
         kinds=[l['name'] for l in i.get('labels',[]) if l['name']!='contribution']
-        rows.append({'n':i['number'],'t':i['title'],'k':kinds[0] if kinds else '','u':(i.get('user') or {}).get('login',''),
+        rows.append({'n':i['number'],'t':i['title'],'b':(i.get('body') or '')[:900],'k':kinds[0] if kinds else '','u':(i.get('user') or {}).get('login',''),
             'a':(i.get('user') or {}).get('avatar_url',''),'s':i['state'],'r':i.get('state_reason') or '',
             'd':i['created_at'][:10],'c':i.get('comments',0)})
     page+=1
@@ -26,7 +26,7 @@ who=[{'u':u,'n':n,'a':next((r['a'] for r in rows if r['u']==u),'')} for u,n in s
 # the shape the site's register reads
 import datetime
 people=[[w['u'],'@'+w['u'],w['n']] for w in who]
-full=[{'number':r['n'],'title':r['t'],'html_url':f"https://github.com/{REPO}/issues/{r['n']}",
+full=[{'number':r['n'],'title':r['t'],'body':r.get('b',''),'html_url':f"https://github.com/{REPO}/issues/{r['n']}",
        'state':r['s'],'created_at':r['d']+'T00:00:00Z','user':{'login':r['u']},
        'labels':[{'name':'contribution'}]+([{'name':r['k']}] if r['k'] else [])} for r in rows[:40]]
 out={'people':people,'total':len(rows),'accepted':sum(1 for r in rows if r['s']!='open'),
