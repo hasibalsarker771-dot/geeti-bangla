@@ -37,8 +37,10 @@ for(const [vid,[chan,title,secs,tag]] of Object.entries(raw)){
   const q=(tag||'').split(',').map(t=>t.replace(/^q:/,'')).find(t=>OLD[t]||GENRE[t]);
   if(byId.has(vid)){ if(q&&OLD[q]){const r=byId.get(vid);if(r[3]===''||r[3]==null){r[3]=String(artIdx(q));touched++}} continue}
   if(!q)continue;                       // only the old-music searches add new songs here
-  const t=(title||'').replace(/\s*[\|\-–]\s*(Official|Lyrical|Full Song|Audio|Video).*$/i,'').trim();
-  if(!t||secs<40||secs>2400)continue;
+  let t=(title||'').replace(/\s*[\|\-–]\s*(Official|Lyrical|Full Song|Audio|Video).*$/i,'').trim();
+  if(/jukebox|best of|nonstop|non stop|full album|collection|audio juke|all songs|hit songs|superhit|mashup/i.test(t))continue;
+  if(!t||secs<40||secs>900)continue;
+  t=t.replace(/\|/g,' \u00b7 ').replace(/\s+/g,' ').trim();   // a pipe would split the row in two
   const bn=bnRe.test(t)?t.split(/\s*[\|\(]/)[0].trim():'';
   const en=bnRe.test(t)?(t.match(/[A-Za-z][A-Za-z '’,.\-]{3,}/)||[''])[0].trim():t;
   const li=labIdx(chan);
@@ -47,7 +49,8 @@ for(const [vid,[chan,title,secs,tag]] of Object.entries(raw)){
   const city=OLD[q]?OLD[q][1]:meta[1];
   const era=OLD[q]?OLD[q][2]:'';
   const kind=OLD[q]?OLD[q][3]:(GENRE[q]||'');
-  ROWS.push([vid,bn,en,ai,li>=0?String(li):'',String(secs||0),city,era,kind,'']);
+  const clean=x=>String(x||'').replace(/\|/g,' \u00b7 ').replace(/\s+/g,' ').trim();
+  ROWS.push([vid,clean(bn),clean(en),ai,li>=0?String(li):'',String(secs||0),city,era,kind,'']);
   byId.set(vid,ROWS[ROWS.length-1]);added++;
 }
 const out='// Songs: titles and video ids only. Nothing is copied; each song plays from the channel that published it.\n'

@@ -17,7 +17,9 @@ const TAPES=[
 ['kb','কলকাতার জীবনমুখী, নব্বই','Kolkata songwriters of the 90s','মহীনের ঘোড়াগুলি, সুমন, নচিকেতা, অঞ্জন','Mohiner Ghoraguli, Suman, Nachiketa, Anjan','#5b3a8c','ট্রাম',x=>x.city==='K'&&x.era==='80'],
 ['k0','কলকাতা, দুই হাজার থেকে','Kolkata from the 2000s','ফসিলস, ভূমি, চন্দ্রবিন্দু ও বাংলা সিনেমা','Fossils, Bhoomi, Chandrabindoo and film songs','#ee7623','তবলা',x=>x.city==='K'&&x.era==='00'],
 ['kn','কলকাতা, এই সময়','Kolkata now','অনুপম, অরিজিৎ, ইমন, সোমলতা','Anupam, Arijit, Iman, Somlata','#1b2a33','ছাতা',x=>x.city==='K'&&x.era==='10'],
-['kg','কলকাতার স্বর্ণযুগ','Kolkata’s golden era','হেমন্ত, মান্না, কিশোর, লতা, সন্ধ্যা','Hemanta, Manna, Kishore, Lata, Sandhya','#b9562f','হারিকেন',x=>x.city==='K'&&x.era==='60'&&x.kind!=='r'&&x.kind!=='f'],
+['kg','কলকাতার স্বর্ণযুগ','Kolkata’s golden era','হেমন্ত, মান্না, কিশোর, লতা, সন্ধ্যা','Hemanta, Manna, Kishore, Lata, Sandhya','#b9562f','হারিকেন',x=>x.city==='K'&&['50','60'].includes(x.era)&&x.kind!=='r'&&x.kind!=='f'],
+['gr','গ্রামোফোনের যুগ','The gramophone years','কে মল্লিক, আঙুরবালা, ইন্দুবালা, কমলা ঝরিয়া, কানন দেবী','K Mallick, Angurbala, Indubala, Kamala Jharia, Kanan Devi','#6b5330','কলস',x=>['20','30','40'].includes(x.era)],
+['dg','ঢাকার স্বর্ণযুগ','Dhaka’s golden era','আব্বাসউদ্দীন, আব্দুল আলীম, ফিরোজা বেগম, নীনা হামিদ','Abbasuddin, Abdul Alim, Firoza Begum, Nina Hamid','#0a6b5a','ইলিশ',x=>x.city==='D'&&['40','50','60'].includes(x.era)],
 ['fo','লোকগান, বাউল ও লালন','Folk, Baul and Lalon','মাটির গান, দুই বাংলার','Songs of the soil from both Bengals','#3f7d3a','একতারা',x=>x.kind==='f'],
 ['rn','রবীন্দ্র ও নজরুল','Tagore and Nazrul','দুই কবির গান, নানা কণ্ঠে','Songs of the two poets, in many voices','#7a3419','শিউলি',x=>x.kind==='r'||x.kind==='n']];
 const tape=(t,on)=>{const b=h('button',{class:'tape','aria-pressed':String(!!on),style:`--c:${t[5]}`});b.innerHTML=`<span class="lab"><b></b><i></i></span><span class="win"><span class="reel"></span><span class="reel"></span></span><span class="ob">${objSvg(t[6])}</span>`;b.querySelector('b').textContent=T(t[1],t[2]);b.querySelector('i').textContent=T(t[3],t[4]);return b};
