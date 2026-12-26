@@ -10,33 +10,67 @@ body{display:grid;grid-template-rows:46px 1fr;border-top:3px solid #d3152f}
 #k .w{flex:1.5;max-width:none;background:#c9d6d0;font-size:15px}#k .sp{flex:5;max-width:none;font-size:14px;color:#4c5e57}#k .go{background:#004d38;color:#fff}#k button.d,#s button.d{background:#d3152f!important;color:#fff!important}#k .lock{background:#004d38;color:#fff}
 @media(prefers-color-scheme:dark){html,body{background:#111c18;color:#e9efec}#k button{background:#2a3934;box-shadow:none}#k .w{background:#1d2a26}#s button{border-color:#2f3f39}#s small,#k .sp{color:#9fb0a9}}
 </style></head><body><div id="s"></div><div id="k"></div>
-<script src="kbcore.js"></script><script src="kb-model.js"></script><script>
+<script src="kbcore.js"></script><script src="kblayouts.js"></script><script src="kb-model.js"></script><script>
 const $=s=>document.querySelector(s),K=window.Keys||{compose(t){console.log('compose',t)},commit(t){console.log('commit',t)},back(){},enter(){},next(){},tap(){},before(){return''}};
 let buf='',mode='bn',shift=0,plain=false,undo=null,memo='';const BN=/[\u0980-\u09e3]+\s*$/;
 const LAY={abc:['qwertyuiop','asdfghjkl','⇧zxcvbnm⌫'],num:['1234567890','@#৳&_-+()/','=*"\':;!?⌫'],bn1:['া ি ী ু ূ ৃ ে ৈ ো ৌ','ক খ গ ঘ ঙ চ ছ জ ঝ ঞ','ট ঠ ড ঢ ণ ত থ দ ধ ন','প ফ ব ভ ম য র ল শ ⌫'],bn2:['অ আ ই ঈ উ ঊ ঋ এ ঐ ও','ঔ ষ স হ ড় ঢ় য় ৎ ং ঃ','ঁ ্ ্য ্র র্ ক্ষ জ্ঞ ঞ্চ ঙ্গ ।','০ ১ ২ ৩ ৪ ৫ ৬ ৭ ৮ ⌫']};
 let page='abc';
+const LAYS=()=>window.KBLAYOUTS||{};
+let layId=(()=>{try{return localStorage.getItem('geeti-ime-lay')||'easy'}catch{return 'easy'}})();
+let word='',lvl=0;
+const QR=['qwertyuiop','asdfghjkl;','zxcvbnm,./'];
+function cycleLay(){const ids=Object.keys(LAYS());if(!ids.length)return;
+  layId=ids[(ids.indexOf(layId)+1)%ids.length];
+  try{localStorage.setItem('geeti-ime-lay',layId)}catch{}
+  if(page!=='lay'){page='lay'}
+  lvl=0;word='';K.tap();keys();strip()}
+const layRows=()=>{const L=LAYS()[layId];if(!L)return null;
+  return QR.map(r=>[...r].map(k=>{const e=L.map[k];return (e&&(e[lvl]||e[0]))||''}))};
 let pv='';
 function look(){const m=(K.before()||'').match(BN);pv=m?m[0].trim().normalize('NFC'):memo}const prev=()=>buf?pv:memo;
 function strip(){const s=$('#s');let l=[];if(plain||mode==='en'){s.replaceChildren(Object.assign(document.createElement('small'),{textContent:plain?'গীতি AI':'English'}));return}
-  l=buf?GKB.suggest(buf,prev(),7):GKB.next(prev(),7);s.replaceChildren(...l.map((w,i)=>{const b=document.createElement('button');b.textContent=w;if(buf&&!i)b.className='on';b.onclick=()=>{pick(w)};return b}));s.scrollLeft=0;if(!l.length)s.append(Object.assign(document.createElement('small'),{textContent:'যেভাবে শোনেন সেভাবে লিখুন: ami bhalo achi'}))}
-function pick(w){K.tap();K.commit(w+' ');GKB.learn(w);undo=buf?{t:buf,w}:null;buf='';memo=w;strip()}
+  l=page==='lay'?(word?GKB.bnSuggest(word,prev(),7):GKB.next(prev(),7)):(buf?GKB.suggest(buf,prev(),7):GKB.next(prev(),7));s.replaceChildren(...l.map((w,i)=>{const b=document.createElement('button');b.textContent=w;if(buf&&!i)b.className='on';b.onclick=()=>{pick(w)};return b}));s.scrollLeft=0;if(!l.length)s.append(Object.assign(document.createElement('small'),{textContent:'যেভাবে শোনেন সেভাবে লিখুন: ami bhalo achi'}))}
+function pick(w){K.tap();
+  if(page==='lay'&&word){for(let i=0;i<word.length;i++)K.back();K.commit(w+' ');GKB.learn(w);word='';memo=w;undo=null;return strip()}
+  K.commit(w+' ');GKB.learn(w);undo=buf?{t:buf,w}:null;buf='';memo=w;strip()}
 function flush(after){if(buf){const w=GKB.suggest(buf,prev(),1)[0]||buf;K.commit(w+after);GKB.learn(w);undo=after===' '?{t:buf,w}:null;buf='';memo=w}else if(after){K.commit(after);undo=null;if(after!==' ')memo=''}strip()}
 const live=()=>K.compose(buf?(GKB.suggest(buf,prev(),1)[0]||buf):'');
 function press(k){K.tap();
   if(k==='⇧'){shift=shift?0:1;return keys()}
   if(k==='⌫'){if(buf){buf=buf.slice(0,-1);live()}else if(undo&&(K.before()||'').endsWith(undo.w+' ')){for(let i=0;i<undo.w.length+1;i++)K.back();buf=undo.t;undo=null;setTimeout(()=>{look();live()},80)}else{K.back();undo=null;memo=''}return strip()}
+  if(page==='lay'){
+    if(k==='shift'){lvl=lvl===1?0:1;return keys()}
+    if(k==='more'){lvl=lvl===2?0:2;return keys()}
+    if(k==='⌫'){if(word)word=word.slice(0,-1);K.back();return strip()}
+    if(k==='space'){if(word)GKB.learn(word);word='';memo='';K.commit(' ');return strip()}
+    if(k==='enter'){word='';return K.enter()}
+    if(k==='globe'){word='';return K.next()}
+    if(k==='letters'){word='';page='bn1';lvl=0;keys();return strip()}
+    if(k==='page'){word='';page='num';keys();return strip()}
+    if(k==='lang'){word='';mode=mode==='bn'?'en':'bn';page='abc';keys();return strip()}
+    if(k===''){return}
+    if(!word)look();
+    K.commit(k);
+    if(/[\u0980-\u09ff]/.test(k))word+=k;else word='';
+    if(lvl===1){lvl=0;keys()}
+    return strip()}
   if(k==='space')return plain||mode==='en'?K.commit(' '):flush(' ');
   if(k==='enter'){if(buf)flush('');return K.enter()}
   if(k==='lang'){if(buf)flush('');mode=mode==='bn'?'en':'bn';keys();return strip()}
-  if(k==='page'){page=page==='num'?'abc':'num';return keys()}if(k==='letters'){if(buf)flush('');page=page==='bn1'?'bn2':page==='bn2'?'abc':'bn1';return keys()}
+  if(k==='page'){page=page==='num'?'abc':'num';return keys()}if(k==='letters'){if(buf)flush('');page=page==='abc'?(layRows()?'lay':'bn1'):page==='bn1'?'bn2':'abc';lvl=0;word='';keys();return strip()}
   if(k==='globe'){if(buf)flush('');return K.next()}
   if(page==='abc'){const c=shift?k.toUpperCase():k;if(shift){shift=0;keys()}if(plain||mode==='en')return K.commit(c);if(!buf)look();buf+=c;live();return strip()}
   if(/\d/.test(k)&&!plain&&mode==='bn')k='০১২৩৪৫৬৭৮৯'[k];
   if(buf)flush('');K.commit(k);memo='';strip()}
-function keys(){const rows=LAY[page].map(r=>r.includes(' ')?r.split(' '):[...r]),mk=(t,k,c)=>{const b=document.createElement('button');b.textContent=t;b.className=c||'';let rep,tm;const up=()=>{b.classList.remove('d');clearTimeout(tm);clearInterval(rep)};b.onpointerdown=e=>{e.preventDefault();b.classList.add('d');press(k);if(k==='⌫')tm=setTimeout(()=>rep=setInterval(()=>press(k),60),380)};b.onpointerup=b.onpointerleave=b.onpointercancel=up;b.setAttribute('aria-label',k);return b};
+function keys(){const rows=page==='lay'?(layRows()||[]):LAY[page].map(r=>r.includes(' ')?r.split(' '):[...r]),mk=(t,k,c)=>{const b=document.createElement('button');b.textContent=t;b.className=c||'';let rep,tm,held=false;const up=e=>{b.classList.remove('d');clearTimeout(tm);clearInterval(rep);if(k==='letters'&&e&&e.type==='pointerup'&&!held)press(k);held=false};b.onpointerdown=e=>{e.preventDefault();b.classList.add('d');held=false;
+    if(k==='letters'){tm=setTimeout(()=>{held=true;cycleLay()},500);return}
+    press(k);
+    if(k==='⌫')tm=setTimeout(()=>rep=setInterval(()=>press(k),60),380)};b.onpointerup=b.onpointerleave=b.onpointercancel=up;b.setAttribute('aria-label',k);return b};
   const row=l=>{const d=document.createElement('div');d.append(...l);return d};
   $('#k').replaceChildren(...rows.map(r=>row(r.map(k=>mk(/^[\u09be-\u09cd\u0981-\u0983]/.test(k)?'◌'+k:shift&&page==='abc'?k.toUpperCase():k,k,(k==='⇧'||k==='⌫'?'w ':'')+(k==='⇧'&&shift?'lock':'')+(/[\u0980-\u09ff]/.test(k)?'bn':''))))),
-   row([mk(page==='num'?'abc':'১২৩','page','w'),mk('কখ','letters','w'+(page[0]==='b'?' lock':'')),mk('🌐','globe','w'),mk(mode==='bn'?'বাংলা':'English','space','sp'),mk(mode==='bn'?'EN':'বাং','lang','w'),mk('।','।','bn'),mk('↵','enter','w go')]))}
-window.start=(p,n)=>{plain=p;page=n?'num':'abc';buf='';undo=null;memo='';shift=0;keys();strip()};
+   page==='lay'
+     ? row([mk('⇧','shift','w'+(lvl===1?' lock':'')),mk('কখ','letters','w lock'),mk('…','more','w'+(lvl===2?' lock':'')),mk(LAYS()[layId]?LAYS()[layId].bn:'গীতি','space','sp'),mk('⌫','⌫','w'),mk('↵','enter','w go')])
+     : row([mk(page==='num'?'abc':'১২৩','page','w'),mk('কখ','letters','w'+(page[0]==='b'?' lock':'')),mk('🌐','globe','w'),mk(mode==='bn'?'বাংলা':'English','space','sp'),mk(mode==='bn'?'EN':'বাং','lang','w'),mk('।','।','bn'),mk('↵','enter','w go')]))}
+window.start=(p,n)=>{plain=p;page=n?'num':'abc';buf='';undo=null;memo='';shift=0;lvl=0;word='';keys();strip()};
 GKB.load(window.KBM);start(false,false);
 </script></body></html>
