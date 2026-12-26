@@ -2,6 +2,7 @@
  "name": "geeti-mobile",
  "version": "1.0.0",
  "private": true,
+ "license": "SEE LICENSE IN ../LICENSE",
  "description": "Geeti for Android and iPhone",
  "scripts": {
   "sync": "node set-server.js && cap sync",

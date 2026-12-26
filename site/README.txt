@@ -15,7 +15,9 @@ HUMAN VOICE
 Record in the Voice tab, export voices.js and replace the file here.
 
 RIGHTS AND ACCURACY
-- Classic books: bongboi collection, github.com/eedeidk/bongboi, CC BY-NC 4.0. Credit it, and do not sell the app or run ads with these books inside. Remove the books folder and books.js entries if you go commercial.
+- © 2026 গীতি. All rights reserved for our own code, design, writing, layouts and name. See LICENSE and THIRD-PARTY.md in the repository, or licence.html here.
+- Books b01 onwards: Bengali Wikisource, CC BY-SA 4.0.
+- Classic books k000 to k130: bongboi collection, github.com/eedeidk/bongboi, CC BY-NC 4.0. Credit it, and do not sell the app or run ads with these books inside. Remove the books folder and books.js entries if you go commercial.
 - Fonts: Tiro Bangla and Hind Siliguri, SIL Open Font License.
 - Pictures: Microsoft Fluent Emoji, MIT. Icons: Lucide, ISC.
 - Voice: Coqui VITS Bengali model; check its licence before commercial use.
