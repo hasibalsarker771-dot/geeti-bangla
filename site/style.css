@@ -299,3 +299,80 @@ body.kid .fine{font-size:.95rem}
 .wgo{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin:22px 0 8px}
 .wgo a{font-weight:600}
 .wgo small{color:var(--soft);flex-basis:100%}
+
+/* the gift register */
+.tally{display:flex;flex-wrap:wrap;gap:28px;margin:18px 0 6px;padding-bottom:16px;border-bottom:2.5px solid var(--ink)}
+.tally div{display:flex;flex-direction:column;gap:2px}
+.tally b{font-family:var(--serif);font-size:2rem;line-height:1;font-variant-numeric:tabular-nums}
+.tally span{color:var(--soft);font-size:.9rem}
+.roll{max-width:36rem;line-height:2.1;font-family:var(--serif);font-size:1.05rem}
+.roll sup{font-size:.62em;color:var(--soft);margin-left:1px}
+.gifts{display:grid;gap:0;border-top:1px solid var(--line);max-width:40rem}
+.gift{display:grid;grid-template-columns:auto 1fr auto auto;gap:12px;align-items:center;
+  padding:10px 4px;border-bottom:1px dotted var(--line);text-decoration:none;color:inherit}
+.gift:hover,.gift:focus-visible{background:var(--mist);outline:none}
+.gift .gt{display:flex;flex-direction:column;min-width:0}
+.gift .gt b{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gift .gt small,.gift .gw{color:var(--soft);font-size:.85rem}
+.mark{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:.72rem;font-weight:700;
+  background:hsl(var(--h) 46% 90%);color:hsl(var(--h) 60% 26%);border:1.5px solid hsl(var(--h) 46% 72%)}
+.stamp{font-size:.72rem;padding:3px 9px;border-radius:40px;white-space:nowrap;border:1.5px solid}
+.stamp.took{color:var(--green);border-color:var(--green)}
+.stamp.read{color:var(--soft);border-color:var(--line)}
+@media(max-width:620px){.gift{grid-template-columns:auto 1fr auto}.gift .gw{display:none}}
+
+/* the ledger of gifts */
+.ctotal{font-family:var(--serif);font-size:1.1rem}
+.cwall{display:flex;flex-wrap:wrap;gap:10px 18px;margin:8px 0 22px}
+.cperson{display:flex;align-items:center;gap:9px;text-decoration:none;color:inherit;padding:6px 12px 6px 6px;border:1px solid var(--line);border-radius:40px}
+.cperson:hover{background:var(--mist)}
+.cperson img{border-radius:50%;display:block}
+.cinit{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--mist);font-weight:700}
+.cperson small{color:var(--soft);font-variant-numeric:tabular-nums}
+.clist{display:grid;border-top:1px solid var(--line)}
+.crow{display:grid;grid-template-columns:30px 1fr 9rem 7rem 6rem 7rem;gap:10px 14px;align-items:baseline;
+  padding:11px 6px;border-bottom:1px dotted var(--line);text-decoration:none;color:inherit}
+.crow:hover,.crow:focus-visible{background:var(--mist);outline:none}
+.crow b{font-weight:600}
+.crow .cobj{align-self:center}
+.crow .cobj svg{width:26px;height:26px;display:block}
+.crow .cwho,.crow .ckind,.crow .cday{color:var(--soft);font-size:.9rem}
+.cstate{font-size:.85rem;font-weight:600}
+.cstate.wait{color:var(--alta)}
+.cstate.done{color:var(--green)}
+@media(max-width:760px){.crow{grid-template-columns:30px 1fr auto;row-gap:3px}
+ .crow .cwho,.crow .ckind,.crow .cday{grid-column:2/-1;display:inline}
+ .crow .cday{display:none}}
+
+/* the atlas */
+.plates{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px}
+.plate{font:inherit;font-weight:600;padding:8px 15px;border:1.5px solid var(--line);background:var(--paper);border-radius:40px;cursor:pointer}
+.plate[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.atlas{margin:0}
+.atlas .mapbox{border:1px solid var(--line);border-radius:4px;overflow:hidden;background:#dceef2}
+.atlas svg{display:block;width:100%;height:auto}
+figcaption{color:var(--soft);margin:8px 0 2px;max-width:34rem}
+.dvl.jana{font-size:23px;letter-spacing:.02em}
+.dvl{font-family:var(--serif);font-size:19px;fill:#44524c;text-anchor:middle;paint-order:stroke;stroke:#f3efe4;stroke-width:4px}
+.rvl{font-size:17px;fill:#1d5b70;text-anchor:middle;paint-order:stroke;stroke:#dceef2;stroke-width:4px;font-weight:600}
+.sea{font-size:22px;fill:#2b6f73;text-anchor:middle;letter-spacing:.06em}
+.site circle{fill:var(--alta);stroke:#fff;stroke-width:2;cursor:pointer}
+.site text{font-size:16px;fill:#2b2017;paint-order:stroke;stroke:#f3efe4;stroke-width:4px}
+.site.on circle{fill:var(--green);r:11}
+.sect circle{fill:#1b2a33;opacity:.9}
+.sect text{fill:#fff;font-size:17px;font-weight:700;text-anchor:middle}
+.freed circle{fill:var(--alta)}
+.freed text{font-size:15px;fill:#7a1020;text-anchor:middle;paint-order:stroke;stroke:#f3efe4;stroke-width:4px;font-weight:600}
+.sectlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(14rem,1fr));gap:4px 16px;margin:12px 0}
+.sectlist span{display:flex;gap:8px}
+.sectlist b{min-width:1.4rem;text-align:right;color:var(--soft)}
+.mapinfo{min-height:2.6rem;margin:8px 0}
+.mapinfo b{font-family:var(--serif);margin-right:8px}
+
+/* the story of the language */
+.tongue{display:grid;gap:0;max-width:40rem;border-top:1px solid var(--line)}
+.tongue article{display:grid;grid-template-columns:7.5rem 1fr;gap:6px 18px;padding:15px 4px;border-bottom:1px dotted var(--line)}
+.tongue .tyr{font-variant-numeric:tabular-nums;color:var(--soft);font-size:.92rem;padding-top:3px}
+.tongue b{font-family:var(--serif);font-size:1.1rem;display:block;margin-bottom:3px}
+.tongue p{margin:0;line-height:1.8}
+@media(max-width:620px){.tongue article{grid-template-columns:1fr}.tongue .tyr{font-weight:600}}
