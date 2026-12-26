@@ -422,3 +422,7 @@ body.plain footer{border-top:1px solid var(--line);padding:18px;text-align:cente
  .keys.lay button i{font-size:.5rem}
  .keys.lay button.wide{flex:2 1 0;min-width:0}
 }
+/* the age pictures */
+.erapic{margin:.7rem auto 1rem;border-radius:.7rem;overflow:hidden;line-height:0;max-width:34rem}
+.erapic svg{width:100%;height:auto;display:block}
+details.era summary{font-weight:600}

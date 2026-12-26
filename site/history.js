@@ -49,7 +49,14 @@ const ERAS={
  'স্বাধীন বাংলাদেশ · Since 1971':['স্বাধীনতার পর দেশ নানা রাজনৈতিক পরিবর্তনের মধ্য দিয়ে গেছে।','The country has moved between parliamentary government, military rule and caretaker or interim administrations. It has also grown a large garment industry and made big gains in schooling and health. Political events since 2024 are recent, and accounts of them are still debated.']};
 function timeline(){title('বাংলার ইতিহাস','From early cities to today. Dates before 1200 are approximate.');const q=h('input',{type:'search',placeholder:'Search a year or event','aria-label':'Search history'}),out=h('ol',{class:'time'});
   const draw=()=>out.replaceChildren(...TIMELINE.filter(r=>r.join(' ').toLowerCase().includes(q.value.toLowerCase())).map(([y,t])=>h('li',{},h('b',{},y),h('span',{},t))));q.oninput=draw;main.append(q,out);draw()}
-function eras(){title('যুগে যুগে · Era by era','A short account of each age.');for(const[k,[bn,en]]of Object.entries(ERAS))main.append(h('details',{class:'card gap'},h('summary',{},k),h('p',{class:'bn'},bn),h('p',{},en)))}
+function eras(){title('যুগে যুগে · Era by era',T('প্রতিটি যুগের সংক্ষিপ্ত কথা, সঙ্গে সেকালের একটি ছবি।','A short account of each age, with a picture of the time.'));
+  for(const[k,[bn,en]]of Object.entries(ERAS)){
+    const pic=window.eraArt?window.eraArt(k):null;
+    const d=h('details',{class:'card gap era'},h('summary',{},k));
+    if(pic)d.append(pic);
+    d.append(h('p',{class:'bn'},bn),h('p',{},en));
+    main.append(d)}
+  main.append(small(T('ছবিগুলো গীতির নিজের আঁকা — কোনো ছবি ধার করা হয়নি।','The pictures are drawn by গীতি itself; none is borrowed.')))}
 
 // ---------- wire up the tabs ----------
 delete LIB.books;delete LIB.history;
@@ -67,7 +74,7 @@ const order_=['learn','practice','dialects'],old={...TABS};for(const k of Object
 for(const k of order_)TABS[k]=old[k];
 TABS.library=['Library',[sub('books','Books',books),...old.library[1].filter(x=>x.id in LIB)]];
 TABS.music=['Music',[sub('mine','My music',myMusic),sub('harmonium','Harmonium',harmonium),sub('taal','Taal & tanpura',taal),sub('traditions','Traditions',traditions)]];
-TABS.history=['ইতিহাস',[sub('timeline','Timeline',timeline),sub('eras','Era by era',eras),sub('quiz','Quiz',mcq('history','History quiz','Ten questions.',GAMES.find(g=>g[0]==='history')[3])),sub('notes','My history notes',writings('hnote','My history notes','Family memories, local history, what your elders told you.'))]];
+TABS.history=['History',[sub('timeline','Timeline',timeline),sub('eras','Era by era',eras),sub('quiz','Quiz',mcq('history','History quiz','Ten questions.',GAMES.find(g=>g[0]==='history')[3])),sub('notes','My history notes',writings('hnote','My history notes','Family memories, local history, what your elders told you.'))]];
 TABS.uploads=['My uploads',[sub('words','Words',myWords),sub('books','Books',books),sub('music','Music',myMusic),sub('recordings','Recordings',myRecs),sub('photos','Photos',myPhotos),sub('writing','Writing',writings('note','My writing','Your own stories and poems.'))]];
 TABS.voice=old.voice;
 addEventListener('hashchange',()=>{urls.splice(0).forEach(u=>URL.revokeObjectURL(u));stopLoop();document.onkeydown=null});
