@@ -55,10 +55,10 @@ function layoutKeys(kb,getL){
       return h('button',{type:'button',class:t?'':'dim','aria-label':t||k,onmousedown:e=>e.preventDefault(),onclick:()=>{kb.insert(t||'');if(sh===1){sh=0;build()}}},
         h('span',{class:'cap bn'},t?lbl(t):''),h('i',{},k.toUpperCase()))})))),
       wrap.append(h('div',{},
-        h('button',{type:'button',class:'wide'+(sh===1?' hot':''),onmousedown:e=>e.preventDefault(),onclick:()=>{sh=sh===1?0:1;build()}},T('শিফট','Shift')),
-        h('button',{type:'button',class:'wide'+(sh===2?' hot':''),onmousedown:e=>e.preventDefault(),onclick:()=>{sh=sh===2?0:2;build()}},T('আরও','More')),
-        h('button',{type:'button',class:'wide',onmousedown:e=>e.preventDefault(),onclick:()=>kb.insert(' ')},T('ফাঁকা','space')),
-        h('button',{type:'button',class:'wide',onmousedown:e=>e.preventDefault(),onclick:()=>kb.back()},T('মুছুন','delete'))));
+        h('button',{type:'button',class:'wide'+(sh===1?' hot':''),onmousedown:e=>e.preventDefault(),onclick:()=>{sh=sh===1?0:1;build()}},h('span',{class:'cap'},T('শিফট','Shift'))),
+        h('button',{type:'button',class:'wide'+(sh===2?' hot':''),onmousedown:e=>e.preventDefault(),onclick:()=>{sh=sh===2?0:2;build()}},h('span',{class:'cap'},T('আরও','More'))),
+        h('button',{type:'button',class:'wide',style:'flex:4 1 0',onmousedown:e=>e.preventDefault(),onclick:()=>kb.insert(' ')},h('span',{class:'cap'},T('ফাঁকা','space'))),
+        h('button',{type:'button',class:'wide',onmousedown:e=>e.preventDefault(),onclick:()=>kb.back()},h('span',{class:'cap'},T('মুছুন','delete')))));
     if(!L)wrap.append(h('div',{},h('button',{type:'button',class:'wide',onmousedown:e=>e.preventDefault(),onclick:()=>kb.insert(' ')},T('ফাঁকা','space')),h('button',{type:'button',class:'wide',onmousedown:e=>e.preventDefault(),onclick:()=>kb.back()},T('মুছুন','delete'))));
   };
   build();kbWatch.push(()=>{sh=0;build()});return wrap}
@@ -71,36 +71,49 @@ function layoutChart(L){
   return box}
 
 function kbPage(){title('গীতি AI',T('যেভাবে শোনেন সেভাবে লিখুন, কিংবা নিজের পছন্দের লেআউটে। সবই আপনার যন্ত্রেই।','Write the way it sounds, or on the layout you prefer. All of it on your own device.'));
-  const box=h('textarea',{class:'write',rows:7,lang:'bn',spellcheck:'false',autocapitalize:'off',autocorrect:'off',autocomplete:'off','aria-label':T('এখানে লিখুন','Write here'),placeholder:'ami banglay likhi…'}),strip=h('div',{class:'chips strip','aria-live':'polite'}),msg=small('');
-  box.value=store.get('draft','');const kb=banglaBox(box,strip,{change:()=>store.set('draft',box.value)});box.addEventListener('input',()=>store.set('draft',box.value));
-  const keys=layoutKeys(kb,fixed);keys.hidden=true;
-  // choosing a layout
-  const opts=[['sound',T('উচ্চারণে','By sound'),T('ইংরেজি হরফে লিখুন, গীতি বাংলা করে দেবে।','Write in English letters; গীতি turns it into Bangla.')]].concat(Object.values(LAYOUTS()).map(L=>[L.id,L.bn==='গীতি সহজ'||L.bn==='গীতি দ্রুত'?L.bn:L.bn,T(L.note[0],L.note[1])]));
-  const about=h('p',{class:'lede'});
-  const pick=h('div',{class:'chips'},...opts.map(([id,name])=>h('button',{class:'chip',type:'button','aria-pressed':String(kbMode===id),onmousedown:e=>e.preventDefault()},name)));
-  [...pick.children].forEach((c,i)=>c.onclick=()=>{kbSetMode(opts[i][0]);[...pick.children].forEach((x,j)=>x.setAttribute('aria-pressed',String(i===j)));about.textContent=opts[i][2];chart.replaceChildren(...(fixed()?[h('h3',{},T('লেআউটটি','The layout')),layoutChart(fixed()),small(T('নিচের ছোট অক্ষর আপনার কি-বোর্ডের গা়য়ে যা লেখা আছে। উপরের বড়টি সাধারণ চাপে, মাঝেরটি শিফট দিলে।','The small letter is what is printed on your own key. The big one comes on a plain press, the middle one with Shift.'))]:[]));if(!fixed())keys.hidden=true;show.setAttribute('aria-pressed',String(!keys.hidden))});
-  about.textContent=(opts.find(o=>o[0]===kbMode)||opts[0])[2];
-  const chart=h('div',{class:'chartwrap'});
-  const show=h('button',{class:'chip','aria-pressed':'false',type:'button',onclick:()=>{keys.hidden=!keys.hidden;show.setAttribute('aria-pressed',String(!keys.hidden))}},T('পর্দার কি-বোর্ড','On-screen keys'));
-  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;let sr;const mic=SR&&!window.Capacitor?h('button',{class:'chip','aria-pressed':'false',onclick:()=>{if(sr){sr.stop();return}sr=new SR();sr.lang='bn-BD';sr.continuous=true;sr.onresult=e=>{for(let i=e.resultIndex;i<e.results.length;i++)if(e.results[i].isFinal)kb.insert(e.results[i][0].transcript.trim()+' ')};sr.onerror=e=>msg.textContent=e.error==='not-allowed'?T('মাইক্রোফোনের অনুমতি দিন।','Allow the microphone.'):T('শোনা যায়নি।','Could not hear that.');sr.onend=()=>{sr=null;mic.setAttribute('aria-pressed','false')};sr.start();mic.setAttribute('aria-pressed','true');msg.textContent=T('বলুন। কথাটি আপনার ব্রাউজারের নিজস্ব সেবায় লেখা হয়।','Speak. Your browser’s own speech service writes it down.')}},T('বলে লিখুন','Speak to write')):'';
+  const box=h('textarea',{class:'write',rows:6,lang:'bn',spellcheck:'false',autocapitalize:'off',autocorrect:'off',autocomplete:'off','aria-label':T('এখানে লিখুন','Write here'),placeholder:'ami banglay likhi…'}),
+        strip=h('div',{class:'chips strip','aria-live':'polite'}),msg=small('');
+  box.value=store.get('draft','');
+  const kb=banglaBox(box,strip,{change:()=>store.set('draft',box.value)});
+  box.addEventListener('input',()=>store.set('draft',box.value));
+  const keys=layoutKeys(kb,fixed);
+  // --- choosing a way to write ---
+  const ways=[{id:'sound',name:T('উচ্চারণে','By sound'),sub:T('ইংরেজি হরফে লিখুন','Write in English letters'),
+      note:T('ami likhi লিখলে গীতি নিজেই "আমি লিখি" বানিয়ে দেয়। বানান এলোমেলো হলেও বোঝে।','Type ami likhi and গীতি writes আমি লিখি. It understands loose spelling.')}]
+    .concat(Object.values(LAYOUTS()).map(L=>({id:L.id,name:L.bn,sub:L.en,note:T(L.note[0],L.note[1])})));
+  const note=h('p',{class:'laynote'});
+  const tiles=h('div',{class:'ways'},...ways.map(w=>h('button',{type:'button',class:'way','aria-pressed':String(kbMode===w.id),onmousedown:e=>e.preventDefault()},
+    h('b',{class:'bn'},w.name),h('span',{},w.sub))));
+  const sync=()=>{const L=fixed();
+    [...tiles.children].forEach((c,i)=>c.setAttribute('aria-pressed',String(ways[i].id===kbMode)));
+    note.textContent=(ways.find(w=>w.id===kbMode)||ways[0]).note;
+    keys.hidden=!L&&!showKeys;
+    learnLink.hidden=!L;
+    box.placeholder=L?T('এখানে লিখুন…','Write here…'):'ami banglay likhi…'};
+  let showKeys=false;
+  [...tiles.children].forEach((c,i)=>c.onclick=()=>{kbSetMode(ways[i].id);showKeys=false;sync();box.focus()});
+  const learnLink=h('p',{class:'wgo'},h('a',{href:'#keyboard-learn'},T('এই লেআউটটা শিখুন →','Learn this layout →')));
+  const show=h('button',{class:'chip',type:'button','aria-pressed':'false',onclick:()=>{showKeys=!showKeys;keys.hidden=!showKeys&&!fixed();if(fixed())keys.hidden=!keys.hidden;show.setAttribute('aria-pressed',String(!keys.hidden))}},T('পর্দার কি-বোর্ড','On-screen keys'));
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;let sr;
+  const mic=SR&&!window.Capacitor?h('button',{class:'chip','aria-pressed':'false',onclick:()=>{if(sr){sr.stop();return}sr=new SR();sr.lang='bn-BD';sr.continuous=true;sr.onresult=e=>{for(let i=e.resultIndex;i<e.results.length;i++)if(e.results[i].isFinal)kb.insert(e.results[i][0].transcript.trim()+' ')};sr.onerror=e=>msg.textContent=e.error==='not-allowed'?T('মাইক্রোফোনের অনুমতি দিন।','Allow the microphone.'):T('শোনা যায়নি।','Could not hear that.');sr.onend=()=>{sr=null;mic.setAttribute('aria-pressed','false')};sr.start();mic.setAttribute('aria-pressed','true');msg.textContent=T('বলুন। কথাটি আপনার ব্রাউজারের নিজস্ব সেবায় লেখা হয়।','Speak. Your browser’s own speech service writes it down.')}},T('বলে লিখুন','Speak to write')):'';
   const res=h('div');
-  main.append(pick,about,h('div',{class:'chips'},show,mic),box,strip,keys,chart,
+  main.append(tiles,note,box,strip,keys,learnLink,h('div',{class:'chips'},show,mic),
     h('div',{},btn(T('কপি','Copy'),async()=>{try{await navigator.clipboard.writeText(box.value);msg.textContent=T('কপি হয়েছে।','Copied.')}catch{box.select();document.execCommand('copy');msg.textContent=T('কপি হয়েছে।','Copied.')}}),
       navigator.share?btn(T('পাঠান','Share'),()=>navigator.share({text:box.value}).catch(()=>{}),'alt'):'',
-      btn(T('বানান দেখুন','Check spelling'),async()=>{await needKB();const l=GKB.check(box.value);res.replaceChildren(l.length?h('p',{},T('এই শব্দগুলো অভিধানে পাইনি। ঠিকটি চাপুন।','These words are not in the word list. Tap the right one.')):h('p',{},T('সব শব্দ চেনা।','Every word is known.')),...l.map(([w,s])=>{const r=h('div',{class:'row'},h('b',{class:'bn'},w),...s.map(x=>h('button',{class:'chip bn',onclick:()=>{box.value=nfc(box.value).split(w).join(x);store.set('draft',box.value);r.remove()}},x)),h('button',{class:'chip',onclick:()=>{GKB.learn(w);GKB.learn(w);r.remove()}},T('ঠিক আছে','It is right')));return r}))},'alt'),
+      btn(T('বানান দেখুন','Check spelling'),async()=>{await needKB();const l=GKB.check(box.value);res.replaceChildren(l.length?h('p',{},T('এই শব্দগুলো অভিধানে পাইনি। ঠিকটি চাপুন।','These words are not in the word list. Tap the right one.')):h('p',{},T('সব শব্দ চেনা।','Every word is known.')),...l.map(([w,sg])=>{const r=h('div',{class:'row'},h('b',{class:'bn'},w),...sg.map(x=>h('button',{class:'chip bn',onclick:()=>{box.value=nfc(box.value).split(w).join(x);store.set('draft',box.value);r.remove()}},x)),h('button',{class:'chip',onclick:()=>{GKB.learn(w);GKB.learn(w);r.remove()}},T('ঠিক আছে','It is right')));return r}))},'alt'),
       btn(T('ফাইল নামান','Save file'),()=>{const a=h('a',{href:URL.createObjectURL(new Blob([box.value],{type:'text/plain;charset=utf-8'})),download:'geeti.txt'});a.click()},'alt'),
       btn(T('খালি করুন','Clear'),()=>{box.value='';store.set('draft','');kb.draw();box.focus()},'quiet'),msg),res);
-  if(fixed())chart.replaceChildren(h('h3',{},T('লেআউটটি','The layout')),layoutChart(fixed()),small(T('নিচের ছোট অক্ষর আপনার কি-বোর্ডের গায়ে যা লেখা আছে। উপরের বড়টি সাধারণ চাপে, মাঝেরটি শিফট দিলে।','The small letter is what is printed on your own key. The big one comes on a plain press, the middle one with Shift.')));
+  sync();
   h2(T('কীভাবে কাজ করে','How it works'));
   main.append(h('ul',{class:'plain'},...[
-    [T('উচ্চারণে','By sound'),T('ইংরেজি হরফে লিখে স্পেস দিন। প্রথম শব্দটি বসে যায়, ব্যাকস্পেসে আগের লেখা ফিরে আসে। ২ থেকে ৬ চেপে অন্য শব্দ।','Type in English letters and press space. Backspace brings back what you typed. Press 2 to 6 for another word.')],
-    [T('লেআউটে','On a layout'),T('একটি চাপে একটি অক্ষর, কোনো আন্দাজ নেই। লেখার সঙ্গে সঙ্গে গীতি বাকিটা আন্দাজ করে দেখায়, Tab চাপলে বসে যায়।','One key, one letter, no guessing. গীতি still offers the rest of the word as you go; Tab takes it.')],
-    [T('পরের শব্দ','Next word'),T('আপনি লেখার আগেই গীতি পরের শব্দ দেখায়, আর আপনার পছন্দ শেখে।','It suggests the next word before you type, and learns your choices.')],
-    [T('হুবহু বানান','Exact spelling'),T('উচ্চারণে লেখার সময় বড় হাতের অক্ষর: T ট, D ড, N ণ, Sh ষ, R ড়, ng ং, Ng ঙ, ^ চন্দ্রবিন্দু।','When writing by sound: T ট, D ড, N ণ, Sh ষ, R ড়, ng ং, Ng ঙ, ^ for ঁ.')]].map(([a,b])=>h('li',{},h('b',{},a),' ',b))),
+    [T('উচ্চারণে','By sound'),T('ইংরেজি হরফে লিখে স্পেস দিন। ব্যাকস্পেসে আগের লেখা ফিরে আসে। ২ থেকে ৬ চাপলে তালিকার অন্য শব্দ।','Type in English letters and press space. Backspace brings back what you typed. Press 2 to 6 for another word.')],
+    [T('লেআউটে','On a layout'),T('এক চাপে এক অক্ষর, কোনো আন্দাজ নেই। তবু গীতি শব্দের বাকিটা দেখায় — Tab চাপলে বসে যায়।','One key, one letter, no guessing. গীতি still offers the rest of the word; Tab takes it.')],
+    [T('পরের শব্দ','Next word'),T('আপনি লেখার আগেই গীতি পরের শব্দ দেখায়, আর আপনার পছন্দ শেখে।','It suggests the next word before you type, and learns your choices.')]].map(([a,b])=>h('li',{},h('b',{},a),' ',b))),
     small(T('সব হিসাব আপনার যন্ত্রেই হয়। আপনি যা লেখেন তা কোথাও পাঠানো হয় না।','Everything runs on your device. What you type is not sent anywhere.')));
   h2(T('সব অ্যাপে গীতি AI (Android)','Use it in every app (Android)'));
-  if(window.Capacitor?.isNativePlatform?.()&&Capacitor.Plugins?.GeetiKeyboard)main.append(h('p',{},T('১. চালু করুন। ২. বেছে নিন।','1. Turn it on. 2. Choose it.')),btn(T('১. চালু করুন','1. Turn on'),()=>Capacitor.Plugins.GeetiKeyboard.enable()),btn(T('২. বেছে নিন','2. Choose'),()=>Capacitor.Plugins.GeetiKeyboard.pick(),'alt'));
-  else main.append(h('p',{},T('Android অ্যাপটি নামান। তারপর এই পাতা থেকে কি-বোর্ড চালু করলে Messenger, WhatsApp সহ সব জায়গায় গীতি AI দিয়ে লেখা যাবে।','Install the Android app, open this page in it and turn the keyboard on. It then works in Messenger, WhatsApp and everywhere else.')),window.GEETI_APK?h('a',{class:'btn',href:window.GEETI_APK},T('Android অ্যাপ নামান','Get the Android app')):'');
+  if(window.Capacitor?.isNativePlatform?.()&&Capacitor.Plugins?.GeetiKeyboard)main.append(h('p',{},T('১. চালু করুন। ২. বেছে নিন। কি-বোর্ডে "কখ" চেপে ধরলে লেআউট বদলায়।','1. Turn it on. 2. Choose it. Hold “কখ” on the keyboard to change layout.')),btn(T('১. চালু করুন','1. Turn on'),()=>Capacitor.Plugins.GeetiKeyboard.enable()),btn(T('২. বেছে নিন','2. Choose'),()=>Capacitor.Plugins.GeetiKeyboard.pick(),'alt'));
+  else main.append(h('p',{},T('Android অ্যাপটি নামান। সেখানে কি-বোর্ড চালু করলে Messenger, WhatsApp সহ সব জায়গায় গীতি AI দিয়ে লেখা যাবে — একই লেআউটে।','Install the Android app and turn the keyboard on there. It then works in Messenger, WhatsApp and everywhere else, on the same layout.')),window.GEETI_APK?h('a',{class:'btn',href:window.GEETI_APK},T('Android অ্যাপ নামান','Get the Android app')):'');
+  main.append(h('p',{class:'wgo'},h('a',{href:'#keyboard-why'},T('লেআউট কীভাবে সাজানো হলো →','How the layout was arranged →'))));
   box.focus({preventScroll:true})}
 
 // how the layouts were arranged, and how they compare
