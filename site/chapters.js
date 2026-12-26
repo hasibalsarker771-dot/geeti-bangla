@@ -191,8 +191,12 @@ Tube wells brought cholera down, and then arsenic was found in their water. Now 
 ];
 // a period picture with its caption and credit; HPIC is in history-pics.js
 const chPics=id=>(typeof HPIC!=='undefined'&&HPIC[id])||[];
+const licName=l=>{const cc=/^CC BY(-SA)? ([\d.]+)$/.exec(l);
+  if(cc)return h('a',{href:`https://creativecommons.org/licenses/by${cc[1]?'-sa':''}/${cc[2]}/`,target:'_blank',rel:'noopener'},T(`সিসি বাই${cc[1]?'-এসএ':''} ${cc[2].replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d])}`,l));
+  if(l==='GODL-India')return T('ভারত সরকারের উন্মুক্ত তথ্য লাইসেন্স','Government Open Data License, India');
+  return l==='CC0'?T('সিসি শূন্য, সবার জন্য উন্মুক্ত','CC0'):T('সবার জন্য উন্মুক্ত','Public domain')};
 const chFig=p=>h('figure',{class:'hfig'},h('img',{src:'img/history/'+p[0]+'.webp',alt:T(p[1],p[2]),loading:'lazy',width:p[6],height:p[7]}),
-  h('figcaption',{},T(p[1],p[2]),h('small',{},h('a',{href:p[5],target:'_blank',rel:'noopener'},p[3]+' · '+p[4]))));
+  h('figcaption',{},T(p[1],p[2]),h('small',{},h('a',{href:p[5],target:'_blank',rel:'noopener'},T(...p[3].split('|'))),' · ',licName(p[4]))));
 function chaptersPage(){
   title(T('ইতিহাসের অধ্যায়','Chapters of history'),T(`${num(CHAPTERS.length)}টি অধ্যায়। শুধু রাজাদের নয়, তাঁতি, কৃষক, নারী, নাবিক আর পাহাড়ের মানুষের কথাও।`,`${CHAPTERS.length} chapters. Not only kings: weavers, farmers, women, seamen and the peoples of the hills too.`));
   let last=-1;
