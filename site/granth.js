@@ -122,6 +122,9 @@ function oldWordsPage(){
 // ---------- a guide to the shelves ----------
 // Wikisource titles carry the author or year in brackets; the shelf shows the bare name
 const bareName=n=>n.replace(/ \([^)]*\)$/,'');
+// the Wikisource books came in shelved by author; this puts each on the shelf its contents belong to
+{const right={Essays:'b08 b20 b30 b32 b39 b41 b45 b46 b47 b58',Stories:'b05 b06','Memoir and travel':'b36 b37'},at={};for(const k in right)for(const id of right[k].split(' '))at[id]=k;
+for(const b of BOOKLIST)b[3]=at[b[0]]||({Story:'Stories',Essay:'Essays'}[b[3]]||b[3])}
 // a book's printed edition, when we know it, and whether pages are still missing on Wikisource
 const bookGap=id=>{const m=window.BOOKMETA?.[id];return m&&(m.missing>3||m.pages[0]>9)?m:null};
 const PATHS=[
