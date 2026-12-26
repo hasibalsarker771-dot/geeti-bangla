@@ -1,0 +1,22 @@
+# Reads the lines listed in tools/speech/again.json again and leaves the clips on the work release. Publishes nothing.
+name: One voice takes
+on: {push: {branches: ['claude/one-voice'], paths: ['tools/speech/again.json']}}
+permissions: {contents: write}
+concurrency: {group: one-voice, cancel-in-progress: true}
+jobs:
+  speak:
+    strategy: {fail-fast: false, matrix: {s: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17]}}
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: |
+          pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu && pip install -q omnivoice soundfile sherpa-onnx praat-parselmouth
+          command -v ffmpeg >/dev/null || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+          curl -sL https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-streaming-zipformer-bn-vosk-2026-02-09.tar.bz2 | tar xj
+      - run: python tools/speech/speak.py ${{ matrix.s }} 18 l
+        env: {AGAIN: tools/speech/again.json, STEPS: '24', TAKES: '3'}
+      - run: zip -q takes-${{ matrix.s }}.zip clips/* && gh release upload speech-trial takes-${{ matrix.s }}.zip --clobber
+        env: {GH_TOKEN: '${{ github.token }}'}
