@@ -1,0 +1,20 @@
+name: Voice bench
+on: {push: {branches: ['claude/one-voice'], paths: ['tools/speech/bench.py']}}
+permissions: {contents: write}
+jobs:
+  bench:
+    strategy: {fail-fast: false, matrix: {os: [ubuntu-latest, macos-latest]}}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: |
+          if [ "$RUNNER_OS" = Linux ]; then pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu; else pip install -q torch==2.8.0 torchaudio==2.8.0; fi
+          pip install -q omnivoice soundfile
+      - run: python tools/speech/bench.py 2>&1 | tee clips-log.txt
+        env: {PYTORCH_ENABLE_MPS_FALLBACK: '1'}
+      - if: always()
+        run: zip -q bench-$RUNNER_OS.zip clips/* clips-log.txt && gh release upload speech-trial bench-$RUNNER_OS.zip --clobber
+        env: {GH_TOKEN: '${{ github.token }}'}
