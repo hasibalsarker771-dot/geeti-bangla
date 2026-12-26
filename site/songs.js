@@ -1,6 +1,6 @@
-// Songs on the official channels of artists and labels. They play in YouTube’s own player.
-window.SONG_ARTISTS=[["সোলস","Souls","D","80","UC2FMrUZRfxZrSVHecet3CLQ"],["মাইলস","Miles","D","80","UCUqWyDuHUw_vN6JVBnfKaFQ"],["অবসকিওর","Obscure","D","80","UCFhhY8HCrArNWVZUYvMOQZA"],["ওয়ারফেজ","Warfaze","D","80","UCuwQYyQSDmhbolMOazGDFrg"],["এলআরবি ও আইয়ুব বাচ্চু","LRB, Ayub Bachchu","D","80","UCMU_XjfnaPjTy6BWT5zESkw"],["জেমস ও নগর বাউল","James, Nagar Baul","D","80","UCMBT8WHM9mgO4dyhsQdQMPA"],["আজম খান","Azam Khan","D","80",""],["আর্ক ও হাসান","Ark, Hasan","D","80",""],["ফিডব্যাক ও মাকসুদ","Feedback, Maqsood","D","80",""],["প্রমিথিউস ও বিপ্লব","Prometheus, Biplob","D","80",""],["চাইম ও খালিদ","Chime, Khalid","D","80",""],["ব্যান্ড মিক্সড অ্যালবাম","Mixed band albums","D","80",""],["লাকী আখান্দ","Lucky Akhand","D","80",""],["তপন চৌধুরী","Tapan Chowdhury","D","80",""],["শুভ্র দেব","Shuvro Dev","D","80",""],["কুমার বিশ্বজিৎ","Kumar Bishwajit","D","80",""],["এন্ড্রু কিশোর","Andrew Kishore","D","80",""],["সাবিনা ইয়াসমিন","Sabina Yasmin","D","80",""],["রুনা লায়লা","Runa Laila","D","80",""],["সৈয়দ আব্দুল হাদী","Syed Abdul Hadi","D","80",""],["খালিদ হাসান মিলু","Khalid Hasan Milu","D","80",""],["বেবী নাজনীন","Baby Naznin","D","80",""],["কনকচাঁপা","Kanak Chapa","D","80",""],["রবি চৌধুরী","Robi Chowdhury","D","80",""],["মনির খান","Monir Khan","D","80",""],["মিতালী মুখার্জী","Mitali Mukherjee","D","80",""],["সামিনা চৌধুরী","Samina Chowdhury","D","80","UCp339usXnp9Q4br_FBA3VOQ"],["ফেরদৌস ওয়াহিদ","Ferdous Wahid","D","80",""],["হাসান চৌধুরী","Hasan Chowdhury","D","80",""],["বাদশা বুলবুল","Badsha Bulbul","D","80",""],["ফাহমিদা নবী","Fahmida Nabi","D","80",""],["বারী সিদ্দিকী","Bari Siddiqui","D","80",""],["হাবিব ওয়াহিদ","Habib Wahid","D","00","UCb6WXJLBYzeBwPRlBlD_rhA"],["আসিফ আকবর","Asif Akbar","D","00","UCllljW1eDjFQljKj6eTnACA"],["বাপ্পা, সঞ্জীব ও দলছুট","Bappa, Sanjeeb, Dalchhut","D","00","UC83y501NZcT1Zqq-1Yw5mTw"],["অর্ণব","Arnob","D","00",""],["ফুয়াদ","Fuad","D","00",""],["আর্টসেল","Artcell","D","00","UCNBEvFAO2qM9RK7Mv5op19w"],["শিরোনামহীন","Shironamhin","D","00","UCSPLBx-Une0-stfeHrd4hsA"],["ব্ল্যাক","Black","D","00","UCMo1MEcrb0dTIPoQ4y6WTUg"],["অর্থহীন ও সুমন","Aurthohin, Bassbaba Sumon","D","00",""],["নেমেসিস","Nemesis","D","00","UCNeIHsIzP4eH-j1DsHfZg7Q"],["আরবোভাইরাস","Arbovirus","D","00","UCeoxB2-8kPsgJUVoIvrHaow"],["ক্রিপটিক ফেইট","Cryptic Fate","D","00","UC-efRPQKZ4UZlXyfYTmfxUA"],["চিরকুট","Chirkutt","D","00","UCWZX6X9tCY_qW24KfFrhntw"],["শূন্য","Shunno","D","00","UCKRy99E-QnbIgigg98vEjgA"],["বালাম","Balam","D","00",""],["হৃদয় খান","Hridoy Khan","D","00","UCHx5EhJ0M_wRaXTHet_ckGg"],["মিলা","Mila","D","00","UCv5UWV8TBa0rxWrXFO6h6oA"],["কনা","Kona","D","00","UCuasg7z5DCwwnuwf0-IHRdw"],["ন্যান্সি","Nancy","D","00",""],["আরফিন রুমি","Arfin Rumey","D","00",""],["এস আই টুটুল","S I Tutul","D","00",""],["কৃষ্ণকলি","Krishnokoli","D","00",""],["তৌসিফ","Tausif","D","00",""],["তাহসান","Tahsan","D","00",""],["মমতাজ","Momtaz","D","00",""],["ফজলুর রহমান বাবু","Fazlur Rahman Babu","D","00",""],["কোক স্টুডিও বাংলা","Coke Studio Bangla","D","10","UCIB65_E_7XEScU2NB135wDw"],["অ্যাশেজ","Ashes","D","10","UClVaQ3lRe2eWpPLYMShLxPw"],["মেঘদল","Meghdol","D","10","UCw3Dzl3e7Em60UCuHeqVv8Q"],["জলের গান","Joler Gaan","D","10","UClWarrJuS-w21YSJNcmiYxg"],["সোনার বাংলা সার্কাস","Shonar Bangla Circus","D","10","UCjhOuAp6d97DTicY9o1LS-w"],["আভাস","Avash","D","10","UCfQMmf0dd6ZMiNSL-5k7YDw"],["বে অব বেঙ্গল","Bay of Bengal","D","10","UCDnr9igbn2NfOFU7DfixtNA"],["আভয়েড রাফা","AvoidRafa","D","10","UC2YrISjgDmg3mqsTCpv6Ryg"],["ইমরান","Imran","D","10","UCcBBLGI_lH5xV_zjDsvOU9w"],["প্রীতম হাসান","Pritom Hasan","D","10","UCHbYKM5gX8zQu4KlnhidraA"],["পড়শী","Porshi","D","10","UCJIS91IWSBY5h_imKACNT6g"],["মিনার","Minar","D","10",""],["তানভীর ইভান","Tanveer Evan","D","10",""],["আরমান আলিফ","Arman Alif","D","10",""],["মহীনের ঘোড়াগুলি","Mohiner Ghoraguli","K","80","UC5l14u7MtfM2If_3_-uaDCA"],["কবীর সুমন","Kabir Suman","K","80",""],["নচিকেতা","Nachiketa","K","80","UCJclBdQgLaje_scL7ilFCnQ"],["অঞ্জন দত্ত","Anjan Dutt","K","80","UCUdzodYiouqsfb_1aGTCmSA"],["কুমার শানু","Kumar Sanu","K","80",""],["বাপ্পী লাহিড়ী","Bappi Lahiri","K","80",""],["অমিত কুমার","Amit Kumar","K","80",""],["ইন্দ্রনীল সেন","Indranil Sen","K","80",""],["শ্রীকান্ত আচার্য","Srikanto Acharya","K","80",""],["লোপামুদ্রা মিত্র","Lopamudra Mitra","K","80",""],["ভূমি","Bhoomi","K","00",""],["ক্যাকটাস","Cactus","K","00",""],["শিলাজিৎ","Silajit","K","00","UC9ALiDpudYJ4Ud9eRo0_ChA"],["ফসিলস ও রূপম","Fossils, Rupam Islam","K","00","UCUcewmuD975uClCKgu5rj3Q"],["জিৎ গাঙ্গুলী","Jeet Gannguli","K","00",""],["অনুপম রায়","Anupam Roy","K","10","UCPbbrsi255oBt8EU-eaklMg"],["অরিজিৎ সিং","Arijit Singh","K","10",""],["শ্রেয়া ঘোষাল","Shreya Ghoshal","K","10",""],["ইমন চক্রবর্তী","Iman Chakraborty","K","10",""],["সোমলতা","Somlata","K","10",""],["হেমন্ত মুখোপাধ্যায়","Hemanta Mukherjee","K","60",""],["মান্না দে","Manna Dey","K","60",""],["কিশোর কুমার","Kishore Kumar","K","60",""],["সন্ধ্যা মুখোপাধ্যায়","Sandhya Mukherjee","K","60",""],["লতা মঙ্গেশকর","Lata Mangeshkar","K","60",""],["আশা ভোঁসলে","Asha Bhosle","K","60",""],["আরতি মুখোপাধ্যায়","Arati Mukherjee","K","60",""],["শ্যামল মিত্র","Shyamal Mitra","K","60",""],["সাগর সেন","Sagar Sen","K","60",""],["অখিলবন্ধু ঘোষ","Akhil Bandhu Ghosh","K","60",""],["গোষ্ঠগোপাল দাস","Gostho Gopal Das","K","60",""]];
-window.SONG_LABELS=[["G Series", "UCID-e04-H5Luw7tKq25QS-w"], ["Soundtek", "UCe1EQZHA239PHtDSAvQAfPw"], ["Sangeeta", "UCmRSTd4DSZExer2tPuYh3qA"], ["Laser Vision", "UCpNi3ip_fJY3vLVdqWbTzzA"], ["CD Choice", "UCIO1zDtxhFjtXhQGuKafUmg"], ["CMV Music", "UCA4xQWxn2v9FaYgHDmt4giw"], ["Dhruba Music Station", "UC0gTtCL29NCuex5OApWXpPQ"], ["Anupam Movie Songs", "UCxjk0jpZguFJuyrNM_EIP3w"], ["SVF Music", "UCCPPUrQOQ12l9Xr-B7A351Q"], ["Saregama Bengali", "UCRh-4WUJx8M86gUYL2pyKSQ"], ["Amara Muzik Bengali", "UCe6txxh-HwjtdOlmXL1md_Q"], ["Zee Music Bangla", "UCWpuUYOAmHPYDrmcQLJsmwQ"], ["Eskay Music", "UCGVr3LZWGtgc8WnUP0D_ahA"], ["Inreco Bengali", "UCgbDZ7rEPGAByPCg2t4fg4A"]];
+// Songs: titles and video ids only. Nothing is copied; each song plays from the channel that published it.
+window.SONG_ARTISTS=[["সোলস","Souls","D","80","UC2FMrUZRfxZrSVHecet3CLQ"],["মাইলস","Miles","D","80","UCUqWyDuHUw_vN6JVBnfKaFQ"],["অবসকিওর","Obscure","D","80","UCFhhY8HCrArNWVZUYvMOQZA"],["ওয়ারফেজ","Warfaze","D","80","UCuwQYyQSDmhbolMOazGDFrg"],["এলআরবি ও আইয়ুব বাচ্চু","LRB, Ayub Bachchu","D","80","UCMU_XjfnaPjTy6BWT5zESkw"],["জেমস ও নগর বাউল","James, Nagar Baul","D","80","UCMBT8WHM9mgO4dyhsQdQMPA"],["আজম খান","Azam Khan","D","80",""],["আর্ক ও হাসান","Ark, Hasan","D","80",""],["ফিডব্যাক ও মাকসুদ","Feedback, Maqsood","D","80",""],["প্রমিথিউস ও বিপ্লব","Prometheus, Biplob","D","80",""],["চাইম ও খালিদ","Chime, Khalid","D","80",""],["ব্যান্ড মিক্সড অ্যালবাম","Mixed band albums","D","80",""],["লাকী আখান্দ","Lucky Akhand","D","80",""],["তপন চৌধুরী","Tapan Chowdhury","D","80",""],["শুভ্র দেব","Shuvro Dev","D","80",""],["কুমার বিশ্বজিৎ","Kumar Bishwajit","D","80",""],["এন্ড্রু কিশোর","Andrew Kishore","D","80",""],["সাবিনা ইয়াসমিন","Sabina Yasmin","D","80",""],["রুনা লায়লা","Runa Laila","D","80",""],["সৈয়দ আব্দুল হাদী","Syed Abdul Hadi","D","80",""],["খালিদ হাসান মিলু","Khalid Hasan Milu","D","80",""],["বেবী নাজনীন","Baby Naznin","D","80",""],["কনকচাঁপা","Kanak Chapa","D","80",""],["রবি চৌধুরী","Robi Chowdhury","D","80",""],["মনির খান","Monir Khan","D","80",""],["মিতালী মুখার্জী","Mitali Mukherjee","D","80",""],["সামিনা চৌধুরী","Samina Chowdhury","D","80","UCp339usXnp9Q4br_FBA3VOQ"],["ফেরদৌস ওয়াহিদ","Ferdous Wahid","D","80",""],["হাসান চৌধুরী","Hasan Chowdhury","D","80",""],["বাদশা বুলবুল","Badsha Bulbul","D","80",""],["ফাহমিদা নবী","Fahmida Nabi","D","80",""],["বারী সিদ্দিকী","Bari Siddiqui","D","80",""],["হাবিব ওয়াহিদ","Habib Wahid","D","00","UCb6WXJLBYzeBwPRlBlD_rhA"],["আসিফ আকবর","Asif Akbar","D","00","UCllljW1eDjFQljKj6eTnACA"],["বাপ্পা, সঞ্জীব ও দলছুট","Bappa, Sanjeeb, Dalchhut","D","00","UC83y501NZcT1Zqq-1Yw5mTw"],["অর্ণব","Arnob","D","00",""],["ফুয়াদ","Fuad","D","00",""],["আর্টসেল","Artcell","D","00","UCNBEvFAO2qM9RK7Mv5op19w"],["শিরোনামহীন","Shironamhin","D","00","UCSPLBx-Une0-stfeHrd4hsA"],["ব্ল্যাক","Black","D","00","UCMo1MEcrb0dTIPoQ4y6WTUg"],["অর্থহীন ও সুমন","Aurthohin, Bassbaba Sumon","D","00",""],["নেমেসিস","Nemesis","D","00","UCNeIHsIzP4eH-j1DsHfZg7Q"],["আরবোভাইরাস","Arbovirus","D","00","UCeoxB2-8kPsgJUVoIvrHaow"],["ক্রিপটিক ফেইট","Cryptic Fate","D","00","UC-efRPQKZ4UZlXyfYTmfxUA"],["চিরকুট","Chirkutt","D","00","UCWZX6X9tCY_qW24KfFrhntw"],["শূন্য","Shunno","D","00","UCKRy99E-QnbIgigg98vEjgA"],["বালাম","Balam","D","00",""],["হৃদয় খান","Hridoy Khan","D","00","UCHx5EhJ0M_wRaXTHet_ckGg"],["মিলা","Mila","D","00","UCv5UWV8TBa0rxWrXFO6h6oA"],["কনা","Kona","D","00","UCuasg7z5DCwwnuwf0-IHRdw"],["ন্যান্সি","Nancy","D","00",""],["আরফিন রুমি","Arfin Rumey","D","00",""],["এস আই টুটুল","S I Tutul","D","00",""],["কৃষ্ণকলি","Krishnokoli","D","00",""],["তৌসিফ","Tausif","D","00",""],["তাহসান","Tahsan","D","00",""],["মমতাজ","Momtaz","D","00",""],["ফজলুর রহমান বাবু","Fazlur Rahman Babu","D","00",""],["কোক স্টুডিও বাংলা","Coke Studio Bangla","D","10","UCIB65_E_7XEScU2NB135wDw"],["অ্যাশেজ","Ashes","D","10","UClVaQ3lRe2eWpPLYMShLxPw"],["মেঘদল","Meghdol","D","10","UCw3Dzl3e7Em60UCuHeqVv8Q"],["জলের গান","Joler Gaan","D","10","UClWarrJuS-w21YSJNcmiYxg"],["সোনার বাংলা সার্কাস","Shonar Bangla Circus","D","10","UCjhOuAp6d97DTicY9o1LS-w"],["আভাস","Avash","D","10","UCfQMmf0dd6ZMiNSL-5k7YDw"],["বে অব বেঙ্গল","Bay of Bengal","D","10","UCDnr9igbn2NfOFU7DfixtNA"],["আভয়েড রাফা","AvoidRafa","D","10","UC2YrISjgDmg3mqsTCpv6Ryg"],["ইমরান","Imran","D","10","UCcBBLGI_lH5xV_zjDsvOU9w"],["প্রীতম হাসান","Pritom Hasan","D","10","UCHbYKM5gX8zQu4KlnhidraA"],["পড়শী","Porshi","D","10","UCJIS91IWSBY5h_imKACNT6g"],["মিনার","Minar","D","10",""],["তানভীর ইভান","Tanveer Evan","D","10",""],["আরমান আলিফ","Arman Alif","D","10",""],["মহীনের ঘোড়াগুলি","Mohiner Ghoraguli","K","80","UC5l14u7MtfM2If_3_-uaDCA"],["কবীর সুমন","Kabir Suman","K","80",""],["নচিকেতা","Nachiketa","K","80","UCJclBdQgLaje_scL7ilFCnQ"],["অঞ্জন দত্ত","Anjan Dutt","K","80","UCUdzodYiouqsfb_1aGTCmSA"],["কুমার শানু","Kumar Sanu","K","80",""],["বাপ্পী লাহিড়ী","Bappi Lahiri","K","80",""],["অমিত কুমার","Amit Kumar","K","80",""],["ইন্দ্রনীল সেন","Indranil Sen","K","80",""],["শ্রীকান্ত আচার্য","Srikanto Acharya","K","80",""],["লোপামুদ্রা মিত্র","Lopamudra Mitra","K","80",""],["ভূমি","Bhoomi","K","00",""],["ক্যাকটাস","Cactus","K","00",""],["শিলাজিৎ","Silajit","K","00","UC9ALiDpudYJ4Ud9eRo0_ChA"],["ফসিলস ও রূপম","Fossils, Rupam Islam","K","00","UCUcewmuD975uClCKgu5rj3Q"],["জিৎ গাঙ্গুলী","Jeet Gannguli","K","00",""],["অনুপম রায়","Anupam Roy","K","10","UCPbbrsi255oBt8EU-eaklMg"],["অরিজিৎ সিং","Arijit Singh","K","10",""],["শ্রেয়া ঘোষাল","Shreya Ghoshal","K","10",""],["ইমন চক্রবর্তী","Iman Chakraborty","K","10",""],["সোমলতা","Somlata","K","10",""],["হেমন্ত মুখোপাধ্যায়","Hemanta Mukherjee","K","60",""],["মান্না দে","Manna Dey","K","60",""],["কিশোর কুমার","Kishore Kumar","K","60",""],["সন্ধ্যা মুখোপাধ্যায়","Sandhya Mukherjee","K","60",""],["লতা মঙ্গেশকর","Lata Mangeshkar","K","60",""],["আশা ভোঁসলে","Asha Bhosle","K","60",""],["আরতি মুখোপাধ্যায়","Arati Mukherjee","K","60",""],["শ্যামল মিত্র","Shyamal Mitra","K","60",""],["সাগর সেন","Sagar Sen","K","60",""],["অখিলবন্ধু ঘোষ","Akhil Bandhu Ghosh","K","60",""],["গোষ্ঠগোপাল দাস","Gostho Gopal Das","K","60",""],["অমর পাল","Amar Pal","K","60",""],["কে মল্লিক","K Mallick","K","20",""],["সচীন দেব বর্মন","Sachin Dev Burman","K","40",""],["দেবব্রত বিশ্বাস","Debabrata Biswas","K","50",""],["সুচিত্রা মিত্র","Suchitra Mitra","K","50",""],["শাহ আবদুল করিম","Shah Abdul Karim","D","60",""],["সতীনাথ মুখোপাধ্যায়","Satinath Mukhopadhyay","K","50",""],["নির্মলেন্দু চৌধুরী","Nirmalendu Chowdhury","K","50",""],["প্রতিমা বন্দ্যোপাধ্যায়","Pratima Bandyopadhyay","K","50",""],["আব্বাসউদ্দীন আহমদ","Abbasuddin Ahmed","D","40",""],["কণিকা বন্দ্যোপাধ্যায়","Kanika Bandyopadhyay","K","50",""],["ফিরোজা বেগম","Firoza Begum","D","50",""],["জগন্ময় মিত্র","Jaganmoy Mitra","K","40",""],["যূথিকা রায়","Juthika Roy","K","40",""],["ইন্দুবালা দেবী","Indubala Devi","K","30",""],["আঙুরবালা দেবী","Angurbala Devi","K","30",""],["কমলা ঝরিয়া","Kamala Jharia","K","30",""],["উৎপলা সেন","Utpala Sen","K","50",""],["আব্দুল আলীম","Abdul Alim","D","50",""],["নীনা হামিদ","Nina Hamid","D","60",""],["কানন দেবী","Kanan Devi","K","30",""],["তালাত মাহমুদ","Talat Mahmood","K","50",""],["আলপনা বন্দ্যোপাধ্যায়","Alpana Bandyopadhyay","K","50",""],["ইলা বসু","Ila Bose","K","60",""]];
+window.SONG_LABELS=[["G Series","UCID-e04-H5Luw7tKq25QS-w"],["Soundtek","UCe1EQZHA239PHtDSAvQAfPw"],["Sangeeta","UCmRSTd4DSZExer2tPuYh3qA"],["Laser Vision","UCpNi3ip_fJY3vLVdqWbTzzA"],["CD Choice","UCIO1zDtxhFjtXhQGuKafUmg"],["CMV Music","UCA4xQWxn2v9FaYgHDmt4giw"],["Dhruba Music Station","UC0gTtCL29NCuex5OApWXpPQ"],["Anupam Movie Songs","UCxjk0jpZguFJuyrNM_EIP3w"],["SVF Music","UCCPPUrQOQ12l9Xr-B7A351Q"],["Saregama Bengali","UCRh-4WUJx8M86gUYL2pyKSQ"],["Amara Muzik Bengali","UCe6txxh-HwjtdOlmXL1md_Q"],["Zee Music Bangla","UCWpuUYOAmHPYDrmcQLJsmwQ"],["Eskay Music","UCGVr3LZWGtgc8WnUP0D_ahA"],["Inreco Bengali","UCgbDZ7rEPGAByPCg2t4fg4A"]];
 window.SONG_ROWS=`sKY8KG1Vg9c|মন শুধু মন ছুঁয়েছে|Mon Shudhu Mon Chuyeche|0||378|D|80|
 FmE9DQgdNm8||Phiriye Dao|1||294|D|80|
 WuvaeNNnSM0||Majhrate Chad Jodi|2||266|D|80|
@@ -256,7 +256,7 @@ cVzqGTuG-BY|মন মাঝি রে|Mon Majhi Re||9|384|K|60|
 kvadzdVaTtg|কফি হাউসের সেই আড্ডাটা|Coffee Houser Sei Addata Aaj Aar Nei|93|9|408|K|60|
 WnQyUOWdWZs||Best of Lopamudra Mitra|81|9|2706|K|80|
 J9y3bHLT_5g||Sabuj Sabuj Gache|95|13|132|K|60|c
-ZCjH6-44tRo|পুরানো সেই দিনের কথা|Purano Sei Diner Kotha||10|202|K|10|r
+ZCjH6-44tRo|পুরানো সেই দিনের কথা|Purano Sei Diner Kotha|93|10|202|K|10|r
 rbct3LnWyXY||Kolkatar Rasogolla||11|209|K|10|
 6hoVp3E10tw||Din Aase Din Jaye||12|310|K|00|c
 wSqdJyYP_RY||Lokgeeti|102|13|2189|K|60|f
@@ -609,7 +609,7 @@ inkJA588Qzk|গাঁয়ের বধূ|Jiban Jatrar Gaan|92|9|913|K|60|
 eVkpvpX4V1s||Jakhan Keu Amake Pagol Bale|93|9|419|K|60|
 o0Ppy7r4N5U|হাজার তারার আলোয় ভরা|Hajar Tarar Aloy Bhora|96|13|276|K|60|c
 c2w9EPqgaPU||Bangla Amar Sorshe|81|9|254|K|80|
-1ypff5sFS_E|শ্রাবনের ধারার মতো|Sraboner Dhara Moto||10|288|K|10|r
+1ypff5sFS_E|শ্রাবনের ধারার মতো|Sraboner Dhara Moto|106|10|288|K|10|r
 VKa3-xB4XT4||Hobe Re Hoichoi l Hoichoi Unlimited l Dev & Koushani||11|191|K|10|
 FKnFtBdGDrQ||Bidhi Go Aamar|102|13|245|K|60|f
 eH4HtCgPR40||Manush Haiya Janma Lobhiya||13|2245|K|60|f
@@ -768,7 +768,7 @@ zI98ba2xwPA|রূপসী দোহাই তোমার|Rupashi Dohai Tomar|
 lUDfXk0k30k||Oi Dure Bahu Dure|93|13|195|K|60|c
 n5TI3-ExPQk||Aaj Tabe Ei Tuku Thak|96|13|231|K|60|
 XrM9mGPVQmU||Megher Pore Megh Jomechhe|81|9|2426|K|80|r
-aGhQ4GUNPTo||Sraboner Dharar Moto||10|164|K|10|
+aGhQ4GUNPTo||Sraboner Dharar Moto|107|10|164|K|10|
 qb3qUW4EyHc||Oh Baby||11|255|K|10|
 zd0sGFfgw18|ষোলোআনা|Sholoana||12|220|K|00|c
 6qWgjD-Vjqk||Tangra Tabu Katan Jay|102|13|182|K|60|f
@@ -1272,7 +1272,7 @@ GzcH4gavxT8|বোঝো না কেন যে তুমি|Bojho Na Keno Je|9
 SB1_FevVKxU||Nonstop Bengali Soulful Melodies||10|2572|K|10|
 3AR2Dl8kM-8||Trippy Lage||11|184|K|10|
 WgjP-VuTcWc||Dana Kata Pori||12|176|K|00|c
-1AXgSaUWgTg||Best Shyama Sangeet||13|2838|K|60|
+1AXgSaUWgTg||Best Shyama Sangeet|105|13|2838|K|60|
 E7tkGH0f-Ug||ft Artcell , Nemesis , Aurthohin , Cryptic Fate , Bl|11|0|4607|D|80|
 Im0UIufWPEA||Maya|3||417|D|80|
 _UQ5jGQ-O44||Carvaan Classic Radio Show|73|9|3343|K|80|
@@ -1329,7 +1329,7 @@ gwnFnx0jT5o|দেখ দয়াল|Dekho Doyal|24|1|250|D|80|
 XGDBhrxNDMI|পড়লে মনে তোমাকে|Porle Mone Tomake||8|282|K|00|c
 5iZU2jYIieQ||Jaya Tomari|86|11|160|K|00|
 TJdpDEqkBwA||Maula Re|88|11|310|K|10|
-cCFkWJf7cvo|শঙ্খ বাজিয়ে মাকে|Shankha Bajiye Make||9|242|K|60|
+cCFkWJf7cvo|শঙ্খ বাজিয়ে মাকে|Shankha Bajiye Make|95|9|242|K|60|
 56pT8MLVPpY|তুই যতো ফুল|Tui Joto Phool|97|13|277|K|60|c
 Rbl7zg_9O-s||Sedin Basantabelay|92|13|187|K|60|
 ez-W7TpLMHc||O Amar Sajani Go|94|13|370|K|60|c
@@ -1395,7 +1395,7 @@ IL_fJcGI43s||Asha Bhosle Special Bengali Songs|97|13|1115|K|60|
 ygiG04U-8bs||Pagla Haowar Badal Diney|94|13|241|K|60|r
 mQF35EyFe8Q||Aaj Noy Gungun|96|13|215|K|60|
 o_z_4Mg6f6M||Hein Go Ma Durga|81|9|241|K|80|
-EqK05sFq_IQ||Ki Kore Bojhai||10|312|K|10|
+EqK05sFq_IQ||Ki Kore Bojhai|93|10|312|K|10|
 k4yaBhGCJQ4||Pala Pala||11|187|K|10|
 c6jUfyn07f0|ঢাকাই শাড়ি|Dhakai Saree||12|258|K|00|c
 Kc15TrzvsdM|প্রানের গোপাল প্রানে আয়|||13|4503|K|60|
@@ -1567,7 +1567,7 @@ LRZMtl_KnGA|আয়না|Ayna|7|1|294|D|80|
 4aF4jbuuHsY|মা গো মা|Ma Go Ma|13|1|246|D|80|
 6lkc5bCUkEg|আমার ঘুম আসেনা|Amar Ghum Ashena|20|1|230|D|80|
 jaUvebmd2Uc|কতবা দুঃখ|Kotoba Dukkho|23|1|324|D|80|
-dtljlfunqHI|৩০ বছর|30 Bochor||2|322|D|10|
+dtljlfunqHI|৩০ বছর|30 Bochor|103|2|322|D|10|
 lD9Q9FEtwlM||Tore Chara||3|252|D|10|
 2WbJtMXgfWQ||Ful Naki Bhul||5|269|D|10|
 A6sd_KN59FE||Deulia||6|280|D|10|
@@ -1696,7 +1696,7 @@ Xli7tGIsWh0||Kishore Asha Duet|94|13|1256|K|60|
 cifigv3kt-k||Joy Sarkar|81|9|294|K|80|
 bW_tsB0xd78|সারামুখ রোদ্দুর|Saramukh Roddur||10|215|K|10|
 hoLPcn-RRBw||Sohag Chand||11|189|K|10|
-livUpNNgKVg|কাদের কুলের বৌ গো তুমি|Kader Kuler Bou Go Tumi||13|209|K|60|
+livUpNNgKVg|কাদের কুলের বৌ গো তুমি|Kader Kuler Bou Go Tumi|105|13|209|K|60|
 8fG0JoglQUM||Jewel With The Stars|11|0|3119|D|80|
 10hBPggOaD8||Hotasha|3||317|D|80|
 oJ6xxmU8VFg||Joto Prem|0||276|D|80|
@@ -1749,7 +1749,7 @@ edMJvHM01J4||Se Jeno Amar Pashe Ajo Bose Ache|94|13|210|K|60|
 vtfb64dnHyk||Ei Abelay|81|9|2505|K|80|
 51dK8qoKK-k||Nodi Bhora Dheu Rap Folk||10|495|K|10|f
 4SlljXDBWhw||Chhoya Chhuyi||11|215|K|10|
-mT7lqHT9B1g||Ghumiye Gechhe Shanto Hoye||13|230|K|60|n
+mT7lqHT9B1g||Ghumiye Gechhe Shanto Hoye|109|13|230|K|60|n
 RwNk0jxck8M||Rong|11|0|291|D|80|
 zEFpYJ9sueg||Mounota|3||231|D|80|
 ZkjhNO7ecEg|ভাসতে চাই|VASHTE CHAI|0||278|D|80|
@@ -1800,7 +1800,7 @@ txNq13Cs5O8|পুলিশ চোরের প্রেমে পড়েছ�
 tj_du5sve_I|কিছু কথা|Kichu Kotha||9|259|K|60|c
 N3s3dY61JKw||Pagla Hawar Badal Diney|94|13|239|K|60|r
 kDy8y4XNxEM||Bachte Chai|81|13|241|K|80|
-WtkjvLwBgTU|গাড়ি চলে না|Shah Abdul Karim||10|291|K|10|f
+WtkjvLwBgTU|গাড়ি চলে না|Shah Abdul Karim|108|10|291|K|10|f
 2-gb2CezKj8||Taarkata||11|106|K|10|
 II9V0wRAHvE|ভাই সাথী মোর|Bhai Shathi Mor||12|345|K|00|c
 3kg_p9TPlyQ||Amrik Singh Arora||13|2370|K|60|
@@ -1889,7 +1889,7 @@ hYfZNqc7lQc|এত প্রেম ছিল|Eto Prem Chilo|16|7|242|D|80|c
 FBaC3_0RhjQ|নিশ্বাসে তুমি বিশ্বাসে|Nishase Tumi Biswase Tumi|13|2|3804|D|80|
 sRIMJRu1Ea0|যে ব্যথা দিয়েছো|Je Betha Diyecho|20|1|293|D|80|
 25_4SLKWaJU|ওয়াল|Wall|23|2|8699|D|80|
-zCw4hO9VSK4|প্রেম করিলে সইতে হয়|Prem Korile Shoite Hoy||2|288|D|10|
+zCw4hO9VSK4|প্রেম করিলে সইতে হয়|Prem Korile Shoite Hoy|104|2|288|D|10|
 5Tzf7N6qP3E||Paglami||3|400|D|10|
 tVpnv4MYeJ8|ছেড়ে দিলাম|Chere Dilam||5|226|D|10|
 pi9g8vMQkLM||Shona Bondhure||6|270|D|10|
@@ -1897,7 +1897,7 @@ FfWqDcGmOLA|সাথী তুমি আমার জীবনে|Sathi Tumi Am
 -CIsIxdkqQc||Borbaad Hoyechi Ami||8|328|K|00|c
 F5p_-gJ5K3I|তোর মত করে কেউ|Tor Moto Kore Keo||9|145|K|60|
 TfVqyuchc_4||Aamar Raat Pohalo|94|13|231|K|60|r
-7ICC0IicPoI||Jayati||10|259|K|10|c
+7ICC0IicPoI||Jayati|106|10|259|K|10|c
 rXfti3B7csU||Tui Theke Ja||11|284|K|10|
 Xv9JcvNqmRM|জয় দুগ্গা ঠাকুর|Joy Dugga Thakur||12|294|K|00|c
 JSjPZmM6wN4||Kolkatari Roke Kato Adda||13|180|K|60|
@@ -1998,7 +1998,7 @@ Up00IGXEI5s||Shibdas Banerjee|94|9|313|K|60|
 LrDQnftFDU8||Majhe Majhe, Bhalobeshe Sokhi, Oje Mane Na||10|364|K|10|r
 KGA_xlmeWTw||Ek Baar Bole Dekh||11|195|K|10|
 KVFebOdyXVg||Tomay Na Bola Kotha||12|320|K|00|c
-YScBhdO1jiw||Jani Ekdin Amar Jiboni Lekha Hobe||13|195|K|60|
+YScBhdO1jiw||Jani Ekdin Amar Jiboni Lekha Hobe|95|13|195|K|60|
 C_PJOvJK3bQ||Moharaj|3||290|D|80|
 YGyh9w7xCIM||Mukhosh|0||219|D|80|
 KVziDXxSsMI||Frustration|1||415|D|80|
@@ -2134,7 +2134,7 @@ dWWHPoUTzco|মন পাখি|Mon Pakhi||9|172|K|60|
 16ZCBqCyEWA||Tomay Ami Mandobasi||10|333|K|10|
 VTFjxAos30Q||Moner Moto||11|297|K|10|
 N3StRrYxOKQ||Tinkuji Ho Tinkuji||12|281|K|00|c
-OhSa3pf22aU|মোহাম্মদ রফি|Best Of Mohd. Rafi||13|939|K|60|
+OhSa3pf22aU|মোহাম্মদ রফি|Best Of Mohd. Rafi|95|13|939|K|60|
 wLqX9PXFYXI||Amon Diney|3||257|D|80|
 _eqeLnniDtI|এ কেমন পরিচয়|E Emon Porichoy|0|2|6967|D|80|
 a-4TvmgoUq8||Miles-Bhalobeshona|1||255|D|80|
@@ -2218,7 +2218,7 @@ VUxfOqoUtSY|মনের নাবিক|Moner Nabik||9|171|K|60|
 eYWkOdFReAE||Harano Sur|94|13|1423|K|60|
 ZfLSoLsgBac||Ekta Siri Bhangar Anko||10|412|K|10|
 Kut5qAIZDgA||Time Machine||11|184|K|10|
-ty-f7N3wQ2I||Best Of Satinath Mukherjee||13|977|K|60|
+ty-f7N3wQ2I||Best Of Satinath Mukherjee|105|13|977|K|60|
 xkLvNVVI93A||Baywarish|3||489|D|80|
 70uxlU4X_Dk||Miles-Pata Jhorey Jay|1||312|D|80|
 BVjFqorE_W4||Tomakei Chai|2||247|D|80|
@@ -2296,7 +2296,7 @@ QZCS4FMN2X4|মা|Maa||9|213|K|60|c
 4d8yVmYdFKI||Aaha Ki Darun Dekhte|94|13|159|K|60|c
 Cap1O5ZtapU|মন|Kuasha Jakhon||10|168|K|10|
 E1TNK0jAGpI||Mon Bhese Jae (M)||11|280|K|10|
-J6EjmpSdXfA||Pagal Haowa||13|224|K|60|
+J6EjmpSdXfA||Pagal Haowa|99|13|224|K|60|
 3qQlzYmlHE4||Nei Tumi|3||339|D|80|
 Yh5l15htMb4||Miles-Premer Agoon Jalo|1||245|D|80|
 rqRpLLEDlMs|কেমন আছো||2||326|D|80|
@@ -2372,7 +2372,7 @@ WobIf9_Cnqg|পৃথিবীতে প্রথমত আসা|Prithibite Pro
 bnFiJ_e_dEg|তুমি আশে পাশে|Tumi Aashe Paashe||8|279|K|00|c
 DOqS_mOYxdo|যখন এসেছিলে|Jakhan Esechile||9|276|K|60|r
 MbMVHImWUGU||Shikhte Tomay Hobei|94|13|209|K|60|
-Z0e9iatmjsA|মনে করি আসাম যাবো|Mone Kori Assam Jabo||10|261|K|10|
+Z0e9iatmjsA|মনে করি আসাম যাবো|Mone Kori Assam Jabo|93|10|261|K|10|
 5S8QMIaCcUo||Dheere Dheere||11|225|K|10|
 OBchxvjWtEA|আগমনী|||13|2284|K|60|
 hFbs4kudY4M||Omanush|3||374|D|80|
@@ -2488,7 +2488,7 @@ NCOoG2wRdN0|ওরা বলে গেছে|Ora Boley Geche||9|271|K|60|
 -5kQqTl9ml0||Karo Keu Naiko Aami|94|13|287|K|60|c
 MvBUIU9ZkqA||Monta Ahare||10|207|K|10|
 QtnD10k7P8g||Ma Dugga Elo||11|220|K|10|
-SlzLoMKEjw0||Ami Bonoful Go||13|206|K|60|c
+SlzLoMKEjw0||Ami Bonoful Go|95|13|206|K|60|c
 PEv1aEyY9tg||Shadhikar|3||301|D|80|
 K7J8IkUIqPE||Ghorey Loiya Jao|1||368|D|80|
 S70EBGuHxq0||Ekaki Akjon|2||301|D|80|
@@ -2665,7 +2665,7 @@ P_w30XIJ6yw|নাম রেখেছি বনলতা|Naam Rekhechhi Bonolata
 h6yGW97KSrk||Hot Bangla ITEM Songs JukeBox||10|790|K|10|
 cf9k-ZvvFcU||Adorer Khelaghor||11|260|K|10|
 LkJWbqX_DGw||Alta Sindoor||12|106|K|00|c
-eLH9_xcxC6g||Rathindranath Roy||13|2944|K|60|f
+eLH9_xcxC6g||Rathindranath Roy|109|13|2944|K|60|f
 Ky73Ki82Cik||Rupa Chand|3||291|D|80|
 Jvh9B48a2Y8||Eshona|1||344|D|80|
 p6aKTly9mP4||Momotay Cheye Thaka|2||239|D|80|
@@ -2697,7 +2697,7 @@ J6dY-hNHYMI|ওরে মন উদাসী|Ore Mon Udashi||8|259|K|00|c
 ZxdiQ2SRTKs|পাগলা হাওয়ার বাদল দিনে|Pagla Hawar Badol Dine||9|218|K|60|r
 Nop5QTRsBWc|বারে বারে আর আসা হবে না|Bare Bare Aar Aasa Hobena||10|217|K|10|f
 2Dk7N_W_ylc||Bhulgulo Ke Aaj Bhule||11|347|K|10|
-fo3UyTj4kAA||Hay Hay Saat Paake Bandha Poro Na||13|196|K|60|f
+fo3UyTj4kAA||Hay Hay Saat Paake Bandha Poro Na|110|13|196|K|60|f
 sWIkGiEuvhY||Jononi|3||336|D|80|
 4iUlL6afJX4||Shupto Bashona|1||238|D|80|
 X_v0E1Veuns||Kemon Acho|2||285|D|80|
@@ -2730,7 +2730,7 @@ Ado8bz0scC4|সাথী|Sathi||8|2377|K|00|c
 PQp5_vH0itE|কথায় কথায় যে রাত হয়ে যায়|Kothay Kothay Je Raat||9|216|K|60|
 B-oI_74sL0I|ভেবেছি তোকে ভুলে যাবো|Bhebechi Tokey Bhule Jabo||10|315|K|10|
 1AsVWKWzPK0||Jiya Re Mora||11|291|K|10|
-pJ66A1IrO-I||Amar Pal Provati Sangeet||13|2752|K|60|f
+pJ66A1IrO-I||Amar Pal Provati Sangeet|103|13|2752|K|60|f
 Sme_xbLKKl8||Prottichobi|3||345|D|80|
 sZ5vtLG10PY||Miles-Anamika|1||338|D|80|
 AJUaWUpvyhU||Bhalolage Amar|2||272|D|80|
@@ -2790,7 +2790,7 @@ C396EinEs3Y||Kichchu Chaini Aami||8|384|K|00|c
 mcN2n2Mu3BE|একদিন স্বপ্নের দিন|Best Of June Malia||9|2453|K|60|
 43tYCPY0LzQ||Shei Chena Raasta||11|215|K|10|
 AoLzp7lur6E||Pakka Ghughu Maal||12|231|K|00|c
-pD_qeRQDGZc|বাংলা লোকগীতি|||13|2355|K|60|f
+pD_qeRQDGZc|বাংলা লোকগীতি||99|13|2355|K|60|f
 bE3Js8Bh7bQ||Dhushor Manchitro|3||364|D|80|
 tTIIlHPwsnI||Tumi Ki Shukhi|1||269|D|80|
 loc12bKEkMo||A Akash Emon Akash|2||218|D|80|
@@ -2896,7 +2896,7 @@ xIGVMXAtvIc|তোমার বুকে আমার বাড়ি|Tomar Buke
 homKn6fA8gE|রমজান|Ramadan||3|250|D|10|
 yw1Id365Wjg||Amader Shei Prem||6|363|D|10|
 VfhkWBNL3lc|তোমাকে ভালোবেসে|Tomake Bhalobeshe||7|290|D|80|c
-yK3owe6qh1U|ভালো কইরা বাজান গো|Bhalo Koira Bajao Go||9|201|K|60|f
+yK3owe6qh1U|ভালো কইরা বাজান গো|Bhalo Koira Bajao Go|110|9|201|K|60|f
 jCmcTGRT2Fw||Tumi Shotti Hoyeo Kolpona||11|263|K|10|
 zRpKrUbJqSM|অধিকার|Adhikar||13|1941|K|60|c
 -L-L3Ln0nO8||Din Bodol|3||358|D|80|
@@ -3041,7 +3041,7 @@ z07eWe2S3Bo|কার সাথে তুই বাধলি ঘর|Kar Shathe T
 mma5f80AA3I|ইদানিং আমার|Edaning Amar||2|355|D|10|
 9n6t7pEXUpw|দুই নয়নের আলো|Dui Noyoner Alo||3|338|D|10|
 sinSV80utQQ|আমিতো একদিন চলে যাবো|Amito Ekdin Chole||7|292|D|80|c
-ZxIi1uih-SI|সোনা বন্ধু রে|||9|2259|K|60|f
+ZxIi1uih-SI|সোনা বন্ধু রে||112|9|2259|K|60|f
 9BdJ2n-uB8Q||Mone Kori Assam Jabo||13|255|K|60|f
 ktvu_syx4XE||Ojante|3||362|D|80|
 bv6HOmuFSbw||Janiye Dao|1||275|D|80|
@@ -3062,7 +3062,7 @@ Rp7Mew89bLM|অন্তরে বাহিরে তুমি|Ontore Bahire Tum
 o_Lc4Z_WL1Q|এলোমেলো|Elomelo||2|249|D|10|
 KfIoghDfNck|কেউ কারও নয়|Kew Karo Noy||3|256|D|10|
 Hg2iXsw26GI|কোন ডালের পাখিরে তুই|Kon Daler Pakhire Tui||7|268|D|80|c
-shXo2OJiUs4|অমর পাল স্পেশাল|||9|2587|K|60|f
+shXo2OJiUs4|অমর পাল স্পেশাল||103|9|2587|K|60|f
 abWCmftC8oE||Bondhe Maya Lagaiche||13|222|K|60|f
 fsO0Z-pLIz8||Warfaze in|3||617|D|80|
 vqIaBCtGslc||Rockstar|1||294|D|80|
@@ -3183,7 +3183,7 @@ Z4V0rJHgrLU|অপ্রত্যশিত|Conopy||1|3274|D||
 ggC90wRfwo0|গাঁয়ে ফিরা যাই|Gaye Fira Jai|16|2|310|D|80|
 qFZmOjeBjEM|তুমি আমার মনের|Tumi Amar Moner||2|201|D||
 iWQjCiQbkiE||Shonamoni Maa||3|324|D|10|
-O3p7BYgEVxE||SWAPNOLOK HOTE||13|204|K|60|
+O3p7BYgEVxE||SWAPNOLOK HOTE|99|13|204|K|60|
 bZcGwNZkX84||Nishshobde|3||343|D|80|
 cQwX_zSy0Nk||Jala Jala MILES on South Asian Bands Festival 2009 i|1||103|D|80|
 8tf-d6-sGHM||Shararat Jegechi Aka|2||308|D|80|
@@ -3266,7 +3266,7 @@ evJzdC0_yBA||Tumi Rouddur||0|277|D|10|
 qJr7s4huALw|হৃদয়ের অন্তরালে|Hridoyer Ontorale||1|304|D||
 fV0uGZoplaY|এ কোন ব্যথায় বুক ভেঙ্গে যায়|Jewel||2|278|D||
 3Z6AGBJnPho||Nondini||3|276|D|10|
-l7CCr4nsXaY||S.D.Burman||9|211|K|60|
+l7CCr4nsXaY||S.D.Burman|105|9|211|K|60|
 TZWlKn-WSck||Dekhi Jodi Sundari||12|299|K|00|c
 dzaXJK0EMYs|ইয়াংসি|Yangtze||13|262|K|60|
 F8z14HqGbSc||Miles Oshohay|1||401|D|80|
@@ -3323,7 +3323,7 @@ goCsul6myz0||Bhojbaji|87||248|K|10|
 8o5Fta8nWWQ|কি কথা বলিবো|Ki Kotha Bolibo||1|244|D||
 DC1YyArFuI8|তুমি|Tumi||2|2940|D||
 RHstzuHzOh4||Sanat Singha||9|207|K|60|
-TDgArwXBWbo||Ei Akash Stabdho Neel||13|277|K|60|
+TDgArwXBWbo||Ei Akash Stabdho Neel|111|13|277|K|60|
 jLuyhRScu_Q||Miles-Anabil Bishashey|1||280|D|80|
 PSepIm3oN4U||Shadhinotar Bijmontro|2||271|D|80|
 3vcE8979Cm0||Tomar Opekkhay|32||311|D|00|
@@ -3336,7 +3336,7 @@ Rr4BMzi3D_g|ঘরেতে ভ্রমর এলো|Rabindrasangeet|87||220|K|
 Y1yKEa2kc_Q|ভালোবাসি বলেরে বন্ধু|Bhalobashi Bolere Bondhu||1|230|D||
 dPsPC1fzI90|যে প্রেম র্স্বগ থেকে|Je Prem Shorgo Theke||2|212|D|10|
 E06fRQt1ah8||Neel Neel Shari||3|280|D|10|
-Hz2Z6Z0D0DQ|শ্যামল মিত্র স্পেশাল|||9|2716|K|60|
+Hz2Z6Z0D0DQ|শ্যামল মিত্র স্পেশাল||99|9|2716|K|60|
 a3rhA8l0DnU||Baby Jaan Jaan||12|123|K|00|c
 Pd0JBIU_c30||Ajke Chhoto Dolnakhani||13|243|K|60|
 9WysXuFOZpY||Miles-Hello Dhaka|1||350|D|80|
@@ -3402,9 +3402,9 @@ PbChuhu3tIk||UDUMBHOOM|87||245|K|10|
 t_F9zNgMUiQ||Bidrohi||0|191|D|10|
 AL_p7_eEaD0|বুকের জমিন করলাম খালি|Tinni||1|298|D||
 B1-I91QfYEI|কি ছিলে আমার|Ki Chile Amar Tumi||2|260|D|10|
-OUrWw59BDxU|খেলাঘর বাঁধতে লেগেছি|Khelaghar Bandhte Legechhi||9|181|K|60|r
+OUrWw59BDxU|খেলাঘর বাঁধতে লেগেছি|Khelaghar Bandhte Legechhi|113|9|181|K|60|r
 8ep-SdZhbmY|চুম্মা|Chumma||12|195|K|00|c
-VykWH20UqYM|আমার এ পথ|||13|2091|K|60|r
+VykWH20UqYM|আমার এ পথ||106|13|2091|K|60|r
 Q-5X2P6I0e8||Bamba Live Chapter 1 Miles Jala Jala Live|1||414|D|80|
 Bba5Sc2L7bg|বাংলাদেশ|Tipu (Obscure Band) Shawkat|2|1|352|D|80|
 nVBVH16qL0k||Shiri|32||220|D|00|
@@ -3433,7 +3433,7 @@ LM4plEYty-c||Srabon O Kosto|33||325|D|00|
 iQNRiaonyiI||Ambition|74|9|355|K|80|
 5TiqEWtJIe4|মাঝ রাতের তারা|Majhraater Tara|85|9|261|K|00|
 jRY4m2IR4f8||Prosenjit I Rituparna|87|10|312|K|10|
-hzXL_VSYgW8||Shedin Akashe Sraboner Megh||0|259|D|10|
+hzXL_VSYgW8||Shedin Akashe Sraboner Megh|95|0|259|D|10|
 KkIFnDkqPyM|তুই আমার সব|Tui Amar Sob||1|875|D||
 smqKM-w7B7A||Sangeeta Exclusive Eid ul Fitor Release||2|152|D||
 zUvh4BgriSo|দিশেহারা মন|Dishehara Mon||3|225|D|10|
@@ -3458,7 +3458,7 @@ iaep6x8HUHQ||Tomar Chokher Kalo|85|9|310|K|00|
 7WuTVTEg9tU|সুপার হিট বাংলা গান অনুপম রায়||87|10|1425|K|10|
 mWQ07nbbUvk||Aaj Kotha Chilo||0|297|D|10|
 Bfm3X1rfp78|ক্ষমা|Khoma||1|3230|D||
-w1EHroq7lEM|ভুলিতে পারিনা|Vulite Parina||2|259|D|10|
+w1EHroq7lEM|ভুলিতে পারিনা|Vulite Parina|104|2|259|D|10|
 p0FiRKVa-i8|ওয়ান পিস|One Piece||3|260|D|10|
 JNJX9pvhSY4||Rimjhim Rimjhim||13|208|K|60|c
 Ty88MZwWQjc|কেন এমন হলো|Keno Emon Holo|1|2|259|D|80|
@@ -3488,21 +3488,21 @@ Bw7mhFs4B14||Kokhono Bhalobashoni|33||334|D|00|
 qRGtOBBIxuc||Aaynate|87|11|108|K|10|
 SOxXhtKMmkE|ও আকাশ বলে দাও|O Akash Bole Dao||2|229|D|10|
 aYHhm4yfBlY||Madok||3|296|D|10|
-3932o74TBqc||Gother Rakhal Bole De Re||9|282|K|60|n
+3932o74TBqc||Gother Rakhal Bole De Re|114|9|282|K|60|n
 mhGs9PNFUBg||Bristir Gaan||13|1622|K|60|
 12Cjun_flaE||Comilla Victorians Stage Live|33||2060|D|00|
 _WU_YlO3Th4||Khoma Koro|87|11|244|K|10|
 HqLGLOMkOkc|বাকা চোখ বলোনা|Baka Chokhe Bolo Na||2|243|D||
 UJQjuETBph8||Nayok Raj||3|253|D|10|
 QR5q1xhkcqo||Jodi Radha Hote Shyam||9|261|K|60|
-_ZU_RMPVOUU||Akashbhara Surjo Tara||13|175|K|60|r
+_ZU_RMPVOUU||Akashbhara Surjo Tara|106|13|175|K|60|r
 O_xFSe4fZuA|পৃথিবীর যত সুখ|Prithibir Joto Sukh|32|0|337|D|00|
 TOFNp7ANWPA||Jaan Re|33||319|D|00|
 h5uCv3ef0fw||Sarkari Karmachari|74|9|218|K|80|
 mjwWWdEbn8A||Sanjhbati|87|11|401|K|10|
 lhYBvXK3ZdU|তুমিতো আমায় ভালোবাসোনি|Tumito Amay Valobashoni||2|334|D|10|
 OZIFti8mj0c||Mon Re||3|310|D|10|
-EI65EAQGq50||Keno Janni Na Je Shudhu||9|192|K|60|
+EI65EAQGq50||Keno Janni Na Je Shudhu|115|9|192|K|60|
 uYj9zc9OqY4||Lorai||13|330|K|60|
 bnNEnS4xd4o||Je Hridoy Ekbar|33||312|D|00|
 a2sNEI-_R3s||Ek Din Jhar Theme Jabe|74|9|364|K|80|
@@ -3510,7 +3510,7 @@ qAXWLnp5bzE||Kagojer Bari|87|11|227|K|10|
 9gBWVspFsVc||Araley||0|2970|D|10|
 G-BzHHaPU8I|চাই আমি তোকে|Chai Ami Toke||2|274|D|10|
 a_YGG-jQAHY|রাসূল প্রেম|Rasul Prem||3|281|D|10|
-2KbsY4qmG28||Banshi Shune Aar Kaj Nai||9|220|K|60|
+2KbsY4qmG28||Banshi Shune Aar Kaj Nai|105|9|220|K|60|
 bJrGk8tqORw||Sumangal Khyapa||13|1730|K|60|
 T1QtU74zWfM||Akash Nilimay|33||316|D|00|
 ucJ-RRFOyKU||Ami Mukkhu Sukkhu Manush|74|9|363|K|80|
@@ -3544,7 +3544,7 @@ IMoRWU2Q9kU||Nilanjana (Dulchhe Haoay)|74|9|406|K|80|
 LZJ4otO6dKQ|প্রতিদিন আমি|Protidin Ami||2|2629|D||
 dauUyQb_QLo||Vuilla Gecho||3|283|D|10|
 q2GTqoKaeJI||Ami Sab Chhere Ma||9|206|K|60|
-z3jBq_F2i9w||Ansuman Roy||13|1762|K|60|f
+z3jBq_F2i9w||Ansuman Roy|105|13|1762|K|60|f
 oU_xRIDCOl4|ফিরে আসোনা|Fire Ashona|32|2|309|D|00|
 BMhhsZBuF0w|হবে না দেখা|Hobe Na Dekha|87|9|214|K|10|
 _xMW9tOUj-s||Ishray Diyechi Bole||0|2001|D|10|
@@ -3639,7 +3639,7 @@ UF559IdZvoo||Moner Moto Mon||0|302|D|10|
 P-Nd90xu_XE|দে মা আমায় রাজা করি|De Ma Amai Raja Kori||13|242|K|60|
 _ZCNR62vi6Q|আমি বাঙ্গালী|Ami Bangali|32|1|270|D|00|
 aIOUS7SEuVw|সঞ্চিতা ফিরে এসো||33|1|302|D|00|
-0CCYVkIGgf4||Agamoni||13|2562|K|60|
+0CCYVkIGgf4||Agamoni|103|13|2562|K|60|
 PiprG_UoirE|বলছি তোমাকে|Bolchi Tomake|32|2|2543|D|00|
 fa5SG-jpY3o|তুমিও কাঁদবে একদিন|Tumio Kadbe Ekdin|33|1|328|D|00|
 5YRsux04N5U||Mon Metechhe||13|2118|K|60|r
@@ -3657,7 +3657,7 @@ QlHS6Lyix-M||Aami Kaan Pete Roi||13|2618|K|60|r
 93FHCgG1TSU|ভালোবাসবো বাসবোরে বন্ধু|Valobashbo basbore bondhu|32|3|296|D|00|
 M2Cn5HPf4EM|এসো হে বৈশাখ|Esho He Baishakh|33|1|275|D|00|
 PC02oVEr3bA||Classroome Boshe Shekha||0|490|D|10|
-kGZ__K38fJk||Tribute To Ansuman Roy||13|204|K|60|f
+kGZ__K38fJk||Tribute To Ansuman Roy|99|13|204|K|60|f
 R-jwLArO7UQ||Projapoti|32|3|271|D|00|
 ilAOM5Ru4NQ|শুধু তোমায় ঘিরে|Shudhu Tomay Ghire|66|6|476|D|10|
 hjv5aqHDqDw|নিষ্ঠুর তুমি|Nishthur Tumi|33|1|255|D|00|
@@ -3684,13 +3684,13 @@ ptZC6WaqYiM||Ami Path Bhola Ek Pathik||13|335|K|60|r
 Qu8eCkwwsPc|র্সূযমুখী প্রেম|Surjomukhi Prem|32|2|234|D|00|
 QVz1hbGtuT4|আজানের ঐ পবিত্র সুর|Azaner Oi Pabitra Sur|66|6|254|D|10|
 KkLtETQPXWA||Beach Town||0|261|D|10|
-ixYR7I3KWgo||Satinath Mukhopadhyay Special||13|1274|K|60|
+ixYR7I3KWgo||Satinath Mukhopadhyay Special|95|13|1274|K|60|
 LzgT0Yr3tuI|এক মুঠো ভালোবাসা|Ek Mutho Valobasha|32|2|255|D|00|
 UxnRpIknQCE|রাখিস আমার হাতটা ধরে|Rakhish Amar Haat Ta Dhore|66|6|290|D|10|
-2LMSnLHL2lE|সতীনাথ মুখোপাধ্যায়ের সেরা গান|Best Of Satinath Mukherjee Bengali Songs||13|977|K|60|
+2LMSnLHL2lE|সতীনাথ মুখোপাধ্যায়ের সেরা গান|Best Of Satinath Mukherjee Bengali Songs|95|13|977|K|60|
 XP8IFvGoNB8||Guchiye Rakha Shobdomala|66|6|295|D|10|
 ppW_J5h2evU||Bristi||0|275|D|10|
-gwnt997ZQeQ||Abaro Phagun Esechhey||13|338|K|60|
+gwnt997ZQeQ||Abaro Phagun Esechhey|99|13|338|K|60|
 3AFTntaFTMI|বাবা নেই|Baba Nei|33|5|329|D|00|
 tTASSbEvwgw||How Can You Fall In Love||0|304|D|10|
 5-ecQ2M869c||Sandhani Pankhi||13|333|K|60|
@@ -3729,7 +3729,7 @@ YRTMjj8G43U||Hariyechi Mon||0|279|D|10|
 Aa6zcDsdDOU||Amar Jiban Lipika||13|1413|K|60|
 e-eJY7Je5CI|টিপটিপ বৃষ্টি|Tip Tip Brishty|33|6|275|D|00|
 gSiXIhw-B74||Janina||0|379|D|10|
-brcUYQ8VCaA||Ei Ki Go Shesh Gaan||13|174|K|60|
+brcUYQ8VCaA||Ei Ki Go Shesh Gaan|95|13|174|K|60|
 P-GKOKJyTuI||Tumi Kemne Eto Nithur||0|290|D|10|
 TDhuf4uSkMQ||Mayer Mahima||13|347|K|60|
 0hKZxdIK75s||Ami Jodi Kalo Holam||13|186|K|60|
@@ -3793,7 +3793,7 @@ BYkNJOkbWSM||Bhalo Lage Na|47||372|D|00||1
 XOgZo66gKQA||Ami Tomakei Boley Debo|34||323|D|00||1
 QrU4pVHHeMQ|পুরোনো চাঁদ|Purono Chand|75||308|K|80||1
 u9J1gNcCmqY|নেশা|Nesha|71|0|337|D|10||1
-INKynJviuRA|জানরে তুই|Jaan Re Tui||0|325|D|10||1
+INKynJviuRA|জানরে তুই|Jaan Re Tui|93|0|325|D|10||1
 xZ9tQ8W2MgE|পাগল তোর জন্য|Pagol Tor Jonno|50|0|331|D|00||1
 C-0vOChcjHo|আলো|Alo|55|0|275|D|00||1
 1occB0n7xzw|খুঁজে খুঁজে|Khuje Khuje|51|0|342|D|00||1
@@ -3990,7 +3990,7 @@ luwBP8wkhmE|তুমি বললে আকাশ হব|Tumi Bolle Akash Hobo|
 AbF3df7cZ2E|তোমার নামে একি নেশা|Tomar Name Eki Nesha|10|0|306|D|80||1
 l2BooJEP8aM|মিথ্যা শিখালি|Mittha Shikhali||4|343|D|10||1
 AbANbq6D3J0||DIL DANCE MARE||5|225|D|10||1
-2prZz54mn3k|শোনো গো দখিন হাওয়া|Shono Go Dakhin Hawa||9|207|K|60||1
+2prZz54mn3k|শোনো গো দখিন হাওয়া|Shono Go Dakhin Hawa|105|9|207|K|60||1
 7rvXdmIuzrw|একটু লজ্জা চোখে|Ektu Lojja Chokhe||12|297|K|00|c|1
 actqFI5I_l8|আমার তুই ছাড়া কে|Amar Tui Chara Ke|4|0|320|D|80||1
 2xrYGnQmyZA|প্রতীতি|Protiti|37|0|117|D|00||1
@@ -4062,7 +4062,7 @@ Q3vt2KATys8||Ki Kore Bhulecho|47||256|D|00||1
 6gmW3dLF0nY||AAYAT|66||225|D|10||1
 DTLxTUn7XSw||Bijoyer Gaan|34||279|D|00||1
 HKrou2ENSe8|2441139 বেলা বোস|2441139 Bela Bose|75|9|321|K|80||1
-94o2IeenQ9g|বসন্ত হাওয়া|Boshonto Hawa||0|304|D|10||1
+94o2IeenQ9g|বসন্ত হাওয়া|Boshonto Hawa|93|0|304|D|10||1
 hExKfW981d4|ওরে প্রিয়া|Ore Priya|51|4|328|D|00||1
 N5jdpMxT-CY|আর কতকাল আমি সইবো|Aar Katokal Ami Saibo|76|9|363|K|80||1
 1TdaNBeUAgQ|মন যেখানে হৃদয় সেখানে|Mon Jekhane Hridoy Shekhane||4|8242|D|10|c|1
@@ -4187,7 +4187,7 @@ Kyn-llyEtDY|নিঃসঙ্গতা|Nishshongota|34||260|D|00||1
 d1zItGxekHc||Garden Garden|49|6|270|D|00||1
 Ymg3cOl2lgM|কথা কন ঠিক না বেঠিক, Sochi Shams|Kotha Kon Thik Na Bethik||0|137|D|10||1
 jOcg7QkO_o0|তোমার সুরে সুর বেঁধেছি||76|9|257|K|80||1
-TdY282SkTXs|সোনা পাখি ২|Sona Pakhi 2||4|368|D|10||1
+TdY282SkTXs|সোনা পাখি ২|Sona Pakhi 2|31|4|368|D|10||1
 dfdJqemmtAc|দোতারা|Dotara||6|279|D|10||1
 Ov_SAJO2AYs|যেও না আমায় ছেড়ে|Jeo Naa Amay Chhere||12|300|K|00|c|1
 x85bSZZUgm4||Chakku Maira|4|0|274|D|80|c|1
@@ -4225,7 +4225,7 @@ mYGwGazBChQ|মিনিস্টার|Minister||4|8865|D|10|c|1
 tYJWJqIMm6k||Ek Jamuna|32||289|D|00||1
 iXS9NWCdOD4||Bodle Gechi|47||295|D|00||1
 Rr4RSN7M82I||Shob Chup|34||249|D|00||1
-N78UN-E-Uo0|পাখি উড়াল দিছে রে|Pakhi Ural Diche Re||0|392|D|10||1
+N78UN-E-Uo0|পাখি উড়াল দিছে রে|Pakhi Ural Diche Re|31|0|392|D|10||1
 h3j0nz8786w|জনম জনম|Jonom Jonom||4|338|D|10||1
 ntb-E86aL94|আমার কষ্টের জল|Amar Koshter Jol||6|297|D|10||1
 iFnx8CMEmPc|সাথী এত ভালোবাসা|Sathi Eto Bhalobasha||12|296|K|00|c|1
@@ -4241,7 +4241,7 @@ SryOctkHNZo|একলা হলেই বুঝতে পারি|Ekla Holei Bu
 03QJQzSNz3o||Mad I Am Mad||12|234|K|00|c|1
 XaaS18HrMAE||Ki Je Jatona|47||304|D|00||1
 Jh95Bg7rRDQ|ফিরে এসো||34||324|D|00||1
-mNp9tZXcRLg|যৌবন গেলে আর প্রেম হবে না|Joubon Gele Prem Hobena||0|271|D|10||1
+mNp9tZXcRLg|যৌবন গেলে আর প্রেম হবে না|Joubon Gele Prem Hobena|103|0|271|D|10||1
 FmVzAlcf8UE|ভাইজান ঈদে এলো রে|Shakib Khan||12|221|K|00|c|1
 aPwgCPONThk||Hey Jibon (Piano Version)|47||296|D|00||1
 2gJbRNuZjMs|যদি হাতটা ধরো|Jodi Hatta Dhoro|66||222|D|10||1
@@ -4291,7 +4291,7 @@ QAbwijbyJn4||Ekhaney Keu Nei- Bonolota Sen- Bappa Mazumder- Masud|34||363|D|00||
 Ezk7FT5vmWE||Remembering Zubeen Garg||12|6045|K|00|c|1
 FTKv-WHK9Xw||Shono Ai Kotha|47||245|D|00||1
 wA7e5uekluc||Gari Chole Na- Dalchhut Live From Practice Pad|34||403|D|00||1
-jeGvJ3okSb4||Golpo Chilo||0|333|D|10||1
+jeGvJ3okSb4||Golpo Chilo|93|0|333|D|10||1
 tCH2T4k5bbI|তুই আমার লায়লা|Tui Amar Laila||12|233|K|00|c|1
 my1NbFu3LGg|বাংলাদেশ||66||362|D|10||1
 6V4PzTTDiUY||Amar A Duti Chokh|34||431|D|00||1
@@ -4411,14 +4411,14 @@ WqpvDbvyUgs|অন্তবিহীন পথ চলাই জীবন||74|9|3
 -1uHqgJPjwc|ভাবতে ঘেন্না লাগে|Vabte Ghenna Lage|66|5|390|D|10||1
 9KgtmMLRtAY|ও প্রাণের রাজা|O Praner Raja||0|243|D|10|c|1
 X06Q8bnb99g|আসমানের ও চাঁন|Asmaner O Chan||0|302|D|10||1
-Ck2ikXfSc9U|গোলপাতারই ঘর|Golpatari Ghor||0|289|D|10||1
+Ck2ikXfSc9U|গোলপাতারই ঘর|Golpatari Ghor|103|0|289|D|10||1
 sRPlYQGVD6k||Ke Koto Dure|66|5|330|D|10||1
 4aNzf48kN-I|এই মনে সবখানে|Ei Mone Sob Khane||0|240|D|10||1
 Ed5KE55sybs|মুছে দেবো কান্না তোমার|Muche Debo Kanna Tomar|33|1|375|D|00||1
 10ZBC-jAuqc||School Khuilache||0|275|D|10||1
 PFEvU9Fo0ns|নয়াবাড়ি|Noyabari||3|313|D|10||1
 hyEgYIVGxgA|চলো করি প্রেম|Cholo Kori Prem|66|5|220|D|10||1
-WSlsi4aNeWA|নরকবাসী|Norokbashi||0|280|D|10||1
+WSlsi4aNeWA|নরকবাসী|Norokbashi|31|0|280|D|10||1
 uziXTr-3EHg|কেন এতো চাই তোকে|Keno Eto Chai Toke|66|5|237|D|10||1
 HAYYuMCnQPs|আল্লাহ মেহেরবান|Allah Meherban|66|5|230|D|10||1
 -GP6-A6-QuE|এমন দিনে|Emon Dine||0|281|D|10||1
@@ -4429,7 +4429,7 @@ UVJyV7Dv5ns||Kotha Dao Tumi|66|5|289|D|10||1
 u2UHKKiqqOA||Tomar Pichu Charbo Na|66|6|300|D|10||1
 SdjLr0yCPac|জি-সিরিজ 2022 সালের সেরা ১০টি গান|G Series Top 10 Songs Off The Year 2022||0|305|D|10||1
 MplYhE0aOUc|ইশ্|Issh|66|6|280|D|10||1
-JLPycD1bRv4|পৃথিবীর আকাশে|Prithibir Akashe||0|322|D|10||1
+JLPycD1bRv4|পৃথিবীর আকাশে|Prithibir Akashe|92|0|322|D|10||1
 Nu0Uq6ukGS4|মন মানে নারে|Mon Mane Na Re||0|272|D|10||1
 MbvezosJddI|মেঘের খামে|Megher Khame|66|6|428|D|10||1
 HtIG5Z5Ln_A||Prince Mahmud ft Palash||0|323|D|10||1
@@ -4469,4 +4469,1073 @@ Qs_Q2biOFnk|শেষ দেখা|Sesh Dekha||0|282|D|10||1
 HpNjfTkHThQ|আমার মাঝে নেই তো আমি|Amar Majhe Nei To Ami||0|309|D|10||1
 Wr2oi906LbU||Tumi Acho Bole||0|330|D|10||1
 T6YYZ26IX2U|আমার ছাড়া তুমি|Amar Chara Tumi||0|305|D|10||1
-b0bnf5nE2nY|সবাই জানে|Shobai Jane||0|256|D|10||1`;
+b0bnf5nE2nY|সবাই জানে|Shobai Jane||0|256|D|10||1
+M5soWd1Uy34|Amar Golpe Tumi|Amar Golpe Tumi|93|4|285|K|50||
+cmVKqbt4cG4|Ka Kha Ga Gha Trailer|Ka Kha Ga Gha Trailer||10|132|K||c|
+7GLyOXOsoZs|পঞ্চমের সুর আশার কণ্ঠ|R. D. Burman||13|2023|K||f|
+86Gs8N7_BB4|Best Of Lata Mangeshkar|Best Of Lata Mangeshkar|111|13|1405|K|50||
+0I5v75dV2Tk|Father|Father|111|13|800|K|50||
+gdWmdthPhGw|Bari Siddiqui|Bari Siddiqui|31|2|274|D|90|f|
+zOK6xe8P9eQ||Best Of Satinath Mukherjee | Satinath Mukopadhyay Special Bengali Songs | Bangla Gaaner Jukebox|109|13|1866|K|50||
+oSMT88j10Ho||Kato Raat Gechhey Hariye | Manna Dey | Bengali Film Sentimental Love Song|93|13|216|K|50||
+8AA0vbQ_yNM||Ami Kaan Pete Roi with lyrics | Lopamudra Mitra | Rabindranath Tagore||9|266|K||f|
+_wb7pVKcLE8|Aamar Praner majhe|Aamar Praner majhe||13|194|K||c|
+nNrva_840OY|Charana Dharite Diyo Go|Charana Dharite Diyo Go|106|9|284|K|50|r|
+P8CHCe4Anq4||Rabindrasangeet | Srikanto Acharya | Ekla Boshe Badol Seshe | Tagore Song 🎶|107|13|272|K|50|r|
+rgVPyWq9nLg|Best Of Sanajit Mondal|Best Of Sanajit Mondal|95|13|1134|K|50||
+JTluk5V-8sA||Mon Majhi Samal Samal   Bengali Folk Song   Bangla Lokogeeti   Amar Pal|103|13|180|K|60|f|
+UaZsH-kQeHU||R.D. Burman -  Asha Bhosle Songs | Pancham O Ashar Sera Gaan | RD Burman Asha Bhosle Duet Songs|105|13|2023|K|40||
+z9Int8aCxDs|Barne, Gandhe, Chhande , Gitite with lyric|Barne, Gandhe, Chhande , Gitite with lyric|105|9|206|K|40||
+TKLhGwdnzYs||Emoni Barasha Chhilo Sedin | Rimjhimi Ei Srabane | Madhuri Chatterjee|104|9|191|K|20||
+aFEPYpcmkEM||Ei Meghla Dine Ekla|92|9|200|K|50||
+0igSyuNw868|Allah Megh De Pani De|Allah Megh De Pani De|112|9|209|D|40|n|
+wQ21E7TVBpk||Sona Bondhu Re Kon Doshete | Folk Songs Of Bengal | Abbasuddin Ahmed|112|9|229|D|40|n|
+QLogl1qcmLM||Nao Chhariya De | Nao Chhariya De | Abbasuddin Ahmed | Girin Chakraborty|112|9|207|D|40|n|
+MQ-OPWlEQRY||Gurur Pade Prema Bhakti | Abbasuddin Sings Folk Songs Of Bengal | Abbasuddin Ahmed|112|9|196|D|40|n|
+BYQHIGW5ayg||O Mon Guru Bhaja Re | Abbasuddin Sings Folk Songs Of Bengal | Abbasuddin Ahmed|112|9|194|D|40|n|
+cgjGR6o2_AE|Khoda Eei Goriber|Khoda Eei Goriber|112|9|193|D|40|n|
+JtsFFyeoV18||Nai Holo Ma Basan Bhushan | Abismaraniyo Kazi Nazrul Islam Volume 2 | Abbasuddin Ahmed|112|9|174|D|40|n|
+lhBOC0_JDmw||Kunch Baran Kanya Re Tar | Ekaa Bosey Thaaki- Vol 4 (Nazrul Songs) | Abbasuddin Ahmed|112|9|187|D|40|n|
+N0dyd_f1fQ4||Naam Mohammad Bolre Mon | Tomar Naamer Gaan | Firoza Begum|112|9|267|D|40|n|
+2tNFzSq9iiM||Kabar Jeyarate (Salam) | All Time Greats-Songs Of Kazi Nazrul Islam | Anup Ghoshal|112|9|191|D|40|n|
+2XPxyNX_0tI||O Tui Nyaleya Nyaleya | Naren Pal | Bengali Folk Song|112|13|199|D|40|n|
+-YEC9lgW6tc|Shono Shono Ya Ilahi|Shono Shono Ya Ilahi|112|2|183|D|40|n|
+RZNC_SjO4Yo|O Re O Doriyar Majhi|O Re O Doriyar Majhi|112|0|311|D|40|n|
+Ce1-_JTCJMA||F A Sumon ft  Purna || Baokumta Batas | Bangla Folk Song|112|0|295|D|40|n|
+xydZNY8AmPs||A Tribute To Juthika Roy | Jani Bahire Amar Tumi | Bengali Songs Audio Jukebox | Juthika Roy Songs|116|9|1954|K|40|n|
+FPcvJEy5KVQ||Charon Pheliyo Dhire | Mone Pare Aaj | Juthika Roy|116|9|215|K|40|n|
+fe3Dr2RED04||Sneha-Bihawal Karuna Chhalo Chal | Songs Of Bengal | Juthika Roy|116|9|191|K|40|n|
+Urm-ZmgHTVg||Hari Hey Tumi Amar Sakal Habe Kabe | Songs Of Bengal | Juthika Roy|116|9|206|K|40|n|
+dcVBoLyAirU||Tumi Jodi Radha Hote Shyam | Tribute To Kamal Dasgupta Cd-3 | Juthika Roy|116|9|189|K|40|n|
+SUOUPHlqwLY||Hits Of Juthika Roy | Sanjher Taraka Ami | Top Bengali Modern Songs Jukebox|116|9|1947|K|40|n|
+tfDGH5xijUU||Laichhana Jayat | K.C.Dey|116|9|186|K|40|n|
+FkGJMjTNcHM||Shyam Tumi Jodi Radha Hote | Down Memory Lane Volume 1 | Pratima Banerjee|116|9|170|K|40|n|
+AB4IUcvuEXs||Jaya Jaya Japyajaye | Mahishasura Mardini | Pankaj Kumar Mullick|117|9|158|K|30||
+lZV_Xezkg6s||Elo Re Elo Oi Ranarangini | Jagat Janani Shyama | Mrinalkanti Ghosh|117|9|208|K|30||
+LEEO7oGk7ug||Aaji Nanda-Dulal Mukhachanda| Abismaraniyo Kazi Nazrul Islam Volume1| Jnanendraprasad Goswami|117|9|197|K|30||
+nZKL6BM4oCQ||Ruma Jhuma Jhum Badal Jhare | Rimjhimi Ei Srabane | Dhananjay Bhattacharya|117|9|208|K|30||
+LnJUwLFbXKY|Chandradebi|Chandradebi|117|2|484|K|30||
+irZwuunUneA||Ogo Priyotama Ogo Premomoy | Popular Bengali Sogs Of Miss Angurbala | Angurbala Devi|118|9|201|K|30||
+GccXF-jDudc||Shyam Tumi Banka - (Khambaj) | Parampara Bengali Light Classical Volume 1 | Angurbala Devi|118|9|188|K|30||
+tzwxm-bgI2U||Pujar Thalay | Abhiman | Anuradha Paudwal|118|9|211|K|30||
+5C4Q3PUBdpM||E Ghor Rajani Meghaghata | Bangla Mahajan Padavali Kirtan Parampara -2 | Kamala Jharia|119|9|204|K|30||
+AYPIfI5O8OE|O Duti Nayan|O Duti Nayan|119|9|207|K|30||
+fRZYk0vFjl0||Priyo Jeno Prem Bhulo Na | Shatak Sera Gaan Cd 2 | Kamala Jharia|119|9|187|K|30||
+3a2WWk1bvz4|O Bidesi Bandhu|O Bidesi Bandhu|119|9|209|K|30||
+kfZXoddz9Z0||Oi Elo Elo Girija | Aagamoni Gaan | Kamala Jharia|119|9|191|K|30||
+t1DgkD-2JMo||Anande Mete Girirajpuri | Aagamoni Gaan | Kamala Jharia|119|9|198|K|30||
+m0trQFE2iZ4||Rani Ga Tolo Ga Tolo | Aagamoni Gaan | Kamala Jharia|119|9|202|K|30||
+fPNrD2TH5OQ||Nabami Nishi Pohalo | Bengali Agamani And Bijaya Songs | Kamala Jharia|119|9|203|K|30||
+NPLY1Jax8M4||Emon Piriti Kabhu | Bangla Mahajan Padavali Kirtan Parampara -1 | Kamala Jharia|119|9|206|K|30||
+T3g9DS2jdcM||Mon Laho Niti Naam | Antare Tumi Aacho Chirodin | Kamala Jharia|119|9|201|K|30||
+6dMtcgxXxhA||Shuno Shuno Hey Paran-Piya | Bangla Mahajan Padavali Kirtan Parampara -1 | K.C. Dey|119|9|278|K|30||
+h5mBugBgKWU||Moribo Moribo Sakhi | Krishnaleela | Chhabi Banerjee|119|9|340|K|30||
+XXShaW1R1co||O Dike Nimai Chale | Bengali Devotional Songs Krishna Chandra Dey | K.C. Dey|119|9|205|K|30||
+ysFkWxTzXiI||Kunja Sajaye Delo | Bengali Devotional Songs Krishna Chandra Dey | K.C. Dey|119|9|208|K|30||
+gnBh3KXIo_M||Rangila Apni Radha | Biraha Basanta | Indrani Sen|119|9|275|K|30||
+-4v_qkkdKZQ||Ami Chandan Hoiye Sheetal Parash | Shatek Baras Pare Bengali Devotional Songs | K.C. Dey|119|9|204|K|30||
+HR5ECsY5Vyg||Ki Mohini Jano Bandhu | Mohan Murali Baaje | Radharani Devi|119|9|201|K|30||
+nRSq5CSmGng||Oi Ranga Payer Sobta Mago | Shyama Mayer Charan Chhunye | Nirmal Mukherjee|119|9|205|K|30||
+C8pjG2LZGkg||Jedin Rojhasare | Songs Of K.Mullick | K. Mullick|104|9|200|K|20||
+CLRf8tQXzVM||Elo Sokher Sei Maharam | Songs Of K.Mullick | K.Mullick|104|9|210|K|20||
+h3UugvlETX4||Maa Amay Ghorabi Koto Aar | Songs Of K.Mullick | K. Mullick | Kazi Nazrul Islam|104|9|168|K|20||
+hN0KyZlZD_8||Aay Ma Sadhan Samare | Nirbachita Shyama Sangit Cd 1 | K. Mullick|104|9|190|K|20||
+onX2GmAPqxk||Amar Raat Pohalo | All Time Greats | Pankaj Kumar Mullick|104|9|170|K|20||
+m_LE2NDSMI0|আমার মাথা নত করে দাও হে|Amar Matha Nata Kare Dao Hey|104|9|212|K|20||
+W_WAFn2rL0A|Bodhua - Title Track|Bodhua - Title Track|104|9|190|K|20||
+zdOKUq1YlcU|Diner Shese Ghumer Deshe|Diner Shese Ghumer Deshe|104|9|219|K|20||
+solOhC4Hitc|Okaron - Dear Dairy|Okaron - Dear Dairy|104|9|206|K|20||
+-Tmi0fPDf7s||Bajlo Tomar Alor Benu | Mahalaya | Pankaj Mullick| Supriti Ghosh|104|9|224|K|20||
+8yKr0lgZIsw|কে তুমি তন্দ্রাহরনী|Ke Tumi Tandraharani|104|9|260|K|20||
+wKbAY1Q66VE||Ahar Deben Tini Re Maan | Songs Of K.Mullick | K. Mullick|104|9|192|K|20||
+Ai38rqI59Tw||Na Na Na Kachhe Esona|104|9|328|K|20||
+s6eZnl1EXPo||Barsa Gelo Ashwin Elo | Aagamoni Gaan | K. Mullick|104|9|192|K|20||
+IUIoKIeXHbk||Sab Kata Janala Khule Daona with lyrics | Sabina Yasmin | Ahmed Imtiaz | Nazrul Islam Babu|104|9|335|K|20||
+6rwF1iQPVzc||Tabo Achintya Rupa-Charita-Mahima|104|9|265|K|20||
+q5gwY96Z1as||Prem Kise Hoy With Lyrics | Asha Bhosle | Dujane|104|9|280|K|20||
+8FytVk54-dw||Ya Chandi with lyrics | Chorus | Pankaj Kumar Mullick | Bani Kumar|104|9|123|K|20||
+2Zqlb00ttCU||Bajlo Tomar Aalor Benu With Narration|104|9|287|K|20||
+6AOQAWBpIM4||Alga Karo Go Khonpar Bandhan | All Time Greats | Manabendra Mukherjee | Kazi Nazrul Islam|104|9|225|K|20||
+qX2iB0Qiyjo|Oi Gachher Patay Roder Jhikimiki|Oi Gachher Patay Roder Jhikimiki|104|9|228|K|20||
+35OEUKcPM6w||Ami Je Ke Tomar | Anurager Chhowa | Lata Mangeshkar | Tapas Pal|104|9|319|K|20||
+nyQHZeD77UM||Ami Tomay Jato | Rabindra Sangeet | K.L Saigal | Rabindra Jayanti Special|104|13|193|K|20||
+I-mtnKHcwtQ|Age Ki Sundor Mal Kamaitam|Age Ki Sundor Mal Kamaitam|104|2|233|K|20||
+TzAaJbgsCA0|Amar Tin Tinta Shali|Amar Tin Tinta Shali|104|2|160|K|20||
+_M-8lWq6xGU|Salma|Salma|104|2|300|K|20||
+o2FGO8IvvHI|Shalar Shala Buira Shala|Shalar Shala Buira Shala|104|2|336|K|20||
+Z7kh8fkvQGw|Allahu Allahu Tumi Jalle Jalalu|Allahu Allahu Tumi Jalle Jalalu|104|2|211|K|20||
+lVwumMJBriU|Sojoni|Sojoni|104|2|249|K|20||
+Ta7tha-0fBo|Jontronar Agun|Jontronar Agun|104|2|262|K|20||
+YKPcDI_LfKY||Mon Ke Aaj|104|10|200|K|20||
+vJr7XCYo2Ro||Jenana Official Video | Transformation|104|10|232|K|20||
+S0mWKgVlTLo|Keno Venge Dile Mon|Keno Venge Dile Mon|104|4|318|K|20||
+zgvS6APy5Aw|Allah Malik|Allah Malik|104|4|263|K|20||
+rXhPW-ZVc7o||Tagore Songs Album 2017 | Sada Megher Bhela | Full Album|104|0|1448|K|20||
+B4tBUi7Afo0|Maa Go Bhabna Keno|Maa Go Bhabna Keno|104|0|226|K|20||
+_lOAcyFTcP4|Malikana Garikhana|Malikana Garikhana|104|0|325|K|20||
+xX-xxAQjfRY||Romantic Song | Ogo Priyotoma | Bashir Ahmed & Mina Bashir|104|0|292|K|20||
+0DplpNKxSus||Roop Dekhilam | by Nobonita Chowdhury | Music - Labik Kamal Gaurob|104|0|331|K|20||
+8ctRkkG0DhA||Tumi Esechhile Porshu with lyrics | S.D.Burman | Barne Gandhe Chande Gitite|105|9|228|K|40||
+QQl9He_jobs|নস্ট্যালজিক শচীন কর্তা|Tumi Esechhile Porshu|105|9|2389|K|40||
+G1OTaT0JOuQ||Ke Jaas Re with lyrics | S.D.Burman | The Incomparable Sachin Dev Burman|105|9|224|K|40||
+SKHApg3BsPU||Ami Takdum Takdum Bajai|105|9|210|K|40||
+T_pcN9zjoiA||Ankhi Duti Jhore Hay with lyrics | S.D.Burman | Gauriprasanna Mazumder|105|9|218|K|40||
+adN6NaPjrn8|Tumi Aar Nei Se Tumi with lyric|Tumi Aar Nei Se Tumi with lyric|105|9|213|K|40||
+FGI-AkllTxI||Nitol Paye Rinik Jhinik with lyrics | S.D. Burman | Meera Dev Burman | Barne Gandhe Chande Gitite|105|9|233|K|40||
+N1ba_x9UBbk||Best of Sachin Dev Burman | Evergreen Bengali Songs Vol-1|105|9|1192|K|40||
+e_da0af1HU0||Dur Kon Parabase Tumi with lyrics | S.D.Burman | Gauriprasanna Mazumder|105|9|219|K|40||
+mY0oQmVi7VY||Shono Go Dakhin Hawa|105|9|314|K|40||
+_3h0GTIx9aw||Nadir Paare Uthchhe Dhonya with lyrics | R.D. Burman | Sapan Chakraborty | Best Of Rahul Deb Burman|105|9|376|K|40||
+t3vuqTH3Q0Y||Best of S.D. Burman | Shono Go Dakhin Hawa | Tumi Esechhile Porshu | Mon Dilo Na Bondhu | Ke Jaas Re|105|9|1954|K|40||
+xIRDGiTdmu0||Ke Jaas Re | The Incomparable Sachin Dev Burman | S.D.Burman|105|9|203|K|40||
+O6KJHSCfuNo||Tumi Esechhile Porshu | Barne Gandhe Chande Gitite | S.D.Burman|105|9|201|K|40||
+2Be6vBDWG0E|শুধুই শচীন কত্তা - Top Songs of S.D Burman|Top Songs of S.D Burman|105|9|1159|K|40||
+EQRO3wuliFI|টাকডুম টাকডুম বাজাই|Takdum Takdum Bajai|105|9|420|K|40||
+FqxdKKbPhD8|দুই কণ্ঠ এক গান|Shono Go Dakhin Hawa|105|9|510|K|40||
+-65tVE5IgP4|Barne Gandhe Chhande Gitite|Barne Gandhe Chhande Gitite|105|9|247|K|40||
+CSaRKStLVEs||Roibo Na Aar Ujan Ghore | S. D. Burman Folk Song | Sachin Dev Burman Bengali Folk Hits|105|13|191|K|40||
+1J1Z9FcVH9s||Dakle Kokil Roj Bihane | Sachin Dev Burman | Bhatiyali Gaan | Bengali Folk Song | S.D. Burman|105|13|182|K|40||
+xpbwr4CVIQs||Ore Sujan Naiya | Sachin Dev Burman | Classic Bhatiali Song | Bengali Folk Music|105|13|188|K|40||
+zFwy8ifFJLI||Banglar Praan Bauler Gaan | Purnadas Baul | S. D. Burman | Amar Pal | Bengali Folk Songs | Lokogeeti|105|13|1921|K|40||
+en0wzqWJXzQ|Nishite Aiso Fulobone|Nishite Aiso Fulobone|105|2|297|K|40||
+ynmea3_lkwI|Bondhu Rongila|Bondhu Rongila|105|2|251|K|40||
+Zj2ksav0UkQ|Bhalobashar Shaatkahon|Bhalobashar Shaatkahon|105|2|2366|K|40||
+jJK4Et2o7pM||Jani Na | DRockstar Shuvo | Album Kromannoy|105|0|203|K|40||
+EPRSdgUJqlk|Kal Keno Ashoni|Kal Keno Ashoni|105|0|335|K|40||
+TVYj5q6NIvI|Keno Chokher Jale Bhijiye|Keno Chokher Jale Bhijiye|92|9|196|K|50||
+47clkDmqi5I|কতো দিন পরে এলে|Kato Din Pare Ele|92|9|210|K|50||
+UENOi2QrF4c||Ekgochha Rajonigandha | Kato Raginir Bhul Bhangate | Hemanta Mukherjee|92|9|197|K|50||
+Q1Lr-QkDixM||Sedin Tomay Dekhechhilam with lyrics |Hemanta |Ami Je Tomari Romantic Hits Hemanta Mukherjee|HD Song|92|9|208|K|50||
+K0P5EpW4AhA||Bonotal Phule Phule Dhaka | Kato Raginir Bhul Bhangate | Hemanta Mukherjee|92|9|182|K|50||
+5wMwlfEd4_o||Amio Pather Mato with lyrics | Hemanta Mukherjee | Chyanika|92|9|236|K|50||
+CwN2w82tuYM|Amar Matha Nato Kore|Amar Matha Nato Kore|92|9|243|K|50||
+0FaulxRjkEo|Pather Klanti Bhule|Pather Klanti Bhule|92|9|203|K|50||
+AC0u4Dw3JG4|Hey Chandrachur - Shib stotra|Hey Chandrachur - Shib stotra|92|9|194|K|50||
+_Ee5QAYDOVI||Shono Kono Ekdin | Kotha Koyonako Shudhu Shono | Hemanta Mukherjee | Salil Chowdhury | Full Album|92|9|213|K|50||
+P5OcTA3nZzg||Path Harabo Bolei Ebar with Lyrics | Chyanika | Hemanta Mukherjee|92|9|222|K|50||
+vYtPWPvtBD0||Keno Dure Thako With Lyrics | Hemanta Mukherjee | Shes Parjyanta|92|9|193|K|50||
+poK1BgyW8nM|Mone Ki Dwidha Rekhe Gele|Mone Ki Dwidha Rekhe Gele|92|9|191|K|50||
+M4HpxTSZ6ME|Radhe Monta Rekhe Eli|Radhe Monta Rekhe Eli|92|9|205|K|50||
+Rrdmyj5HLks|Mou Bone Aaj Mou Jomechhe with lyric|Mou Bone Aaj Mou Jomechhe with lyric|92|9|213|K|50||
+sveOHu6leuk||Bose Achhi Path Cheye with lyrics | Hemanta Mukherjee | Shap Mochan | HD Song|92|9|228|K|50||
+4UzDTH6xlEo||Ei Balukabelay Ami Likhechhinu With Lyrics | Hemanta Mukherjee | Shes Parjyanta|92|9|231|K|50||
+AvCjtGA6UiU||Aay Khuku Aay(Keta Na Somay)|92|9|339|K|50||
+XARrsxLYHUQ||O Amar Desher Mati | Hemanta Mukherjee | Rabindranath Tagore|92|9|221|K|50||
+SL5fqbazXak|Chanchal Mon Anmona Hoy|Chanchal Mon Anmona Hoy|92|9|194|K|50||
+xcwm16HYWYU||O Akash Pradip Jwelo Na with lyrics | Hemanta Mukherjee| Kato Raginir Bhul Bhangate | Pulak Banerjee|92|9|216|K|50||
+F_cP1v_fHLo|Emon Ami Ghar Bendhechhi|Emon Ami Ghar Bendhechhi|92|9|181|K|50||
+YEK7XzeBIJY|Bonotal Phule Phule Dhaka|Bonotal Phule Phule Dhaka|92|9|196|K|50||
+RVYAS3u8CQE|Ai Meghla Dine Ekla|Ai Meghla Dine Ekla|92|2|232|K|50||
+NS875B7FUy4|Poth Cheye|Poth Cheye|92|2|407|K|50||
+UJq1BYqQmmE||Mon Pura | Morile Amare Bondhu | Chanchal Chowdhury|92|2|275|K|50||
+zrqdyb2yIPs|Jowar Bhata|Jowar Bhata|92|2|321|K|50||
+wFE9SkA-mZQ|Katena Shomoy|Katena Shomoy|92|2|334|K|50||
+Jhtf3cXMZXI|Majhi|Majhi|92|2|314|K|50||
+337vpCLHdOU||Listen to O Amar Desher Mati...|92|10|43|K|50||
+ullKVjN-PQI||Listen to Ki Gabo Ami...|92|10|56|K|50||
+2JconHLernQ||Listen to Ki Gabo Ami from Teenanko...|92|10|41|K|50||
+WeF4-L9_ZsQ||Listen to Ki Gabo Ami...|92|10|42|K|50||
+jy_hrB8bU_M||When tears speak louder than words... Listen to Kadale Tumi More...|92|10|44|K|50||
+3iQd4gadG34|আজ সন্ধ্যায় রইলো এই মন ছুঁয়ে যাওয়া গান - Tomay Gaan Shonabo...|Tomay Gaan Shonabo...|92|10|54|K|50||
+MYZbTDzyrso|Mone Ki Dwidha Rekhe Gele|Mone Ki Dwidha Rekhe Gele|92|10|272|K|50||
+K4l9K6PCg2Q||Mora Ar Jonome | Subir Nandi & Chonda Chakraborty|92|0|316|K|50||
+Ed5ArOjY_zk|Ei Path Jodi|Ei Path Jodi|92|0|229|K|50||
+VSGU7mCcy68||Ekjon Lucky Akhond | Anjan Dutta | Album Hello Bangladesh|92|0|299|K|50||
+dJr50MU9ccw|Moner Ojante|Moner Ojante|92|0|318|K|50||
+WY5qawMQLlM||Kichhukhan Aro Na Hoy Rahite Kachhe with lyrics | Sandhya Mukherjee | Pathe Holo Deri | HD Song|95|9|213|K|50||
+Ws89snVIepI||Best of Sandhya Mukherjee | Bengali Songs Audio Jukebox | Vol.2 | Sandhya Mukherjee Songs|95|9|1949|K|50||
+vDXop1r2GuY|Janina Phurabe Kobe Ei Path Chaoa|Janina Phurabe Kobe Ei Path Chaoa|95|9|230|K|50||
+-812ov76pQY|Prabhuji Tumi Dao Darshan|Prabhuji Tumi Dao Darshan|95|9|217|K|50||
+U9mqnZ_R5AM||Gagane Krishna Megh Dole | Nana Ranger Nazrulgeeti | Sandhya Mukherjee|95|9|226|K|50||
+i2GgMescQpQ||Hoyto Kichhui Nahi Pabo With Lyrics | Sandhya Mukherjee | Shymal Mitra|95|9|213|K|50||
+-9jJOat4z14||Path Chharo Ogo Shyam | Chayanika | Sandhya Mukherjee|95|9|201|K|50||
+-wLmct-SHbE|E Gaane Prajapati|E Gaane Prajapati|95|9|220|K|50||
+pyriHQq-hNI||Janina Phurabe Kobe Ei Path Chaoa|95|9|237|K|50||
+hg6kWmvj_Ho||Best Of Sandhya Mukherjee | Bengali Devotional Songs On Lord Krishna|95|9|1896|K|50||
+ncq_stqEm-E|E Shudhu Gaaner Din with Lyric|E Shudhu Gaaner Din with Lyric|95|9|223|K|50||
+0IHE7139mH0|Champa Chameli Golaperi with lyrics|Champa Chameli Golaperi with lyrics|95|9|206|K|50||
+WEcjcCP1DHs||Ogo Mor Geetimoy with lyrics | Sandhya Mukherjee | HD Song|95|9|214|K|50||
+_D1ABp1MNDE|Natun Surya Alo Dao|Natun Surya Alo Dao|95|9|214|K|50||
+fu71X-gRxwI|Ki Mishti Dekho Mishti with Lyric|Ki Mishti Dekho Mishti with Lyric|95|9|197|K|50||
+4sx4EFkKwq0|Ami Swapne Tomay Dekhechhi|Ami Swapne Tomay Dekhechhi|95|9|199|K|50||
+x1uN-KHgXb4||Ami Je Jalsaghare | Antony Firingee | Sandhya Mukherjee|95|9|198|K|50||
+CObfSS_bHlo||Ghum Ghum Chand Jhikimiki Tara with lyrics | Sandhya Mukherjee | HD Song|95|9|214|K|50||
+l3BQ4dYWDQ4||Gaane Mor Kon Indradhanu with lyrics | Sandhya Mukherjee | HD Song|95|9|210|K|50||
+yUAG20NEhZI||Madhumalati Dake Aay|95|9|213|K|50||
+s9fSjgfWMxk||Tumi Nirmal Karo Mangal Kare |  Sandhya Mukherjee|95|9|254|K|50||
+DCYtCAoCi-o||Harekrishna Naam Dilo|95|9|208|K|50||
+yXGck-kGy6k||Keno E Hriday Chanchal Holo | Sandhya Mukherjee | Hemanta Mukherjee|95|9|219|K|50||
+R9Pm78gRw1A|Ujjwal Ek Jhank Payra|Ujjwal Ek Jhank Payra|95|9|192|K|50||
+suorlcyRLoU||Tara Jhilmil Swapna Michhil | Chayanika | Sandhya Mukherjee|95|9|178|K|50||
+us35DrpWZoU|Tumi Amar Cherodiner|Tumi Amar Cherodiner|95|9|218|K|50||
+x_yFZDcHgjM||O Pakhi Aaj Tui Jasne Chole | Sandhya Mukherjee | Pulak Banerjee | Ranger Saheb | Bengali Film Song|95|13|224|K|50||
+LGcWPUlvAkA||Chirodiner Sandhya | Sandhya Mukherjee Bengali Songs | Evergreen Classics|95|13|1209|K|50||
+mScDda6tUtE||Ami Nachbo Nachbo | Sandhya Mukherjee | Bengali Film Song|95|13|168|K|50||
+dGLNKeTSpAM||Bengali Movie Songs | Sandhya Mukherjee | Arati Mukherjee  | Old Songs | Joy Maa Mangalchandi|95|13|762|K|50||
+PfkF4_CD1gU||Shraban Ajhor Jhare | Sandhya Mukherjee | Salil Chowdhury|95|13|208|K|50||
+fo1kS6v3uYw||Kuasha Kuasha | Sandhya Mukherjee | Bengali Film & Modern Song|95|13|181|K|50||
+CSglH_TWIz8|Tribute To Pulak Bandyopadhyay|Tribute To Pulak Bandyopadhyay|95|13|224|K|50||
+3yvsRrFqK3k||Superhit Songs of Sharmila Tagore | Bengali Film Song Jukebox | Best Old Bangla Hits|95|13|1917|K|50||
+jhcaSUwCEFg||Lata er Sure Bangla Chobi | Lata Mangeshkar | Lata Mangeshkar Bengali Songs | Bangla Gaaner Jukebox|95|13|2156|K|50||
+XyQH1bhm9nA|Ekhoni Biday Bolo Na|Ekhoni Biday Bolo Na|95|13|172|K|50||
+s76Grty-ZJ0||Sandhya Roy Starrer Hits | Bengali Film Songs |  Hemanta Mukherjee | Arati Mukherjee | Shyamal Mitra|95|13|2043|K|50||
+XH15tfGMe54|Hawa Lage Ganer Pale|Hawa Lage Ganer Pale|95|13|204|K|50||
+4MEXD2vgG8A|Baby Naznin - Mon Chuye Jay|Baby Naznin - Mon Chuye Jay|95|2|234|K|50||
+vwiaqgV3KG8||Brishti Te Bhijechilam - Teaser | 60 Er Pore | Latest Bangla Gaan 2022| Chandrika Bhattacharya|95|10|46|K|50||
+5gyOv9ZDLtA|Danakata Pori|Danakata Pori|95|4|253|K|50||
+UolrVPkZunU|Ami Je Adhare Bondini|Ami Je Adhare Bondini|95|0|260|K|50||
+Q0w1WME_8WU||Khub Jante Icha Kare|93|9|245|K|50||
+jIaIXjBqyjE||Jodi Kagoje Lekho Naam with lyrics | Manna Dey | Sur Jetha Chiradin Rabe|93|9|232|K|50||
+qU-NfDm66zs||Tumi Nijer Mukhei Bolle Jedin With Lyrics | Manna Dey | Hits Of Manna Dey Volume 2|93|9|218|K|50||
+A7K6S7eVDc4|Raat Jaga Duti Chokh|Raat Jaga Duti Chokh|93|9|210|K|50||
+R4i_v9DsFvg|Menechhi Go Haar Menechhi|Menechhi Go Haar Menechhi|93|9|197|K|50||
+XU8hQzzLn1M||Katha Dao Aabar Asbe with lyrics | Manna Dey | Sabai To Sukhi Hotey Chai | HD Song|93|9|203|K|50||
+h4notIwdj1E|Ami Sararaat Shudhu Je Kendechhi|Ami Sararaat Shudhu Je Kendechhi|93|9|256|K|50||
+x7Uo3xF5Cx4|Ek Din Dal Bendhe with lyrics|Ek Din Dal Bendhe with lyrics|93|9|208|K|50||
+A3NQvfiTLNQ||Abar Hobe To Dekha|93|9|198|K|50||
+yzkumwv9VUs||Hridayer Gaan Shikhe To Gaay Go Sabai with lyrics | Manna Dey | Sabai To Sukhi Hotey Chai | HD Song|93|9|207|K|50||
+Mx81ycysXd0||Sara Jibaner Gaan | Manna Dey | Hanti Hanti Pa Pa | Eso Jouban | Old Bangla Gaan|93|9|1440|K|50||
+U8ZsLP7EW7k||Hazar Takar Jharbatita with Lyrics | Manna Dey and Hemanta Mukherjee|93|9|230|K|50||
+0_ypOHpVo2M|Sei To Abar Kachhe Ele|Sei To Abar Kachhe Ele|93|9|203|K|50||
+vlbdRVFuB6I||Ka Phonta Chokher Jal Phelechho with lyrics | Manna Dey | Chayanika | HD Song|93|9|226|K|50||
+pTTJOLFiXzQ||Antar Jar Othoi Sagar | Manna Dey | Bengali Film Song | Bangla Chayachobir Gaan | Rajnandini|93|13|196|K|50||
+akHG3EwUo4I||Koto Raat Gache Hariye | Manna Dey | Bengali Film Hit | Bangla Chayachobir Gaan|93|13|212|K|50||
+FktROGm8wz8||O Ma Annapuma Bhabatarini | Bengali Devotional Song | Manna Dey|93|13|251|K|50||
+8E3rkezVylk||Khat Khat Khut Khut | Manna Dey | Bengali Film Song | Manna Dey Bangla Gaan|93|13|144|K|50||
+yLKrRsBMN24||Ebaar Shunun Shunun | Manna Dey | Bengali Film Song|93|13|210|K|50||
+R-3_MEMLYCg||O Dayal Bolbo Karey Bhalabasar | Manna Dey | Bengali Film Song|93|13|194|K|50||
+oe6rsVDYwho|Ei Raat Saee Raat|Ei Raat Saee Raat|93|13|206|K|50||
+P7AAVlxG6aE||Khat Khat Khut Khut | Manna Dey | Bengali Film Song | Shibdas Banerjee|93|13|177|K|50||
+hNiMC93NRhY||Khat Khat Khut Khut | Manna Dey | Shibdas Banerjee | Charmurti | Bengali Film Song|93|13|172|K|50||
+NnKvZrukQZ4||Shon Re Boli | Manna Dey | Bengali Film Song|93|13|219|K|50||
+3i8YJ91xT9g||Old Bengali Film Songs | Manna Dey | Arundhuti Home Chowdhury | Heerer Tukro | Movie Songs|93|13|527|K|50||
+HIiAb4_J7Oc||Bela Holo Gosthey Jai | Manna Dey | Bengali Film Song | Shyamal Mitra|93|13|242|K|50||
+lP0NH5OPKmg||Orey Aamar Bhalobasar | Manna Dey | Bengali Film Song | Salil Chowdhury|93|13|291|K|50||
+iPVCNZY6cDE|Bidhi Amar Chokher Jol|Bidhi Amar Chokher Jol|93|13|214|K|50||
+M-Vt0lHZVuU||Jamunar Kalo Jal | Bengali Film Song | Manna Dey|93|13|217|K|50||
+HsgmGccFaNQ||Jete Jete Kichhu Katha | Arundhuti Home Chowdhury | Manna Dey | Hemanta Mukherjee | Bengali Song|93|13|193|K|50||
+PWAbjG55uuA|Charmurti|Charmurti|93|13|830|K|50||
+tOJZcDaREIw||Matal Korey Dey Maa Aamay | Manna Dey | Bengali Film Song|93|13|239|K|50||
+R0VN8SKO5XY||Naker Badaley Narun | Bengali Modern Song | Manna Dey | Gouri Prasanna Majumder|93|13|165|K|50||
+257oOA_v1E8||Bengali Film Songs | Manna Dey | Hemanta Mukherjee | Arati Mukherjee | Ghatkali|93|13|829|K|50||
+3qpg-fmQq9Y||Duniyay More Keha Nai | Manna Dey | Gouri Prasanna Majumder|93|13|212|K|50||
+kkm4JRFrJZc||Ei Raat Sei Raat | Manna Dey | Bengali Film Song | Pulak Banerjee|93|13|199|K|50||
+wJG8Apa79Jg||Paintings In The Dark Official Trailer | Rashed | Sayantanee | Satyajit | Rajdeep|93|10|102|K|50||
+sh4ceFK1u3k|আজি বাংলাদেশের হৃদয় হতে|Aji Bangladesher Hridoye Hote|93|10|200|K|50||
+NesaXs1oDm8|সপ্তাহ শেষ হওয়ার আগে রইলো এমন একটি গান যা মনে এনে দেবে প্রশান্তি... #ytshorts|ytshorts|93|10|59|K|50||
+yXVEomZWSBk|Sokoli Tomari Ichcha - Ranvir Roy|Sokoli Tomari Ichcha - Ranvir Roy|93|10|221|K|50||
+dIT2a2zVaTM||Purano Sei Diner Kotha - Instrumental | Arnab, Eshani | Rabindra Sangeet |  Bangla Song Video 2021|93|10|322|K|50||
+NC4UKtmwwfQ|Tumio Ki Vabo|Tumio Ki Vabo|93|10|198|K|50||
+-8x981viXn4||Sunday Moods|93|10|2371|K|50||
+4k_wT9O3qYc|Abol Tabol|Abol Tabol|93|4|279|K|50||
+3CC8T69z5S8|Pubali Batash|Pubali Batash|93|4|292|K|50||
+U-cL-x-3830|Pagol Banaili|Pagol Banaili|93|4|256|K|50||
+GyOFDkh5dRs|Chokher Aral|Chokher Aral|93|4|306|K|50||
+c2nnglzvz34|Megh Thom Thom Kore|Megh Thom Thom Kore|93|0|321|K|50||
+7rAWtD_1HT4|Chena Chena Lage|Chena Chena Lage|93|0|196|K|50||
+5_UMLzl4GzI||Shokhi Cholo Na Jalsha Ghore | Syed Abdul Hadi | Movie Ghuddi | Movie  Song|93|0|239|K|50||
+KWyqZtwJr1E|Ami Tomar Ke|Ami Tomar Ke|93|0|269|K|50||
+4MAnbje9ndQ||Khuda Tujhse (Hindi) || Imran || Porshi || junaid Wasl || Hindi New Song ||93|0|405|K|50||
+Px7JxMroGTo||Rabindra Sangeet | Bhalobashile Jodi | Ankhi Baidya|93|0|181|K|50||
+fXMG-6S2OJ8||Baiji  | Adnan Ashif | Eid Special Song|93|0|262|K|50||
+E7hsiSpnCkA|Smitir Opare|Smitir Opare|93|0|266|K|50||
+KmiuSQXW7Wo|Hoyto Tumi|Hoyto Tumi|93|0|392|K|50||
+qQvR2WnKDl0||Shohor Chere | Sujit Mustafa | Music : Nomon nMn|93|0|300|K|50||
+0RaNmQrdLjA|Pasher Barir Shumi|Pasher Barir Shumi|93|0|272|K|50||
+B6WWDUuU5Ws||Jodi Kichhu Amare Shudhao With Lyrics | Shyamal Mitra|99|9|224|K|50||
+NawKElpS0wY||Tomari Pathpane Chahi with lyrics | Shyamal Mitra | Himangshu Dutta|99|9|213|K|50||
+0P8DK55Gens|Tomar Samadhi Phoole Phoole Dhaka|Tomar Samadhi Phoole Phoole Dhaka|99|9|206|K|50||
+lBu8rPSQXVQ||Dur Noy Beshi Dur With Lyrics | Shyamal Mitra | Salil Chowdhury|99|9|193|K|50||
+NjGlJe1g2KM||Ki Name Deke Bolbo Tomake With Lyrics | Shyamal Mitra|99|9|197|K|50||
+YmcRLk_Z49o||Naam Rekhechhi Bonolata Lyrical | Shyamal Mitra|99|9|206|K|50||
+KfMit13hiKM||O Shimul Bon Dao Rangiye Mon|99|9|205|K|50||
+D9sBQT1Etvg||Aha Oi Anka Banka Je Path with lyrics | Shyamal Mitra | Salil Chowdhury|99|9|216|K|50||
+fyhTD78Kgok|Sei Basaro Nei|Sei Basaro Nei|99|9|182|K|50||
+jqO85sV5-9g||Sediner Sonajhara Sandhya|99|9|195|K|50||
+Qcb5jJ4WI8s||Hangsa Pakha Diye Klanta Raater | Songs For The Festive Season | Shyamal Mitra|99|9|196|K|50||
+xw4_01zGsAk||Sediner Sonajhara Sandhya | Shyamal Mitra | Pabitra Mitra|99|9|196|K|50||
+U60k4E95a2w|Ei Sundor Prithibi Chare|Ei Sundor Prithibi Chare|99|9|212|K|50||
+YnIXRYVGwto||Tomar Kachhei Phire Aasbo with lyrics | Baluchari | Shyamal Mitra | HD Song|99|9|221|K|50||
+GdzBZGruB74||Tumi Aar Ami Sudhu with lyrics | Shyamal Mitra | Chayanika|99|9|211|K|50||
+hXY-oaWgr58|Ami Cheye Cheye Dekhi|Ami Cheye Cheye Dekhi|99|9|206|K|50||
+qgq07XfXW2A|Ei Pathe Jay Chole Jhara Pata|Ei Pathe Jay Chole Jhara Pata|99|9|198|K|50||
+0l7VmX8BpTo|Jemon Sreeradha Kande|Jemon Sreeradha Kande|99|9|196|K|50||
+VSdQYecPqRM||O Shimul Bon Dao Rangiye Mon | Shyamal Mitra | Gauriprasanna Mazumder|99|9|201|K|50||
+V0OA70EStPI||Carvaan Classic Radio Show Shyamal Mitra & Salil Chowdhury Special |Aha Oi Anka Banka|Jodi Kichhu|99|9|1713|K|50||
+Dd5qm7IeN6M||Aaha Mori Mori with Lyrics | Shyamal Mitra | HD Songs|99|9|164|K|50||
+gN7xBxY3c_E|Dekha Hobe Ki Hobena|Dekha Hobe Ki Hobena|99|9|172|K|50||
+RSevIc8OAYs||Bhola Mon Moner Katha with lyrics | Shyamal Mitra | Gauriprasanna Mazumder|99|9|241|K|50||
+PGpHNDDWpSs|Ami Cheye Cheye Dekhi Saradin with lyrics|Ami Cheye Cheye Dekhi Saradin with lyrics|99|9|213|K|50||
+32VFo_ErsXI|Jiban-Khatar Prati Patay lyrical|Jiban-Khatar Prati Patay lyrical|99|9|208|K|50||
+kOCz05L_qDU||Path Je Ami Pelam | Bengali Film Song | Shyamal Mitra | Bangla Chayachobir Gaan|99|13|162|K|50||
+AxqT9hmpYBo||Hits Of Shyamal Mitra | Bengali Superhit Songs | Best Shyamal Mitra Audio Jukebo|99|13|1429|K|50||
+IPYrf1MWcvU||Dekho Chhuti Peye | Gouri Prasanna  Majumder | Shyamal Mitra | Bengali Film Song|99|13|233|K|50||
+YrNkZGAOSrg|Top 10 Songs of Shyamal Mitra|Top|99|13|1952|K|50||
+UBgWJQ5Rz9w|Best Of Akhil Bandhu Ghosh|Best Of Akhil Bandhu Ghosh|99|13|866|K|50||
+5--7kJE3KOM|Chena Chena Lage|Chena Chena Lage|99|2|206|K|50||
+xg9izXKtjxw||Eso Bodhu Phire Eso - Teaser | Nazrul Geeti | Aditta Chatterjee | Jubin Mitra | Bangla Gaan|99|10|45|K|50||
+oTW1pEN2b_w|Elo Barasha Je Sahasa|Elo Barasha Je Sahasa|109|9|206|K|50||
+4JPAOvQt23c|Ekhono Akashe Chand|Ekhono Akashe Chand|109|9|190|K|50||
+ndIF8PlzriA||Ami Chole Gele (Pashaner Buke Likho Na) | Satinath Mukherjee|109|9|193|K|50||
+eNuNNN2HmI0||Tumi Sundar Tai Cheye Thaki with lyrics | Satinath Mukherjee | Kazi Nazrul Islam|109|9|234|K|50||
+21eCmMM6J8U|Jiban Nadir Joyar Bhatay|Jiban Nadir Joyar Bhatay|109|9|184|K|50||
+tPPBga0wroI|Tumi Sundar Tai Cheye Thaki|Tumi Sundar Tai Cheye Thaki|109|9|220|K|50||
+p6Vrtu_QnOI||Bhagyer Chakata To Ghurchhei | Bhagya Chakra | Bengali Film Song | Satinath Mukherjee, Utpala Sen|109|9|205|K|50||
+asXTlQ_6WHI||Shaon Raate Jodi|109|9|285|K|50||
+JE1snLIZZpk||Evergreen Melodies Of  Manabendra Mukherjee | Pabitra Mitra | Satinath Mukherjee |  Bengali Songs|109|9|760|K|50||
+LFTXnyicSWM||Ami Eto Je Tomay Bhalobesechhi | Tomare Bhalobeshechhi | Manabendra Mukherjee|109|9|218|K|50||
+6oL-uN3CH_M||Duti Mon Aar Nei|109|9|252|K|50||
+s85lSwiw7MI||Amay Nahe Go Bhalobaso Mor Gaan | Danrale Duare Mor | Firoza Begum | Kazi Nazrul Islam|109|9|271|K|50||
+L97ubeM-HhQ||Mor Priya Hobe Eso Rani | Milan Biraha Gatha | Manabendra Mukherjee|109|9|200|K|50||
+y7MDTrXb6YI|Aha Bhalobeshe Ei Bujhechhi|Aha Bhalobeshe Ei Bujhechhi|109|9|193|K|50||
+tjcxUib1mVw||Chithi (Tumi Aaj Kato Durey) | Jaganmoy Mitra Tumi Ki Ekhono | Jaganmoy Mitra|109|9|420|K|50||
+32Wvxb2E_o4||Ami Eto Je Tomay Bhalobesechhi|109|9|222|K|50||
+SF7xZvxBfXU|গীতা দত্ত স্পেশাল|Bengali Song|109|9|1912|K|50||
+UMRgbqDERmc||Pather Shes Kothay | Hemanta Mukherjee|109|9|193|K|50||
+zX4czyNw59U|Se Chokh Kothai Tomar|Se Chokh Kothai Tomar|109|9|176|K|50||
+RsaBQQmsG7A|Adho Raate Jodi Ghum Bhenge Jay|Adho Raate Jodi Ghum Bhenge Jay|109|9|199|K|50||
+UV1v7Eu6A5s||Emon Dine Se Kothay | Satinath Mukherjee | Bengali Modern|109|13|181|K|50||
+RLwegkmJHvk||Jemon Kore Grahan Lage Chande | Satinath Mukherjee | Modern Song|109|13|193|K|50||
+WsKYfJVI2Xk|Je Din Tomay Pratham Dekhi|Je Din Tomay Pratham Dekhi|109|13|200|K|50||
+aBYUTQZNoHA|বন্ধু হয় অনেকেই|Satinath Mukherjee|109|13|169|K|50||
+C7-KzosSIDk||Jey Din Rabona Aami | Bengali Modern Song | Satinath Mukherjee|109|13|172|K|50||
+oSRj9jTMj3c|Tomar Moner Neel Bhromra|Tomar Moner Neel Bhromra|109|13|172|K|50||
+JJ0Oq8dyJpQ|চিরদিনের জুটি|Satinath Mukherjee|109|13|1859|K|50||
+XUBqYUrTBHA||Best Of Gouriprosonno Majumder | Superhit Bengali Songs | Lata | Rafi | Satinath | Bengali Hits|109|13|1683|K|50||
+JE3Kfy6rfrE|Sera Adhunik Gaan|Sera Adhunik Gaan|109|13|882|K|50||
+57ujLlzelfs|সুধীন দাশগুপ্তের সুরে বাংলা গান|Bangla Adhunik Gaan|109|13|1441|K|50||
+5WLyG_43Ors|Ebar Ami Amar Theke|Ebar Ami Amar Theke|109|13|200|K|50||
+R0CGqNN9eJg|Ei Je Elam Shankha Nadir Tire|Ei Je Elam Shankha Nadir Tire|109|13|193|K|50||
+ILju0Wc_39Q||Aaj Aagamonir Aabahane | Best Song Of Durga Puja | Agamani | Arun Bhadhury | Swagatalakshmi Dasgupta|109|13|278|K|50||
+gpHFyIBlc6E|Sob Fule Mala Gatha Jay Na|Sob Fule Mala Gatha Jay Na|109|2|297|K|50||
+nzNXEuIVnYQ|একটু কি শুনবে স্বপ্ন কি বলবে তুমি! গান: আলো ছায়া #musicvideo #cdchoice #imranmahmudul|musicvideo|109|4|49|K|50||
+j_UiPixhs3g|Abar Bhalobasar Sadh|Abar Bhalobasar Sadh|109|0|338|K|50||
+VAV6OQMe-to||Santi Dile Bhari | Mahishasura Mardini | Utpala Sen|120|9|138|K|50||
+tLws0iQ6aIk|Santi Dile Bhari|Santi Dile Bhari|120|9|137|K|50||
+QgCRsty9ydA|Durgam Giri Kantar Moru|Durgam Giri Kantar Moru|120|9|200|K|50||
+m34Fp64FMss||Best of Subir Sen | Top Bengali Modern Songs Jukebox|120|9|1761|K|50||
+IW4-yyCl3tU||Shanti Dile Bhori | Mahalaya Song | Mahishasura Mardini | Birendra Krishna Bhadra | Utpala Sen|120|9|146|K|50||
+7B2thmxfBA4||Ambapali | Shyamal Mitra, Mrityunjay Banerjee, Utpala Sen, Alpana Banerjee, Bani Chakraborty|120|9|198|K|50||
+gIvvn7zMsew||Amra Medical College Pori | Sagarika | Bengali Film Song | Uttam Kumar, Suchitra Sen|120|9|130|K|50||
+KOzJLZl-Smg||Kato Rajpath Janapath Ghurechhi | Gaan Phuralo Jalsaghare | Ila Basu|120|9|183|K|50||
+rQHcICuM0jo||Amra Medical College Pori | Sagarika | Satinath Mukherjee, Utpala Sen, Dwijen Mukherjee|120|9|142|K|50||
+_7ipUMd3PfU|Jeeban Trishna|Jeeban Trishna|120|9|675|K|50||
+Hgj-iVUVsdI||Swarno Juger Gaan | Eto Je Shonai Gaan | Eto Sur Aar Eto Gaan | Ekta Gaan Likho | Kato Gaan Haralam|120|9|2350|K|50||
+r_2z1ExB7Gg||Aakash Pradip Jwale with lyrics | Lata Mangeshkar | Pabitra Mitra|120|9|191|K|50||
+kl0-6IaL15Q|Prem Ekbari Esechhilo Neerabe with lyrics|Prem Ekbari Esechhilo Neerabe with lyrics|120|9|232|K|50||
+HrsTDV2SRLU||Mahalaya | Mahisasura Mardini | Birendra Krishna Bhadra | Part 5|120|9|318|K|50||
+_zVOuv8_wwg|Madhumati Jay Boye Jay|Madhumati Jay Boye Jay|120|9|212|K|50||
+kS2koYSMyaw||Phoolsajya | Ba Ba Ba Ba Bare Ba | Ek Bhabanar Path | Ogo Sundari | Saatsho Meye | Full Album|120|9|723|K|50||
+TqXiVd9OomQ||Top 3 Songs Of Manabendra | Ami Eto Je Tomay Bhalobesechhi | Bone Noy Mone | Bare Bare Ke Jeno|120|9|606|K|50||
+UUElenKmFtg||Dashabhuje Dashapraharanadharini | Samagra - Shrinivas Khale | Arati Mukherjee|120|9|214|K|50||
+-qeI_Sel3EM||Bhulechi Tomare | Utpala Sen | Bengali Modern Song|120|13|207|K|50||
+n9ESwVXh9UU||Sur Khuje Na Pai | Zurana Keka | Full Album|120|0|1589|K|50||
+qtZsNGwOjcE||Best of Nirmalendu Chowdhury (Vol. 2) | Bengali Folk Songs|110|9|1860|K|50|f|
+7u6btkfCFno||O Amar Daradi Age Janle with lyrics | Nirmalendu Chowdhury | Bengali Folk Songs|110|9|202|K|50|f|
+yhiXD3m96N4||Neem Tita Nishinda Tita | Chayanika Folk Volume 4 | Nirmalendu Chowdhury|110|9|164|K|50|f|
+evvHhFngeQc||Sohag Chand Badani Dhani with lyrics |  Nirmalendu Chowdhury, Party |Kichhu Katha Bengali Folk Songs|110|9|195|K|50|f|
+8Jdf3VL7hYo||Top Folk Songs Of Nirmalendu Chowdhury Special | Bhalo Koira Bajan Go | Sohag Chand Badani Dhani|110|9|1861|K|50|f|
+Ru6JEOuC6ZI|Bhalo Koira Bajan Go Dotara|Bhalo Koira Bajan Go Dotara|110|9|168|K|50|f|
+Hu_2tBcTawQ||Musalman Bale Go Allah Go | Folk Songs Of Bengal | Nirmalendu Choudhury And Chorus|110|9|198|K|50|f|
+UrGSMhAZiz8||Best of Nirmalendu Chowdhury (Vol. 1) | Bengali Folk Songs|110|9|2065|K|50|f|
+WZ3M9FnpnR0||Hori Balo Mon Rasana | All Time Greats | Nirmalendu Chowdhury|110|9|213|K|50|f|
+Vt5P7GVJMxg||O Amar Daradi Age Janle | Kichhu Katha | Nirmalendu Chowdhury|110|9|195|K|50|f|
+BH5vgzOZ9Y0||Sohag Chand Badani Dhani | Kichhu Katha | Nirmalendu Chowdhury and Party|110|9|187|K|50|f|
+iVv-qJEExkY||Ami Bondhur Premagune Pora | All Time Greats | Nirmalendu Chowdhury|110|9|213|K|50|f|
+wz2jaU7anro||Rai Go Aasbe Shyam Kaliya | All Time Greats | Nirmalendu Chowdhury|110|9|181|K|50|f|
+iDVO6ogH5k8||O Amar Daradi Age Janle|110|9|201|K|50|f|
+MzLG0ZNPGaM||Ishwar Allah Eki Bhai | All Time Greats | Nirmalendu Chowdhury|110|9|211|K|50|f|
+cdoW8tZz3NY||Shuno Shuno He Sajan | Ganga | Nirmalendu Chowdhury | Salil Chowdhury|110|9|224|K|50|f|
+LNLn9DnuPeo||Guru Kangal Janiya Paar Karo | Kichhu Katha | Nirmalendu Chowdhury|110|9|216|K|50|f|
+Gl1EBChqPoI||Prem Jane Na Rasik Kalachand | Kichhu Katha Bengali Folk Songs | Nirmalendu Chowdhury|110|9|196|K|50|f|
+6-i8nrC_cgc||Ghate Keu Chhilona | Nirmalendu Chowdhury Swarane | Nirmalendu Chowdhury | Utpal Chowdhury|110|9|247|K|50|f|
+2b10gGcfWzY||Sohag Chand Badani Dhani|110|9|193|K|50|f|
+4H7WVcF3Kyg|Shuno Shuno He Sajan|Shuno Shuno He Sajan|110|9|218|K|50|f|
+H2yWBJhfReA||Jodi Sundar Ekkhan Mukh Paitam | Bengali Folk Songs | Nirmalendu Chowdhury|110|9|198|K|50|f|
+gH89qYd093M||Nach Kare Sundari Go | All Time Greats | Nirmalendu Chowdhury|110|9|178|K|50|f|
+bnbLZOr3ub8||Sreemati Radhikar Sane | All Time Greats | Nirmalendu Chowdhury|110|9|190|K|50|f|
+z6Al32--DKI||Amare Banaile Piriter Diwana | Bengali Folk Songs | Nirmalendu Choudhury|110|9|203|K|50|f|
+anfp8a23LIo||Amay Bhasaili Re Amay Dubaili Re | All Time Greats | Manabendra Mukherjee|121|9|198|D|50|f|
+R0gI8_dR0lI||Majhi Baiya Jao Re | All Time Greats Bengali Folk Songs | Amar Paul|121|9|287|D|50|f|
+8gdROPMllfY|পদ্মার ঢেউ রে|Padmar Dheu Re|121|9|366|D|50|f|
+8_EX57jKN0M||Amay Bhasaili Re | Bengali Folk Songs Kumar Sanu | Kumar Sanu|121|9|350|D|50|f|
+N7UVGT_18Ts|O Tui Dakli Jare|O Tui Dakli Jare|121|9|340|D|50|f|
+62jWeCrHMRo||Carvaan Classic Radio Show-Shap Mochan Special | Bose Achhi Path | Jhar Uthechhe | Shono Bandhu|121|9|1585|D|50|f|
+1WAJFncEMmc||Aay Ke Jabi Opare | Lalan Fakirer Gaan | Pratima Banerjee|121|9|188|D|50|f|
+AhGGJ3EWaiw|লোকগীতি||121|13|2318|D|50|f|
+81l0gx9koJ8|Jonom Gelo|Jonom Gelo|121|2|201|D|50|f|
+ca7q1PHex0w|Sagorer Jol Chuye|Sagorer Jol Chuye|121|2|238|D|50|f|
+Vm1Yl-bU9e4|Valobasha Naire Deshe|Valobasha Naire Deshe|121|2|258|D|50|f|
+gPSxFUpO1Yo|Oukul Doriya|Oukul Doriya|121|2|1978|D|50|f|
+zlrqUp7oI3U|Moner Ghor|Moner Ghor|121|4|280|D|50|f|
+aYVMY9xgWfI|Sorbonasha Padma Nodi|Sorbonasha Padma Nodi|121|0|301|D|50|f|
+Z7Xc9G_Ttd4||Etota Obujh || Lutfor Hasan | Bangla Song 2017|121|0|249|D|50|f|
+doTdQIjQeio||Lutfor Hasaner Gaan | Eid Mixed Album | ft Lutfor Hasan , Pintu Ghosh , Shoaib , Reshmi|121|0|1710|D|50|f|
+mHnjuys_2nk||Shopno Akash | by M I Mithu | New Bangla Song | Full Album|121|0|2165|D|50|f|
+AgVygdfs2lM||Dur Dwipabasini | Firoza Begum|114|9|282|D|50|n|
+FtTl18kMo9Q||Ore Neel Jamunar Jal | Firoza Begum | Kazi Nazrul Islam| Firoza Begum Danrale Duare Mor| Bangla Gaan|114|9|240|D|50|n|
+22fxS3RZ_f0|Ei Ki Go Shesh Daan|Ei Ki Go Shesh Daan|114|9|249|D|50|n|
+ombHqR2Uzfg|Tumi Ki Ekhon Dekhicho Swapan|Tumi Ki Ekhon Dekhicho Swapan|114|9|215|D|50|n|
+K-WxSr0YbjE||Shukno Patar Nupur Paye | Firoza Begum Danrale Duare Mor | Kazi Nazrul Islam|114|9|205|D|50|n|
+QByc6yJioBE||Masjider Pashe Amar Kabar Diyo Bhai  | Tomar Naamer Gaan | Firoza Begum|114|9|306|D|50|n|
+CqaNTG5L9Fk||Milan Habe Katodine | Lalan Fakirer Gaan | Firoza Begum|114|9|259|D|50|n|
+h2sMo_JGkjI||O Mon Ramjaner Oi Rojar Sheshe with lyrics | Firoza Begum | Tomar Naamer Gaan | HD Song|114|9|304|D|50|n|
+CJOxS43TUDE||Best of Firoza Begum | Bengali Songs Jukebox | Firoza Begum Songs|114|9|1855|D|50|n|
+MdTLxd4DjoE|Duti Pakhi Duti Teere|Duti Pakhi Duti Teere|114|9|239|D|50|n|
+1txboH9XqRo||Shubhra Samujjwal Hey Chiro Nirmal | Ogo Antarjami | Firoza Begum|114|9|209|D|50|n|
+s5rWurOik2c||Smritir Malika Ganthi | All Time Greats Firoza Begum Songs Audio Jukebox | Firoza Begum|114|9|2039|D|50|n|
+zo6_z5IBsF8|টপ বেঙ্গলী ইসলামিক সংস|Top Bengali Islamic Songs|114|9|2361|D|50|n|
+mvrK6qpNahI|Koyeliya Gaan Thama Ebar|Koyeliya Gaan Thama Ebar|114|9|386|D|50|n|
+_1vjIsIYbRk||Piya Bholo Abhiman | Fira Kano Ala Na | Begum Akhtar|114|9|350|D|50|n|
+uO-SDw92vvI|Prithibi Amare Chay|Prithibi Amare Chay|114|9|1236|D|50|n|
+O13eT58v9Wk|Phire Ja Phire Ja Bone|Phire Ja Phire Ja Bone|114|9|563|D|50|n|
+bvPDAzaVyak|Bulbuli Nirab Nargis Bone|Bulbuli Nirab Nargis Bone|114|9|274|D|50|n|
+Y1Im9f6b2yc|ফেলে আসা বাংলা গান|Purono Diner Gaan|114|13|2209|D|50|n|
+SegIPryisPc|Bagichay Bulbuli Tui|Bagichay Bulbuli Tui|114|0|384|D|50|n|
+C8hD68Ytwww||Sagar Kuler Naiya | Rupbaan | Runa Laila | Satya Saha|122|9|224|D|60|f|
+BJLlzoA1LLY|Parikhit Bala Special|Parikhit Bala Special|122|13|2273|D|60|f|
+0LdLiHSK_Vk|Ujan Gangger Naiya|Ujan Gangger Naiya|122|2|1923|D|60|f|
+D5iJu5pFpBk|Bohu Diner Pirit|Bohu Diner Pirit|122|2|375|D|60|f|
+iSIQZB55sd4|Ujan Vatir Naiya|Ujan Vatir Naiya|122|2|266|D|60|f|
+jwFBz1kulzI|Amar Sonar Moyna Pakhi|Amar Sonar Moyna Pakhi|122|2|303|D|60|f|
+-x97voxifEw|Firey Firey Chai|Firey Firey Chai|122|2|330|D|60|f|
+XrBZ1KyHbT4|Ronger Duniya|Ronger Duniya|122|2|2111|D|60|f|
+55FrAUss6BA|Mon Pete Mon Lage|Mon Pete Mon Lage|122|2|2319|D|60|f|
+HsJ79PsX2Ds||Prabhat Samaye Sachir Angina Majhe | Jaago He Ei Nagarbasi | Amar Paul|103|9|184|K|60|f|
+ZVQjQOZbheA||Horinam Diye Jagat Matale | Best Of Amar Paul | Bengali Folk Songs|103|9|2365|K|60|f|
+tzNeTDxuMd4||Rai Jago Rai Jago Bole | Rai Jago | Amar Paul|103|9|206|K|60|f|
+KqtYlIJIz2s||Katoi Ranga Dekhi Duniyay with lyrics | Amar Paul | Hirak Rajar Deshe|103|9|142|K|60|f|
+v5G__8g12us||Jago Hey Ei Nagarbasi | Amar Paul|103|9|215|K|60|f|
+lC3yBOCV_hY||Jao Jao Giribar Hey | Jaago He Ei Nagarbasi | Amar Paul|103|9|283|K|60|f|
+MAf8i0YNduM||Girirani Rani Ei Nao | Jaago He Ei Nagarbasi | Amar Paul|103|9|303|K|60|f|
+CWXkh_ul7HM||Bhajo Ramkrishna | Se Je Tor Mantragaaathaa | Amar Paul|103|9|207|K|60|f|
+aV7vxBdrddw||The Genius of Amar Pal | Sabe Bale Lalan Fakir | Bengali Songs Audio Jukebox|103|9|1772|K|60|f|
+xwrfCX_HlC0||Amar (Sonar) Gour | Rupantaree | Amar Paul|103|9|260|K|60|f|
+qWKQf43IBRA|Divine Folk Songs Of Amar Paul|Divine Folk Songs Of Amar Paul|103|9|2380|K|60|f|
+9co-Frvwo70||Hari Naam Diye Jagat Matale |  All Time Greats Bengali Folk | Amar Paul|103|9|303|K|60|f|
+6ItTVhVT6Tk||Allah Megh De Megh De | Amar Paul|103|9|247|K|60|f|
+jzmUNrNcsns||Ki Majaar Ek Dal Sejechhe | Gonsaaireni Dyaakchho Khaajur Gaachhtalaay | Amar Paul|103|9|186|K|60|f|
+GtQUmwEzp44||Guru Bastu Chine Naa | Pakhi Kakhano Ure Jai | Amar Paul | Lalan Fakir|103|9|293|K|60|f|
+12GYv_XHxvM||Adham Santaner Prati Karo Karuna | Jaago He Ei Nagarbasi | Amar Paul|103|9|231|K|60|f|
+87UAlrd4CDI|Dhanya Amar Desh|Dhanya Amar Desh|103|9|210|K|60|f|
+SaYnX8mkyMw||Ichhaamati Ichhamati Nadi | All Time Greats Bengali Folk Songs | Amar Paul | Surya Sirkar|103|9|287|K|60|f|
+fmZZSe-QnsI||Utho Utho Gourchand | Rai Jago | Amar Paul|103|9|193|K|60|f|
+CxIyOWsdbr8||Ma Amar Sagar Parer Harbola | Bal Re Jaba Bal | Amar Paul|103|9|330|K|60|f|
+C_iGyQ-YYYo||Dine Dine Holo Amar | Pakhi Kakhano Ure Jai | Amar Paul | Lalan Fakir|103|9|270|K|60|f|
+DAYVLAoCcIg||Nemai Danrare Danrare | Nemai Dnarare | Amar Paul|103|9|213|K|60|f|
+VLXCjtYlPoA||Boner Pakhi Dakis Na Re | All Time Greats Bengali Folk Songs | Amar Paul|103|9|218|K|60|f|
+hFA2EtT2X7U||Guru O Dayaal Guru | Gonsaaireni Dyaakchho Khaajur Gaachhtalaay | Amar Paul|103|9|298|K|60|f|
+D2icxGwTEHM||Duranta Basanta Aasilo Brindabane | Gonsaaireni Dyaakchho Khaajur Gaachhtalaay | Amar Paul|103|9|196|K|60|f|
+rnkUOMNS0d8||Nishithe Jagiya Akul Hoilam | Nemai Dnarare | Amar Paul|103|9|233|K|60|f|
+5NYguWJHEgc||Sachir Angina Majhe | Amar Pal | Provati Sangeet | Bengali Folk Song By Amar Pal|103|13|182|K|60|f|
+Q-pGlCZ8O4s||Ore Padma Ore Meghna | Bengali Folk Song | Amar Pal | Bhatiyali Song|103|13|211|K|60|f|
+Lr3eluNqqZY||Banka Shyam Tor Bansir Gaane | Amar Pal | Bengali Folk Song (Sari)|103|13|207|K|60|f|
+mSPI2ug7Rb4||Rai Jago Go | Bangla Folk Song | Amar Pal | Best Bengali Lokogeeti | Bengali Folk Song|103|13|200|K|60|f|
+OY4VpTTC4YQ||Nodi Re Tor Shital | Amar Pal | Bangla Lokgeeti | Best Of Bengali Folk Song|103|13|197|K|60|f|
+8_d3LiIDEY8||Amar Pal Folk Songs || Best Of Bengali Folk Songs|103|13|1323|K|60|f|
+9ABbqOwRMQw||Majhi Baiya Jaore | Amar Pal | Old Bangla Folk Song | Amar Pal Bengali Folk Hits|103|13|172|K|60|f|
+VbSzD5MmANg||Majhi Baiya Jaore | Amar Pal | Bengali Folk Song (Bhatiyali)|103|13|172|K|60|f|
+D3jG4bsQ9W4||Rai Jago Rai Jago | Amar Pal | Bengali Folk Song | Provati Gaan | Radha Invocation|103|13|194|K|60|f|
+ENLDXshRG_k||O Mor Bangla Re | Bengali Patriotic Song | Amar Pal | Sekh Kamal Ahmed|103|13|180|K|60|f|
+hfI2O3-OWfE|Probhate Gobinda Naam|Probhate Gobinda Naam|103|13|152|K|60|f|
+r_NSHM3fl8U||Amar Gour Kyane Kende Elo | Bengali Folk Song | Amar Pal | Bangla Lokogeeti|103|13|192|K|60|f|
+K3GxKZttR9Q||Mon Pakhi Tui | Bengali Folk Song | Amar Pal | Bangla Lokogeeti|103|13|178|K|60|f|
+_bDiTtmPDNQ||Evergreen Hits Of Lata Mangeshkar | Best Of Lata Mangeshkar | Bangla Gaaner Jukebox|103|13|1382|K|60|f|
+bCosLGORm08|Amar Kunje|Amar Kunje|103|0|243|K|60|f|
+wLp1smC9kd4|Aissalaa|Aissalaa|103|0|267|K|60|f|
+0MOpaTboViY|Matir Sindhuk|Matir Sindhuk|103|0|349|K|60|f|
+niu2yuSa1g0||Bhromor Koyo Giya | Rai | Iman Chakraborty | Abdul Karim|108|9|419|D|60|f|
+o2tHXt-ttW8||Phul Gachhte Lagaichhilam | Hridashoney | Iman Chakraborty|108|9|263|D|60|f|
+LofYffXUBbo||Mondo Bale Loke Boluk Na | Rupankar Bagchi|108|9|238|D|60|f|
+uBdsnInWe3A|Vobo Sagorer Naiya|Vobo Sagorer Naiya|108|2|277|D|60|f|
+yjYe1qZMPvI|Keno Piriti Baraila Bondhu|Keno Piriti Baraila Bondhu|108|2|295|D|60|f|
+yZZ6MIShfXU|Mon Anonde|Mon Anonde|108|2|215|D|60|f|
+i2co-R4KaJk|Keno Piriti Baraila Re Bondhu|Keno Piriti Baraila Re Bondhu|108|2|308|D|60|f|
+9ZMAVtxsMXo|Amar Pagol Mone|Amar Pagol Mone|108|2|306|D|60|f|
+nAKp8tXKpLs|Sorola|Sorola|108|2|311|D|60|f|
+VLa7OGqftLA|Aila Nare Bondhu|Aila Nare Bondhu|108|2|271|D|60|f|
+xE5pPkf03eE|Bondhu Chinli Na|Bondhu Chinli Na|108|2|289|D|60|f|
+SFlN1B5a-rA|Gari Chole Na|Gari Chole Na|108|10|47|D|60|f|
+mtPSk3c7uO4|Gari Chole Na Audio Song গাড়ি চলে না|Gari Chole Na Audio Song|108|10|248|D|60|f|
+kqB4Ksq3rKo|Tomaro Pirite Bondhu|Tomaro Pirite Bondhu|108|4|240|D|60|f|
+iTleduEcLAI||Shah Abdul Karim Song | Attosomorpon | Shumon Sharif|108|0|244|D|60|f|
+toyljhaitnM|Shukto Pailam Na|Shukto Pailam Na|108|0|284|D|60|f|
+hwPs0_vwTdU||Mirpur Express | Israt Jahan Jui | Eid Special Music Video 2018 | ☢ EXCLUSIVE ☢|108|0|193|D|60|f|
+5vf6A7r241Q||Aar Kaar Tare Nishi Jago Rai | Baithaki Mejaje | Ramkumar Chatterjee|31|9|341|D|90|f|
+hBquaK_NT44||Ei Raat Tomar Amar|31|9|218|D|90|f|
+ifZYrf_LFf4|Horidashi Re|Horidashi Re|31|2|330|D|90|f|
+TsdF3fb2zak|Tomar Preme Pore|Tomar Preme Pore|31|2|275|D|90|f|
+QN1EsugLJEQ|Vadro Masher Purnima|Vadro Masher Purnima|31|2|277|D|90|f|
+LX-YFw8-R0M|Ek jonome|Ek jonome|31|2|273|D|90|f|
+gzqnXkXEzpc|Koto Loker Noyon Jhorao|Koto Loker Noyon Jhorao|31|2|296|D|90|f|
+C5deAGl3jA8|Koto Dukkho|Koto Dukkho|31|2|256|D|90|f|
+bb6y8_vMovM|Allah Jane Kondin Moira Jabi|Allah Jane Kondin Moira Jabi|31|2|289|D|90|f|
+Lb44O_rVbKs|Tumi Ghumaicho Naki|Tumi Ghumaicho Naki|31|2|304|D|90|f|
+t-AU4eZWrtA|Ek Chokkhu Ashar|Ek Chokkhu Ashar|31|2|284|D|90|f|
+HX_mNXMd2fU|Bidhi Emoni Ray|Bidhi Emoni Ray|31|2|254|D|90|f|
+lInhwd1PKPk|Ek Dekhay Prem|Ek Dekhay Prem|31|4|1544|D|90|f|
+NduMp8Lww70|Jaan Pakhi|Jaan Pakhi|31|4|274|D|90|f|
+adkzus0-a2g|Hridoydani|Hridoydani|31|4|340|D|90|f|
+BYpI6mbQP14|Shona Pakhi|Shona Pakhi|31|4|315|D|90|f|
+LrIK1FE832c||Amar Ghore Jala | Rinku | Bangla New Song 2017|31|0|175|D|90|f|
+dmdwdApHmz8|Khor Kutar Ek Basa|Khor Kutar Ek Basa|31|0|291|D|90|f|
+pgFRd_1MmhI|Moner Boyosh|Moner Boyosh|31|0|351|D|90|f|
+WAqHdQZxJRg|Khachar Vitor Ochin Pakhi|Khachar Vitor Ochin Pakhi|31|0|300|D|90|f|
+ivRaEsUYTIc||Ek Kobore Bari | Shamim Ashiq | New Bangla Song 2018|31|0|336|D|90|f|
+m1GZsq_RzzE||New Bangla Song 2018 | Emon Modhu Makha Prem | Purna|31|0|245|D|90|f|
+UcJDA4zSHXs||New Bangla Song 2018 | Bhalobashar Bodobbhas | Shamim Ashiq|31|0|325|D|90|f|
+TkSvsBQzovg|E jibon Amare Dilo Shudhu Faki|E jibon Amare Dilo Shudhu Faki|31|0|284|D|90|f|
+utl9vlGAlVM|Mayare|Mayare|31|0|289|D|90|f|
+BF6hpSvxvPQ|Porokal|Porokal|31|0|351|D|90|f|
+zRavDtECfEc|Jabo Ami Bagdade|Jabo Ami Bagdade|31|0|399|D|90|f|
+hGCPHB76NqQ|Birohe Puriya|Birohe Puriya|31|0|315|D|90|f|
+DiiwH9VLIPk||Pagol Dewana | Saju | Bangla New Song 2017|31|0|417|D|90|f|
+OYF1Q2CUDAw|Bujhlona Re Keu|Bujhlona Re Keu|31|0|263|D|90|f|
+aLFzixBrIhM|Amar Ekta Pakhi|Amar Ekta Pakhi|31|0|298|D|90|f|
+ffoaTITTS3w|দক্ষিণা বাতাশ|New Folk Bangla Song|31|0|294|D|90|f|
+TcugGq1MM_I||Jhum Bristy | Mixed Album | ft Kazi Shuvo , Sharalipi , Konika , Priyanka | Full Album|31|0|944|D|90|f|
+-Vt5Gd86_JI||Bondhu Kothay Lukaiso | Gamcha Palash | New Bangla Song|31|0|383|D|90|f|
+rUks4i8SzVA||Bolona Bondhu | Tausif | New Bangla Song 2018|31|0|296|D|90|f|
+lTWXPszCqiA|Ruper Koto Tej|Ruper Koto Tej|31|0|216|D|90|f|
+hFXFd2vTKtg|Bottolate|Bottolate|31|0|290|D|90|f|
+p9azHeiV6Q0||Lilua Batash | Minar Rahman | New Bangla Song|31|0|171|D|90|f|
+-q890v9EGyM|Ajke Akash Amar Niche|Ajke Akash Amar Niche|31|0|289|D|90|f|
+T9hiEGl0nYE||New Bangla Song 2018 | Ene De Re Ektara | Ashiq|31|0|402|D|90|f|
+lWx9XxGWgVc||Dukkher Kotha | Saju | New Bangla Song 2019|31|0|281|D|90|f|
+syShmaF6AOI|Jol|Jol|31|0|227|D|90|f|
+I8Hc98saQbQ||Hariye Gechhe Brajer Kanai | Krishnakatha | Manabendra Mukherjee|123|9|228|K|30||
+LnhxPb7O8Ts|Katobar Bhebechhinu Apona Bhuliya|Katobar Bhebechhinu Apona Bhuliya|123|9|217|K|30||
+lqQUtQv-MGU||Mon Niye -All Songs | Chole Jete Jete Din | Ogo Kajal Nayana Harini | Ami Pathbhola Ek Pathik|123|9|1225|K|30||
+Q9eTiMg0o8Q||Happy Janmashtami | Hare Krishna Hare Krishna | Janmashtami Special Audio Jukebox|123|9|2382|K|30||
+5IYMttJQjO8|Manmoyee Girls School|Manmoyee Girls School|123|9|560|K|30||
+u5Ttm59b3sY|Keno Paran Holo Bnadhan Hara|Keno Paran Holo Bnadhan Hara|123|9|196|K|30||
+sWj1ezgOSvQ||Sahasa Elo Barasha (Audio) | Shyamal Mitra | Pintoo Bhattacharya | Ajoy Das | Old Bengali Songs|123|9|211|K|30||
+xFJGFFJNY38|Natun Diner Alo|Natun Diner Alo|123|9|705|K|30||
+sFp1rLK4FPY||Kanan Devi Bengali Songs | Best of Kanan Devi | Evergreen Bengali Hits|123|13|1840|K|30||
+3Iyw_zXg4qU||Laguk Dola | Kanan Devi | Bengali Film Song | Kamal Dasgupta|123|13|191|K|30||
+6DHx6RF5Ee4||Kanan Devi | Bengali Modern Song | Laguk Dola | Kamal Dasgupta | Gaane Gaane Kanan Devi|123|13|212|K|30||
+IRPiI-xHQqU||Kanan Devi Nostalgia | Ami Bonoful Go | Kanan Devi | Best Old Bengali Songs|123|13|1786|K|30||
+mEUNIw0zIVg||Toofan Mail | Bengali Movie Song | Kanan Devi | Shesh Uttar | Kamal Dasgupta|123|13|164|K|30||
+5Zm7iHnTsNg||Ghar Je Amay Dak Dieche | Kanan Devi | Bengali Film & Modern|123|13|195|K|30||
+fT3hcQOM8LI||Paye Chalar Pather Katha | Kanan Devi | Bengali Film & Modern|123|13|173|K|30||
+REU9667f41Q||Toofan Mail Jay | Kanan Devi | Kamal Dasgupta | Tribute To Kanan Devi|123|13|162|K|30||
+TOM8B1Ud5OA||Jodi Apnar Mone Madhuri | Kanan Devi | Popular Bengali Song Of Kanan Devi|123|13|204|K|30||
+NjG1hExeeN8||Jhulan Yatra Special | Bengali Devotional Song | Raai Binodini Dole | Kanan Devi | Kazi Nazrul Islam|123|13|203|K|30||
+iOsLYkiMf2A||Kanan Devi Starrer Hits || Ami Bonoful Go ||123|13|1916|K|30||
+j9Lk9i9162w||Best of Jaganmoy Mitra | Aaha Jagi Pohalo Bibhabori | Rabindrasangeet Audio Jukebox | Vol 1|115|9|1688|K|40||
+hf0FMfUad5I||Se Aase Dheere | Tagore Songs By Jaganmoy Mitra | Bengali Songs Audio Jukebox|115|9|1264|K|40||
+47F6l0Q57bc|Aadhkhana Chand Haasichhe|Aadhkhana Chand Haasichhe|115|9|458|K|40||
+qBn8svZP-M0||Madhur Amar Maayer Hashi | Smritir Patey | Sudhirlal Chakraborty|115|9|187|K|40||
+5M5Jj_SM_Ng||Shaon Raate Jodi - LoFi | Shivam | Manna Dey | Kazi Nazrul Islam | Jaganmoy Mitra | Bangla Gaan 2023|115|9|255|K|40||
+1pgpXF1vKdI||Evergreen 50s Bengali Songs | Volume - 1 | Collection of Bengali Old Songs Audio Jukebox|115|9|2339|K|40||
+bKHhQ-SG_WQ||Shaon Raate Jodi|115|9|269|K|40||
+DRA3rD-G5oQ|Ami Niralay Bose with lyrics|Ami Niralay Bose with lyrics|115|9|220|K|40||
+G77XpCMEv18||Abismaraniyo Jaganmoy Mitra | Bengali Songs Jukebox | Jaganmoy Mitra Songs|115|9|2135|K|40||
+ujKxVoLS0dc|ভুলি নাই প্রিয়|Bhuli Nai Priyo|115|0|264|K|40||
+f6Xbgqy-97w||Chander Eto Alo | Down Memory Lane Volume 3 | Talat Mahmood|124|9|191|K|50||
+Hyw20n2ZcpE||Sera Dash Talat Mahmood | Ruper Oi Pradip Jwele | Ei Rim Jhim Jhim Barashay | Bangla Gaan|124|9|1988|K|50||
+DsQE52BYLBg||Duti Pakhi Duti Teere with lyrics | Talat Mahmood | Kamal Dasgupta|124|9|228|K|50||
+cYTIAmG00os|তালাত মাহমুদ স্পেশাল||124|9|1179|K|50||
+AVRvb0PhyOk||Ruper Oi Pradip Jwele with lyrics | Talat Mahmood | Sera Shilpi Sera Gaan Volume 6 | HD Song|124|9|218|K|50||
+bWXQ2EkV9O4||Talat Mahmood Top 10 Songs Playlist | Best of Talat Mahmood Songs | Old Bengali Songs | Bangla Gaan|124|9|1975|K|50||
+gqaGEIczawQ|Classic Bengali  Songs -Talat Mahmood & Subir Sen|Classic Bengali  Songs -Talat Mahmood|124|9|1760|K|50||
+TrLgPCCsvwI||Katha Noy Aaji Raate | Satnambar Bari | Bengali Movie Song | Talat Mahmood|124|9|210|K|50||
+qYB5-T1lM7g||Sera Shilpi Sera Gaan - Talat Mahmood | Duti Pakhi Duti Teere | Ruper Oi Pradip Jwele | Ei Rim Jhim|124|9|1952|K|50||
+y9-xGEs_tNc||Best of Talat Mahmood |  Ruper Oi Pradip Jwele | Bengali Songs Audio Jukebox | Talat Mahmood|124|9|1900|K|50||
+m3Yo1S0XYRg|Adho Raate Jodi Ghum Bhenge|Adho Raate Jodi Ghum Bhenge|124|9|199|K|50||
+48CLVyQMyRU|Nishiraat Banka Chand Akashe lyrical|Nishiraat Banka Chand Akashe lyrical|124|9|258|K|50||
+yGwdJFvtVX4||Enechhi Amar Shato Janomer Prem with lyrics | Anup Ghoshal | Sailesh Duttagupta|124|9|256|K|50||
+Hy0g2h2Z4sM||Ei Mom Jochhonay Ango Bhijiye|124|9|215|K|50||
+pmVrMGFA01U|নির্মলা মিশ্রের বাংলা গান|Sona Meghe Roder|124|13|185|K|50||
+DmB9YZ9NITE|Shopno Bodh|Shopno Bodh|124|2|258|K|50||
+DcODglNHJRE|Mon Brishty|Mon Brishty|124|2|268|K|50||
+aTG_5XYFc5k|Shopno Bodh|Shopno Bodh|124|2|260|K|50||
+S_soUXhs1Wk|Tirhara Ei Dheuer Shagor|Tirhara Ei Dheuer Shagor|124|0|329|K|50||
+tPe2VDqyYXM||Hattim Attim Tim with lyrics | Alpana Banerjee | Sera Shilpi Sera Gaan Volume 3 | HD Song|125|9|205|K|50||
+bWh_NkeDbgo||Chhotto Pakhi Chandana By Alpana Banerjee | Bengali Nursery Rhymes | Bengali Song Audio Jukebox|125|9|1832|K|50||
+_yI2ddIgqYk||Mon Bolchhe Aaj Sandhyay | Aami Aalpanaa Enke Jaai | Alpana Banerjee|125|9|205|K|50||
+_yi4xB07U74|Moynar Ma Moynamati|Moynar Ma Moynamati|125|9|184|K|50||
+5jiU8CAhkgY||Remembering Alpana Banerjee | Bengali Jukebox Full Song|125|9|1477|K|50||
+KWg0rHCF28s||Bansh Baganer Mathar Opor Chand Uthechhe | Bengali Modern Song | Pratima Bandopadhyay|125|9|197|K|50||
+Xl9erHfDmNE||Chotto Pakhi Chandana | Chhotto Chhotto Paayee | Chandrani Mukherjee | Nachiketa Ghosh|125|9|230|K|50||
+MhzEzMbRoF0|Nache Nache Putul Nache|Nache Nache Putul Nache|125|9|203|K|50||
+lVSWLtwmXg8|Aaj Achhi Kaal Kothay|Aaj Achhi Kaal Kothay|125|9|188|K|50||
+UK8paVbrnZY||Amar Sona Chander Kona | Laljhuti Kakatua - Various | Pratima Banerjee|125|9|361|K|50||
+yNIUeMlxel0||Aaj Sandhay | Meghe Meghe Rim Jhim | Na Janire | Tare Udas | Full Album|125|9|582|K|50||
+KzlTXbjTIds||Alpana Banerjee Bangla LoFi Hits | Abhimanyu-Pragya | Moynar Ma Moynamati | Ami Alpana Enke Jai|125|9|1195|K|50||
+xLMWGlMJSN0|Nirabe Jato Katha|Nirabe Jato Katha|125|9|200|K|50||
+lWMqhQcxsjA||Saheb Bibi Golam | Jadi Oli Na | Ke Tirandaaj | Paniya Bharane | Prabhu Ami Je | Full Album|125|9|725|K|50||
+3WDH-KAD5NA|Alta Payer Alto Chhonwa|Alta Payer Alto Chhonwa|125|9|222|K|50||
+BIn8bkwsFwQ||Remembering Alpana Banerjee | Bengali Song Audio Jukebox | Alpana Banerjee Songs|125|9|1824|K|50||
+tI65l3MWeAY|The Best Of Tollywood 50s - Vol 4|The Best Of Tollywood|125|9|1944|K|50||
+qOib42MFXAE||Gaaner Pujo, Pujor Gaan Part 3|125|9|1551|K|50||
+k-4XjlFeeow||O Tota Pakhi Re with lyrics | Nirmala Mishra | Chhotoder Gaan | HD Song|125|9|201|K|50||
+Gv_o9d2v8NU||Mone Mone Se Janina With Lyrics | Arati Mukherjee | Y.S.Moolky | Pulak Banerjee|125|9|203|K|50||
+6GkyJA1HA9Y||Gaaner Pujo, Pujor Gaan Part 2|125|9|1551|K|50||
+MEqvdunBgQo||Swapna Bhara Dinguli Mor Jay Bhese | Sagarika | Bengali Film Song | Uttam Kumar, Suchitra Sen|125|9|100|K|50||
+UUYzE0KgpNw||Gaaner Pujo, Pujor Gaan Part 5|125|9|436|K|50||
+tCdhYu8KKxE||Jakhon Amar Gaan Phurabe | Nazrulgeeti | Aaji Mone Mone | Nadir Naam Soi | Ore Neel | Full Album|126|9|2272|K|60||
+_RAP_bvrtrw||Shaon Ghana Barashay Re | Ila Basu|126|9|194|K|60||
+bWlP2e5q9Jk|এতো হাসি হাসি মুখ|Eto Hashi Hashi Mukh|126|9|211|K|60||
+l3_5igIOFn0||Best of Ila Basu - Vol. 2 | Popular Bengali Songs|126|9|1870|K|60||
+iM4ojJNko3E|Moner Duar Khule Ke|Moner Duar Khule Ke|126|9|201|K|60||
+hs-Urp5i2Ic||Best of Dhananjoy Bhattacharya | Bengali Songs Jukebox | Dhananjoy Bhattacharya Songs|126|9|1935|K|60||
+FXFKeMUK6jg||Chaka | Dulchhe Mati | Haater Muthoy | Keya Phool | O Rajkainya | O Sadher Nagar | Full Album|126|9|2314|K|60||
+eI5w9Wv1pq8||Best of Ila Basu - Vol. 1 | Popular Songs of Kazi Nazrul Islam|126|9|2272|K|60||
+XhBSMbubssw||Ekta Gaan Likho Amar Janyo | All Time Greats | Pratima Banerjee|111|9|201|K|50||
+3z2UQHyxH_8|Tomay Keno Lagchhe Eto Chena|Tomay Keno Lagchhe Eto Chena|111|9|185|K|50||
+8DekZ1nkGKQ|একটা গান লিখো|Ekta Gaan Likho|111|9|210|K|50||
+CPFkatcHgro|Andhar Aamar Bhalo Lage|Andhar Aamar Bhalo Lage|111|9|189|K|50||
+gTqGN4YaQ5E|Eka Mor Gaaner Tari|Eka Mor Gaaner Tari|111|9|221|K|50||
+VF-oPWXvark|Ami Mela Theke Taalpatar|Ami Mela Theke Taalpatar|111|9|190|K|50||
+SVeGz9c5iZU|Kankabotir Kankon Baje|Kankabotir Kankon Baje|111|9|190|K|50||
+ABaqW8RzTqQ|Bhramara Gun Gun Gunjariya Aase|Bhramara Gun Gun Gunjariya Aase|111|9|180|K|50||
+ogbb7r04F6U||Ei Kathati Mone Rekho with lyrics | Pratima Banerjee | Chowringhee|111|9|218|K|50||
+qGQ4tr9wk3E|Megh Rangano Asto Akash|Megh Rangano Asto Akash|111|9|192|K|50||
+7H0Mx_GBtyQ|Classic Bengali Songs - Nirmala Mishra & Pratima Banerjee|Classic Bengali Songs - Nirmala Mishra|111|9|1986|K|50||
+2nCBYCciJuU|Amala Kirane Tribhubana Manoharini|Amala Kirane Tribhubana Manoharini|111|9|248|K|50||
+2yI3zBESHlE||Moumachhi Gun Gun | Bengali Non-Film Hitz Vol-10 | Pratima Banerjee|111|9|185|K|50||
+3E2PduduZSI||Amala Kirane | Mahalaya Song | Birendra Krishna Bhadra | Pratima Bandyopadhyay|111|9|255|K|50||
+CQsBUjzZoYQ||Ma Ami Tor Khyapa | Chayanika-Shyamasangeet-1 | Pratima Banerjee|111|9|189|K|50||
+PYdKvFaZLXQ|Amar Provat Madhur Holo|Amar Provat Madhur Holo|111|9|215|K|50||
+7toC7O-dlg4|একটা গান লিখো আমার জন্য|Ekta Gaan Likho Amar Janyo|111|9|212|K|50||
+BzXAdtSh4R0||Ei Chhotto Chhotto Paye | Arati Mukherjee | Pratima Banerjee | Heere Manik|111|9|231|K|50||
+aWmmNLPCAKk||Aar Aamay Maris Ne Maa | Bengali Devotional Song | Pratima Bandyopadhyay|111|9|188|K|50||
+JFXtmMnqf8o||Sraban Raate | Rimjhimi Ei Srabane | Shyamal Mitra, Pratima Banerjee|111|9|166|K|50||
+Js1JM9xH5RE||Best of Suchitra Mitra | Popular Bengali Tagore Songs|107|9|1779|K|50|r|
+i9viSCJqIW8|Tomar Ashime Pranmon|Tomar Ashime Pranmon|107|9|290|K|50|r|
+FJcMIxbnAjA||Krishnakoli Ami Tarei Boli with Lyrics | Suchitra Mitra | Rabindra Sangeet Bengali|107|9|368|K|50|r|
+nl5i0K89lk4|Je Tore Pagol Bole|Je Tore Pagol Bole|107|9|145|K|50|r|
+acAjImC2rZc|Himer Raate Oi Gaganer Deepgulire|Himer Raate Oi Gaganer Deepgulire|107|9|189|K|50|r|
+6VOEjYNSwK4||Ami Chitrangada | Rabindra Sangeet | Suchitra Mitra|107|9|180|K|50|r|
+3MWD7ENpFMY|Amar Praner Manush|Amar Praner Manush|107|9|189|K|50|r|
+lAvuBcyI9sA|Krishnakoli Ami Tarei Boli|Krishnakoli Ami Tarei Boli|107|9|355|K|50|r|
+ddlZKLgf9m0|Shunya Haate Phiri Hey Nath|Shunya Haate Phiri Hey Nath|107|9|212|K|50|r|
+Wimxi2yic-g||Nrityer Tale Tale  |Tabu Money Rekho Suchitra Mitra | Suchitra Mitra|107|9|392|K|50|r|
+1HpiqX3ltuw|Amar Mukti Aloy Aloy|Amar Mukti Aloy Aloy|107|9|183|K|50|r|
+AF9rd_MgDWY|Ami Marer Sagar Paari Debo|Ami Marer Sagar Paari Debo|107|9|185|K|50|r|
+ClUK6VCroLY|Jabar Bela Shesh Kathati|Jabar Bela Shesh Kathati|107|9|236|K|50|r|
+xjqu0IzviT8|Sarthak Janam Amar|Sarthak Janam Amar|107|9|223|K|50|r|
+B0Na_Asq5LU|Jodi Tor Dak Shune Keu Na Aase|Jodi Tor Dak Shune Keu Na Aase|107|9|243|K|50|r|
+skB_gxLjLNI|Aay Aay Re Pagol|Aay Aay Re Pagol|107|9|166|K|50|r|
+-faMLrbkgI0|Bhalomanush Noi Re Mora|Bhalomanush Noi Re Mora|107|9|168|K|50|r|
+DUavka4-Uhk||Hridayer E Kul O Kul Du Kul Bhese | Rabindra Sangeet | Suchitra Mitra|107|9|151|K|50|r|
+JEdJppOlJf8|Se Je Moner Manush|Se Je Moner Manush|107|9|187|K|50|r|
+S2LgIQ9VTdE|Baul Influenced Songs Of Rabindranath Tagore|Baul Influenced Songs Of Rabindranath Tagore|107|9|819|K|50|r|
+vEcdiStQ5AM|Shesh Belakar Shesher|Shesh Belakar Shesher|107|9|172|K|50|r|
+17-iWWKRSC8|সুচিত্রা মিত্রের কণ্ঠে রবীন্দ্র রচনার আবৃতি||107|13|76|K|50|r|
+NdexXZsi7Rg||Collection  Tagore Songs & Poems | Suchitra Mitra | Samarendra Dutta | Tumi Achho Aami Achhi|107|13|2259|K|50|r|
+_Sb08dHIjrs||Shomoy Karo Je Nai | Rabindrasangeet | Tapashi Mukhopadhay|107|13|283|K|50|r|
+idMF4xONzWY||Nabo Anandey Jaago | Subinoy Roy | Rabindrasangeet|107|13|195|K|50|r|
+MsDAao5pkYM|Anandadhara Bahichhe Bhubane|Anandadhara Bahichhe Bhubane|113|9|227|K|50|r|
+fJ3RfaVX3jE|Ami Rupe Tomay Bholabo Na|Ami Rupe Tomay Bholabo Na|113|9|267|K|50|r|
+EUXOPRMgBFw|Phule Phule Dhole Dhole|Phule Phule Dhole Dhole|113|9|203|K|50|r|
+UsU9QVTvuDQ||Legends Kanika Banerjee | Bengali Songs Audio Jukebox Vol 3 | Best of Kanika Banerjee Songs|113|9|1787|K|50|r|
+GIH1qYcZVn4|Baje Karun Sure Hay Dure|Baje Karun Sure Hay Dure|113|9|224|K|50|r|
+Cc5Mr9sSyOY||Kon Durer Manush | Rabindra Sangeet | Kanika Bandyopadhyay|113|9|79|K|50|r|
+iN2UgAlIOzY|Dure Kothay Dure Dure|Dure Kothay Dure Dure|113|9|239|K|50|r|
+Hoet6iFaL0Y|Amar Mallika Bone|Amar Mallika Bone|113|9|217|K|50|r|
+TiD4lmfQ4L4||Kaalmrigaya | Tagore's Musical Drama by Kanika Bandopadhyay | Part-1|113|9|1595|K|50|r|
+BeNgsG4rR9w||Pagla Montare Tui Bandh | Chayanika Atulprosader Gaan | Kanika Banerjee|113|9|214|K|50|r|
+2cnn6yc_whE||Mori Chunri Mein Par Gayo Daag | Musical Journey With Kanika Banerjee Cd-2 | Kanika Banerjee|113|9|185|K|50|r|
+8JEXKtKQsKU||Aji E Anandasandhya | Rabindra Sangeet | Kanika Bandopadhyay, Suchitra Mitra|113|9|165|K|50|r|
+9AlMHmWNLx4||Kar Banshi Nishibhore|113|9|210|K|50|r|
+rBakumSccAI|Ami Tomar Sange Bendhechhi|Ami Tomar Sange Bendhechhi|113|9|220|K|50|r|
+1Uwpjo3B9tI||Amra Dujana- Tagore Duets With Kanika Banerjee | Bengali Songs Audio Jukebox|113|9|1607|K|50|r|
+-gvYtvwbpIU||Jin Prem Kiyo | Musical Journey With Kanika Banerjee Cd-2 | Kanika Banerjee|113|9|214|K|50|r|
+bP_mfFBTKWU||Prabhu Jaye Kaise | Musical Journey With Kanika Banerjee Cd-1 | Kanika Banerjee|113|9|182|K|50|r|
+Eobl5zpNskU||Hey Antarjami Trahi | Musical Journey With Kanika Banerjee Volume 3 | Kanika Banerjee|113|9|163|K|50|r|
+dIws-s2Xknk|Kirtan|Kirtan|113|9|199|K|50|r|
+3RdnEjqH8mA||Tumi Nabo Nabo Rupe Eso Prane | Rabindra Sangeet | Kanika Banerjee|113|9|191|K|50|r|
+x-dxzL011zg||Ami Pathbhola Ek Pathik Esechhi | Rabindra Sangeet | Kanika Banerjee, Hemanta Mukherjee|113|9|201|K|50|r|
+f5A0RiiRXo0||Hey Bidhata Hey Bidhata | Chayanika Devotional Songs Of Kazi Nazrul Islam | Kanika Banerjee|113|9|187|K|50|r|
+0YdlJUQ9pGU||Mera Piya Mukhe Dekhlao Re | Musical Journey With Kanika Banerjee Cd-1 | Kanika Banerjee|113|9|166|K|50|r|
+akSqMf35zMk||Nabo-Jibaner Jatra Pathe Dao Dao Ei Bar | Kanika Banerjee|113|9|134|K|50|r|
+nxABEcBxEbA||Nishith Shayane Bhebe Rakhi Mone  | Solid Gold Cd 1 | Kanika Banerjee|113|9|196|K|50|r|
+4_fdWZ6B_H4||Gharete Bhramar Elo Gungunie | Rabindrasangeet | Kanika Banerjee|113|13|197|K|50|r|
+VuLzZdOBD28||Alo Amar Alo Ogo | Santidev Ghosh | Rabindra Sangeet | Rabindra Jayanti|113|13|126|K|50|r|
+rr6mZifMcig||Best Tagore Songs - Piyali Sengupta | Udashi Haowa | Rabindra Sangeet | Songs of Rabindranath|113|13|2350|K|50|r|
+rbEh9lflKLw||Tumi Rabe Nirabe Hridaye Mamo | Rabindra Sangeet | Debabrata Biswas|106|9|172|K|50|r|
+yzubWWGoYmU||Andhakarer Utso Hote|106|9|199|K|50|r|
+6hV62Ea5qv0||Tumi Rabe Nirabe with lyrics | Hemanta Mukherjee and Lata Mangeshkar | Kuheli|106|9|188|K|50|r|
+QTTADD7UzqY||Ananta Apar Tomay Ke Jane | Upasanar Gaan | Debabrata Biswas|106|9|207|K|50|r|
+DgLMS8PCW6Q||Ami Chanchal Hey | Kabi Pranam Volume 2008 | Jayati Chakraborty|106|9|319|K|50|r|
+NbpH9kRMRxs||42 | Ei Kantakmoy Bandhur Path | Haater Shikal Khule | Full Album|106|9|396|K|50|r|
+qEf1sM-WCVo||Swapanacharini | Romantic Love Songs of Rabindranath Tagore | Rabindra Sangeet Music Box|106|9|1799|K|50|r|
+EVT_v_jgl7w|Mone Ki Dwidha Rekhe Gele Chole|Mone Ki Dwidha Rekhe Gele Chole|106|9|201|K|50|r|
+yXVDCmIEBwA|Jiban Jakhan Shukaye Jay|Jiban Jakhan Shukaye Jay|106|9|212|K|50|r|
+7A3jCJ0BisQ||Tumi Sandhyar Meghmala|106|9|197|K|50|r|
+V3Aqmf7bpsY||Desh Desh Nandita Kori | Debabrata Biswas, Kanika Banerjee, Suchitra Mitra|106|9|169|K|50|r|
+lQsqpuXNdOE|Je Raate Mor Duarguli|Je Raate Mor Duarguli|106|9|237|K|50|r|
+GR1TcxF6y9o||Tomar Holo Shuru|106|9|255|K|50|r|
+rc6M90s7gA8|Amay Thakte De-Na|Amay Thakte De-Na|106|9|198|K|50|r|
+EcI4V4Qkruc|Amar Bichar Tumi Karo|Amar Bichar Tumi Karo|106|9|288|K|50|r|
+aDT4AZBuZlo|Klanti Amar Khama Karo|Klanti Amar Khama Karo|106|9|167|K|50|r|
+Q2AAj6unsIU||Sawana Gagane Ghor Ghanoghata with lyrics | Lata Mangeshkar | Bau Thakuranir Haat|106|9|188|K|50|r|
+SHGi1z6p5OE||Shivratri Special | Jaya Jaya Hey Shambhu | Shiva Vandana | Hemanta, Debabrata & Dwijen Mukherjee|106|13|1918|K|50|r|
+HIpYvQoOw8c||Aami Roop Dekhey | Budhadev Guha | Bengali Puratani Tappa | Classical Song|106|13|355|K|50|r|
+Fvi04wt39kg|Borsha Rater Sheshe|Borsha Rater Sheshe|106|2|2362|K|50|r|
+DGHlQXix7es||Prem O Pujo|106|10|1768|K|50|r|
+KMjwbdwBg0A||Diboso Rajani | Arani Takhon | Sohini | Paoli | Prateik | Indraneil | Bangla Gaan | Rabindra Sangeet|106|10|228|K|50|r|
+Un4QoMLXMeY|Sangsar Jabe Mon Kere Loy|Sangsar Jabe Mon Kere Loy||9|208|K||r|
+wZhSswE_U_Y|Gramchhara Oi Rangamatir Path|Gramchhara Oi Rangamatir Path||9|196|K||r|
+h4UOXoXH0-U|Amar Ei Path Chaoyatei Ananda|Amar Ei Path Chaoyatei Ananda||9|197|K||r|
+wo9ug4rLaSY|Mon Mor Megher Sangi|Mon Mor Megher Sangi||9|208|K||r|
+84BEzPCidms|Saghan Gahan Raatri|Saghan Gahan Raatri||9|219|K||r|
+H0JUmxtilM8|Nabo Anande Jago Aaji|Nabo Anande Jago Aaji||9|177|K||r|
+jlR2dcC8PN4|Baro Asha Kore|Baro Asha Kore||9|219|K||r|
+9OcNw3Os1oI|Ei Korechho Bhalo|Ei Korechho Bhalo||9|231|K||r|
+5-VIZ_CQTNk|Amar Byatha Jakhan Ane Amay|Amar Byatha Jakhan Ane Amay||9|186|K||r|
+4mCYs_JDqPk||Best of Hemanta Mukherjee Duet Songs | Bengali Tagore Songs||9|1848|K||r|
+Q2aPJT1Ex0k||Purano Sei Diner Katha||9|242|K||r|
+Iknc7r-Z9bo||Rainy Season Songs of Tagore | Hemanta Mukherjee||9|2024|K||r|
+bKTVaG6dcHc||Ei Korechho Bhalo||9|226|K||r|
+ChB12ShTqSc|Purano Sei Diner Katha|Purano Sei Diner Katha||9|198|K||r|
+E9WHq_OxDU0||Anek Kotha Bolechilam | Rabindra Sangeet Sung by Uttam Kumar | Rare Voice Of Mahanayak Uttam Kumar||13|166|K||r|
+rmvTAbkaHm8||Shoghono Gohono Ratri |  Kishore Kumar | Rabindrasangeet | Tagore Song By Kishore Kumar||13|261|K||r|
+g_0m0cGbtFI||Ashoketaru Banerjee | Rabindrasangeet | Gagane Gagane Dhay Hanki | Tagore Song||13|149|K||r|
+zOjlZcMJcAc|Santu Mukhopadhay|Santu Mukhopadhay||13|220|K||r|
+73EdVFT51rg||Rabithakurer Gaan | Indrajit | Rabindra Sangeet | Apon Hote Bahir Hoye | Tagore Songs||13|2275|K||r|
+25F00Fsr5HM|Ei Je Tomar Prem|Ei Je Tomar Prem||10|58|K||r|
+ZqyO7rNeCp0|আমায় নহে গো ভালোবাসো|||13|2159|K||n|
+Y9MsJI8MAfo|Aji Mone Mone Lage Hori|Aji Mone Mone Lage Hori||13|208|K||n|
+IU7kGyV37cQ||Tomari Ankhir Moton | Rupankar Bagchi | Bengali Nazrulgeeti||13|297|K||n|
+7IMZWZWRSzg||Nazrulgeeti | Chandrabali Rudra Dutta | Ramjaner Oi Rozar Seshe Elo Khushir Eid | Kazi Nazrul Islam||13|436|K||n|
+0rJb0U885Qs||Aaji Mone Mone Laagey | Dhirendra Chandra Mitra | Nazrulgeeti | Holi Song||13|209|K||n|
+8c2eEmmimGg||Emni Dine Maa Je Aamar | Akhil Bandhu Ghosh | Bengali Modern Song||13|177|K||n|
+SkQrL3BTnQY||Aami Bel Phool | Bengali Tappa | Ramkumar Chatterjee | Old Bengali Song||13|204|K||n|
+a0XkoB11gx4|স্বকন্ঠে স্বরচিত কবিতা|||13|756|K||n|
+7tzsSgJlFEM||Chaitali Chandni Rate | Nazrulgeeti | Sima Chattopadhyay | Songs of Kazi Nazrul||13|2153|K||n|
+Gk8nJMXAWEU||Latest Bengali Nazrul Geeti | Moner Rang Legechhe | Barnali Ghosh | Songs of Nazrul||13|2063|K||n|
+j0mGJuj14K0|Saharate Futlore Phool|Saharate Futlore Phool||2|1826|D||n|
+iyFW-EqbC4k|Dekhe Jare Maijvandari|Dekhe Jare Maijvandari||2|324|D||n|
+KHIRXsscaW0|Ami Jodi Arab Hotam|Ami Jodi Arab Hotam||2|301|D||n|
+aBD8XUa3CYE|Kala Manush|Kala Manush||2|303|D||n|
+TgAU2_5zKQo||Kali Tandav Video Song | Dr. Soumik Das | Kali Puja Song 2022 | Diwali Song | Bangla - Sanskrit Gaan||10|249|K||n|
+NVkr0IgyUUc|Tora Dekhe Ja Amina|Tora Dekhe Ja Amina||4|261|D||n|
+0aGXXnvVe40|Mone Pore|Mone Pore||4|269|D||n|
+9vizMyWBc9c|Muhammad Er Nam Jopechili|Muhammad Er Nam Jopechili||0|273|D||n|
+rYmN1sooB9I|Mone Pore Aaj|Mone Pore Aaj||0|314|D||n|
+YstP4fHR-lA|He Namaji Amar Ghore|He Namaji Amar Ghore||0|330|D||n|
+dC8lnIC4POQ||Lokgaan | Bengali Folk Songs | Bengali Audio Jukebox | Kumar Sanu||9|1615|K||f|
+vzlEgZpNXaY||Je Jan Premer Bhab Janena with lyrics | Runa Laila | Ishtishaner Railgadita||9|203|K||f|
+GHHsMV79Q3A||Khanchar Bhitar Achin Pakhi with lyrics | Back Again Runa Laila | Runa Laila | HD Song||9|239|K||f|
+tKrmPWsP9Ys||Sujan Majhi Re with lyrics | Runa Laila | Sujan Majhi Re Runa Laila | HD Song||9|212|K||f|
+G-Lb4DOkfFY||Boudidi Go | Bengali Top 20 Folk And Modern Songs | Swapna Chakraborty||9|215|K||f|
+PLLc1KNm3-k||Bonomali Tumi Parajaname | Bengali Folk Songs | Swapna Chakraborty||9|289|K||f|
+TD0Q-51s5PU||Age Janle Tor with lyrics | Kumar Sanu | Jasimuddin||9|289|K||f|
+V5SNmwaJfLk||Istishaner Railgarita | Bengali Folk Songs Runa Laila | Runa Laila | Alauddin Ali||9|204|K||f|
+vic-O4GYibY||Anjali Laho Mor Sangite||9|236|K||f|
+SHNIHnPD1Bc|লোকগীতি|||13|1862|K||f|
+5VkwF0YXmVI||Ami Opar Hoye Bose Achi | Bangla Folk Song | Lalan Geeti | Boga Taleb | Bengali Folk Song | Baul||13|53|K||f|
+j8ZcVLlMT18||O Kanya Re |  Bangla Lokogeeti | Gostho Gopal Das | Bengali Folk Songs||13|210|K||f|
+eCqZn9BTvwU||O Mui Na Shunum Na Shunum | Bengali Folk Song | Rathindra Nath Roy | Bangla Lokogeeti||13|262|K||f|
+Mc3BmDA919Q||Ami Opar Hoye Bose Achi | Bangla Folk Song | Lalan Geeti | Boga Taleb | Bengali Folk Song | Baul||13|54|K||f|
+ZLLH8SioKdc|Bondhu Doyamoy|Bondhu Doyamoy||2|330|D||f|
+oC2StW_kDzA|Gamcha Palash|Gamcha Palash||2|358|D||f|
+OxA9cOLvvOQ|Posha Pakhi|Posha Pakhi||2|271|D||f|
+po4Fkhslh6Y|Sabina Yasmin|Sabina Yasmin||2|284|D||f|
+w2ENsUsoHgU|Bow Shashuri|Bow Shashuri||2|210|D||f|
+flHuV6xSbqI|Indur Marar Bish|Indur Marar Bish||2|331|D||f|
+ZLsCVZEMaOQ|Mone Nai Go|Mone Nai Go||2|325|D||f|
+UuWDORT8Y0s|Bondhu Bine|Bondhu Bine||2|352|D||f|
+XP4wH3jLDUE|Apon Jon|Apon Jon||2|255|D||f|
+egtgKeuipvs|Tumi Koi Roila|Tumi Koi Roila||2|275|D||f|
+DdBoOGGEWEE|Shopner Padma Setu|Shopner Padma Setu||2|267|D||f|
+wsibHhg_Yfw|Rimjhim Bristy|Rimjhim Bristy||4|278|D||f|
+e5mYOddfLRo|Bhromor Koio Giya|Bhromor Koio Giya||0|321|D||f|
+4oSsiKZXfx4|Manush Lukalo Kon Shore|Manush Lukalo Kon Shore||0|300|D||f|
+StP9-UZIlxA||O Ki Garial Bhai Return | Shah Alom Mondol | Akash Nibir||0|260|D||f|
+t2PSyj5Tjz8|O Pakhi|O Pakhi||0|415|D||f|
+-O1XKHm--2I||Bisshas | Prince Mahmud ft Minar | ft Apurba , Mousumi Hamid | Eid Special Music Video 2019||0|296|D||f|
+7BjBLhfsk-k||Ujan Ganger Nao | Apurba Apu | New Bangla Band Song 2019||0|265|D||f|
+0-ylL99rcQ4|Ujan Ganger Majhi|Ujan Ganger Majhi||0|368|D||f|
+OWcqS-L0DjQ|Sham Kala|Sham Kala||0|306|D||f|
+EFu_vZYE_N0||Amar Bhanga Naoer Bhorosha Ki Aar | Bhatiyali | Dohar||9|283|K||f|
+wBRkPfcTjrk||Chikon Goalini | Chayanika Folk Songs | Anup Ghoshal||9|324|K||f|
+vYEtjbzD6Ys||Je Jon Premer Bhav Jane Na | Sadher Lau-Folk(Various) | Runa Laila||9|168|K||f|
+pskkDHkvj_k||Bhatiyali Gaan Special | Bengali Folk Songs | Best Bangla Lokogeeti||13|2069|K||f|
+DndJGY_iLj4||Best Bhatiyali Gaan | Gram Banglar Bhatiyali Gaan | Bangla Lokgeeti Jukebox | Vatiyali Song||13|860|K||f|
+X0MtKMnmUmk|Fatafati Lokgeeti|Fatafati Lokgeeti||13|1769|K||f|
+dwQCEJKQ6W8|শুনুন মন উদাস করা লোকগীতি|||13|478|K||f|
+y-Y0QClQARU|Koite Amar Shorom Lage|Koite Amar Shorom Lage||2|351|D||f|
+-7qORRFU-38|Eka Eka Raiter Kale|Eka Eka Raiter Kale||2|419|D||f|
+UnvGb6voWhs|Biler Pani Jhile Lukay|Biler Pani Jhile Lukay||2|266|D||f|
+0DinLzlIRSc|আমার হাড় কালা করলাম রে|Shafqat Hridoy||2|51|D||f|
+-INvCtY1rWs|Tui Jodi Amar Hoitire|Tui Jodi Amar Hoitire||2|324|D||f|
+f0vVgZVpVSI|Moner Majhe|Moner Majhe||4|246|D||f|
+lv5rg2Fe_o8|Ekul Okul|Ekul Okul||4|340|D||f|
+LN5GkFYXjaY|Ator Golap|Ator Golap||0|291|D||f|
+-oVAYmxzoNY|Bhab Namer Ghore|Bhab Namer Ghore||0|304|D||f|
+UfogK-x4QYk|করোনা সচেতনতামূলক গান|Music Video||0|242|D||f|
+Q5rY-FQcTQw|Ontor Puira Gela|Ontor Puira Gela||0|304|D||f|
+Sd07LX46Pdk|Bhalobeshechilam Tahare|Bhalobeshechilam Tahare||0|383|D||f|
+BBMv-DYIi8o||Bhabna Bhoboghurey | Shawjeeb | Album Latim | Bangla Song||0|264|D||f|
+HbhQrdf3Qt4|Boro Kanna Pay|Boro Kanna Pay||0|195|D||f|
+Q3Ymj5Qqx4w|Bhawaiya Songs From Bengal Vol 2|Bhawaiya Songs From Bengal Vol||9|2099|K||f|
+Bn_y1b1QOAs|Oki O Bondhu Kajal Bhramara Re with lyrics|Oki O Bondhu Kajal Bhramara Re with lyrics||9|239|K||f|
+fbgJI2h9wFs||Sadher Lau Banaila More Bairagi with lyrics | Runa Laila | Ishtishaner Railgadita | HD Song||9|198|K||f|
+Ldsh_5A7hpc||Ka Phonta Chokher Jal Phelechho | Chayanika | Manna Dey | Nachiketa Ghosh||9|220|K||f|
+IQnsryFfKyg||Ore Bod Hawa Lege Khanchay | Lalan Bole | Debalina Sinha Roy||9|379|K||f|
+Tr9kXjNjtJM||Ore Diner Shobha | Dekha | Tapan Roy||9|370|K||f|
+zBjOsE-P-xM|Hay Re Kala Eki Jwala Lyrical|Hay Re Kala Eki Jwala Lyrical||9|313|K||f|
+-w30GDiBxXw||Nomi Sabe | Tista Paarer Kanya | Tapan Roy||9|287|K||f|
+V-Gu13SB5hM||Ei Dharanite Alor Raja | Alor Gaan | Banasree Sengupta, Anuradha Laha||9|190|K||f|
+re4ZUvMpoy4||O Ki Shankher Shakha | Bengali Folk Song | Anita Saha||13|218|K||f|
+F4twvseSD2w||O Patidhan Aaj Kang | Bengali Folk Song | Krishna Chakraborty||13|133|K||f|
+xxifg_3pRJ0||Ogo Binodini | Bengali Folk Song | Anita Saha||13|178|K||f|
+hloeITw6WiY||Naaker Nol Khoshilo | Bengali Folk Song | Krishna Chakraborty||13|184|K||f|
+cr5rtsNeag4||O Mor Non Nagula Koy | Bengali Folk Song | Anita Saha||13|183|K||f|
+8PH7csChipA||O Ho Mor Ghatiyal | Bengali Folk Song | Naren Pal||13|193|K||f|
+s_R77k_Val0||Bhalobaashi Keno Tomay | Bengali Folk Song | Anita Saha||13|203|K||f|
+kbxMGPCZb9Y||Sibani Das | Bengali Folk Songs | Aaj Nanader Biya||13|1603|K||f|
+hEZnm8NLTmg||O Mor Praner Patidhan | Bengali Folk Song | Anita Saha||13|164|K||f|
+f5vtA3Kovgo||Ol Bhol Dhup Kori | Bengali Folk Song | Nagendra Seal Sarma||13|185|K||f|
+kVSe4aofmoQ||Char Kanya | Bengali Folk Songs | Ayesha Sarkar | Kanan Bala||13|1187|K||f|
+JmNtJX2PX5g|Moner Dukho Mone Roilo|Moner Dukho Mone Roilo||2|303|D||f|
+IbiMDnb3L-o|Songsar Amar Vallagena|Songsar Amar Vallagena||2|262|D||f|
+i_ob4i3Cl3U|Baby Naznin|Baby Naznin||2|261|D||f|
+mtR6ia3CEb0|Subir Nandi|Subir Nandi||2|341|D||f|
+Xcf-sAWPQrw|Lajuk Lajuk Ekti Meye|Lajuk Lajuk Ekti Meye||2|292|D||f|
+_L0ugI1EgDA|Ami Jare Baslam Bhalo|Ami Jare Baslam Bhalo||2|361|D||f|
+EA1nuYpzRlc||Chanpurer Ei Muri | Nargis | Music Video||2|509|D||f|
+vLzMDEg17Wo|Tor Gopon Kotha|Tor Gopon Kotha||2|434|D||f|
+2Cy4oasUl38||Sob Deho: Teaser  | Bijoya Dashami | Pratik Kundu, Pallabi Chakraborty | Bangla Gaan 2022||10|52|K||f|
+bnSxhHgZ0T8||Shrabon - Teaser | Bangla Gaan | SAKU₹O | Moinak | Calcutta Dokkhin | Amara Muzik Bengali||10|57|K||f|
+n7C0Ox7CjDQ||Shrabon||10|267|K||f|
+pyxQhapqEKA|Chaira Jaiba|Chaira Jaiba||4|278|D||f|
+xuQ0AOZXzVc|Mela|Mela||4|249|D||f|
+EdwKCYthlrs|Bondhure Tor Pirite|Bondhure Tor Pirite||0|330|D||f|
+63XFWlQqR2g|Mayay Porechi|Mayay Porechi||0|289|D||f|
+c2bkOg05y5g|Mayay Porechi|Mayay Porechi||0|383|D||f|
+TnwLNzRSF_Q|Prem Chara Chole Na Duniya|Prem Chara Chole Na Duniya||0|237|D||f|
+p8cHoe0MHLc|Rongpuria Chengra Bondhu Re|Rongpuria Chengra Bondhu Re||0|201|D||f|
+u_qQpHPpuhw||Folk Bangla Song | Bosonto Asilo Bone Ful Futilo | Saju||0|337|D||f|
+arbJnrFgD1k|Chokher Jole Priyo|Chokher Jole Priyo||0|319|D||f|
+gcLU-jzKrpA||Baokumta Batash | Album Chutir Dine||0|246|D||f|
+x8ZYQKrOCEc|Onek Beshi Priyo|Onek Beshi Priyo||0|338|D||f|
+kiDdGONQVk4|Maa Jononi|Maa Jononi||0|371|D||f|
+exAgzNml8ek||01714558283 | Saju | New Bangla Song||0|223|D||f|
+Ose0CfjGT9c||Pran Bondhua | Ashik | Eid Folk Bangla Song 2019||0|411|D||f|
+MCBSppaV23I||Gaanwala | Shamim Ashiq | New Bangla Song||0|312|D||f|
+sWNVZq3VrD8||Domer Gari | Shofi Mondol | New Bangla Song 2018||0|299|D||f|
+dVX7n47UCic||HD Music Video 2018 | Train | Taslima Sultana Polly | Full Music Video | ☢☢ EXCLUSIVE ☢☢||0|258|D||f|
+OVvWHCXJgLA|Ki Kore Bhable|Ki Kore Bhable||0|281|D||f|
+0oIkunrFw0I||Hey Pita | Album  Chutir Dine||0|236|D||f|
+Z9osccHEOZI||Eid Er Dine | Album Chutir Dine||0|247|D||f|
+ciQoqRcKzxw||Mohapapi | Munia Moon | Eid Bangla Song 2019||0|286|D||f|
+lnwpI6RiZdg||Nauka-Khanda (Kirtan) | Leela Kirtan | Geetashree Chhabi Banerjee||9|749|K||c|
+S8y2nzIQhxs||Mathur Leela - Bhaban Biraha | Leela Kirtan | Geetashree Chhabi Banerjee||9|1344|K||c|
+G4vGMzy6Svs||Raasleela | Pala Kirtan | Geetashree Chhabi Banerjee||9|1282|K||c|
+lUQS0NMH4fU||Sandhya Kirtan | Shree Shree Maa Anandamayee Ashramer Nitya Kirtan||9|1710|K||c|
+U2Vz5XCjV7U||Mathur Leela - Duti Sangbad | Leela Kirtan | Geetashree Chhabi Banerjee||9|1373|K||c|
+AQYh5Ivwjnw||Usha Kirtan | Shree Shree Maa Anandamayee Ashramer Nitya Kirtan||9|1747|K||c|
+x2qT-sQEgwg||Naam Mahatsova | Krishnaleela |  Geetashree Chhabi Banerjee||9|1357|K||c|
+URJNKOcUANQ||Duti Sangbad | Pala Kirtan | Chhabi Banerjee||9|1373|K||c|
+hVIJSzY9vIM||Kanu Kahe Rai Kahite Darai | Chhabi Banerjee-Puja 93 | Chhabi Banerjee||9|313|K||c|
+E4HpEHzSLII||Kalanka Mochan | Leela Kirtan | Chhabi Banerjee||9|762|K||c|
+vsKlD0B4hok||Hey Bhagawan | Anandamayee Maa O Chhabi Banerjee | Chhabi Banerjee||9|552|K||c|
+qsFMIwU_mkw||Subho Adhibash | Krishnaleela | Chhabi Banerjee||9|1401|K||c|
+6n7ZHjZ11x4||Sri Krishner Balyaleela - Purba Gostha | Leela Kirtan | Geetashree Chhabi Banerjee||9|1303|K||c|
+PUAOmqM-w70||Chhnuyona Chhnuyona Bnadhu | Bengali Devotional Songs | K.C. Dey||9|288|K||c|
+qQy4LLW8lHA||Aju Kunje Radha-Madhab Jhulari (Padakirtan) | Geetasree Chhabi Banerjee||9|277|K||c|
+-2LMP4-5FAg||Namsadhan (Padavali Keertan) |  Geetasree Chhabi Banerjee||9|576|K||c|
+NKSvwhOtpGI||Ki Diye Pujibo Bhagaban | Mahesh Ranjan Shome | Kazi Nazrul Islam||9|276|K||c|
+6a9nHIZi5WU||Sri Krishner Balyaleela - Nanichuri | Leela Kirtan | Chhabi Banerjee||9|1367|K||c|
+l9s3VW_UlYQ|আমার কৃষ্ণ কথা বল|Krishna Bhajan||13|2214|K||c|
+vmih9lw5ufw||Shri Shri Ramthakur Bhaktigeeti | Pranaam | Ram Thakhur's Panchali l Bangla Devotional||13|2099|K||c|
+daufe6hoPIk|Rai Jago Go|Rai Jago Go||13|449|K||c|
+r2le4LRDEq8|রামকুমার চট্টোপাধ্যায়ের গান|Ektukhani Pash Firechi||13|59|K||c|
+xxLF_bZEpsE||Devotional Songs | Krishnapada Das | Guru Bine E Sansare | Bengali Songs||13|2336|K||c|
+lrdGtGBluh0|Moron Karor Kotha Shone Na|Moron Karor Kotha Shone Na||13|517|K||c|
+tcrNv5s_rkc||Dub De Re Mon Kali Bole | Dhananjay Bhattacharya | Ramprasad Sen | Bengali Devotional Song||13|178|K||c|
+vL1hgsELhgg||Mori Hayre | Bengali Folk Song | Gostho Gopal Das | Bangla Lokogeeti||13|290|K||c|
+fk2uT8D9URI||Hori Namer Tori | Gostho Gopal Das | Parikshit Bala | Bengali Folk Songs | Bangla Lokgeeti Jukebox||13|2228|K||c|
+tVYA2P9XLtw||Pujo Pujo Amej | Durga Puja Song 2026 | Sneha X Archishman | Subhasis | #trending Bangla Gaan||13|224|K||c|
+4Vr4b9lNUaU|Jedin Pakhi Jabe Ure|Jedin Pakhi Jabe Ure||2|313|D||c|
+8EHp8zltBHA|Kalar Bashi|Kalar Bashi||2|270|D||c|
+g94eUHiaJV0|Harai Cholo Bohudure|Harai Cholo Bohudure||2|261|D||c|
+LWgh6CHi5rI|Ashraf Rohan|Ashraf Rohan||2|309|D||c|
+1i0drZSjFnU|Ek Hoyechi Dujona|Ek Hoyechi Dujona||2|343|D||c|
+cFQSlWrWzHs|Ekhon Aar Hridoye|Ekhon Aar Hridoye||2|259|D||c|
+rKyWD-sed8U|একটা দিনেও বাচঁবোনা গো বন্ধু তুমি বিনে|Priyamoni||2|43|D||c|
+L5Wu6QsYhwc|Mone Jar Chobi|Mone Jar Chobi||2|235|D||c|
+gs75mr79Ty4|Shordi Lagche Ginni|Shordi Lagche Ginni||2|222|D||c|
+MGXaS6cY6jo|ভবো নদী অশান্ত আজ|Promit||2|43|D||c|
+PJTyoyWUNDQ||SHASHWOTIKI (The Eternities) official Trailer | Chinmay Chatterjee | Bengali Shortfilm 2017||10|60|K||c|
+g1VOAp9XtjA|Bhromor Karaoke|Bhromor Karaoke||10|208|K||c|
+F8A_0prG8aw||Durga Durgatinashini | Bangla Gaan | Sonali | Sakuntala Chowdhury | Rupankar | Nachiketa | Parag||10|450|K||c|
+IVnQpMai-Uo||O Shib Nacho Re | Arkadeep Mishra | The Folk Diaryz | Bangla Folk Gaan | Amara Muzik Bengali||10|261|K||c|
+4PwZUbXECF0||O Ma Kali||10|275|K||c|
+ikUpqSryNLM|Krishno Kali Video Song|Krishno Kali Video Song||10|296|K||c|
+0vgW06Drgoc||Jiban Re Video Song | Ei To Jeebon Bengali Movie | Rupankar Bagchi | Dev | Suman | Dipanwita||10|243|K||c|
+JhvjSOncyDQ||Baanshiwala Official Trailer | Subham Datta | Prasenjit | Award winning Bengali Shortfilm 2017||10|165|K||c|
+HXViiiLx9Pc|Ashirbad Short Film|Ashirbad Short Film||10|614|K||c|
+ZY3-l1KkrJU|DJ RAZA|DJ RAZA||4|354|D||c|
+v6Z095Vkf8U|Rongila Koitor|Rongila Koitor||0|249|D||c|
+vWv-P8p9SY0|Bangladesh Amar Bangladesh|Bangladesh Amar Bangladesh||0|270|D||c|
+H5W8LP-T0xM|Ma Go Samay To Thakbe Na|Ma Go Samay To Thakbe Na||9|180|K||c|
+nGpVWhu2JOU||Tui Naki Ma Dayamoyi | All Time Greats | Pannalal Bhattacharya||9|212|K||c|
+V6aZUvucoMs||Shmashane Jagichhe Shyama | Shyama Sangeet | Bengali Devotional Song | Pandit Ajay Chakraborty||9|333|K||c|
+LWR7c_jcVP0||Ami Papi Tapi Abhaga Maa | Bengali Devotional Song | Shyama Sangeet | Subhodeep Mukhopadhyay||9|290|K||c|
+dVYQpQX8zso||Shyama Naamer Laglo Aagun | Ma Jar Anandamayee | Ajoy Chakrabarty||9|391|K||c|
+Ve9Wk-M7b_k||Ma Achhen Aar Ami Achhi | Chayanika Shyamasangeet | Ajoy Chakrabarty||9|339|K||c|
+GiyLMJFSWgo|Tui Naki Ma Dayamoyee|Tui Naki Ma Dayamoyee||9|280|K||c|
+HNifNe5f0G8||Sakali Tomari Ichchha with lyrics | Kumar Shanu | Mahakali Bhajan||9|237|K||c|
+u0k_Q3W7aBE||Shyama Maa Ki Aamar Kalo | All Time Greats | Pannalal Bhattacharya||9|211|K||c|
+NGz-rgk-VV8||Chaowa Paowa Ja Kichhu Mor | Bhubanomohini Raghab Chatterjee | Raghab Chatterjee||9|254|K||c|
+q7grVGz1X1g||Dosh Karo Noy Go Ma with lyrics | Pannalal Bhattacharya | Dasharathi Roy||9|235|K||c|
+2EE1Go9EmaQ||Dosh Karo Noy Go Ma | Shyama Sangeet  | Bengali Devotional Song |  Pannalal Bhattacharya||9|201|K||c|
+pzlkJB1IUcY||Amar Chetana Chaitanya Kore | Shyama Sangeet | Bengali Devotional Song | Pannalal Bhattacharya||9|192|K||c|
+F3rD8fM3hao||Amar Kalo Meyer Payer Talay with lyrics | Bal Re Jaba Bal | Pannalal Bhattacharya||9|214|K||c|
+w8Yr-t25fmA|ভবা পাগলার শ্যামা সঙ্গীত|||9|630|K||c|
+Q2FjkZokjgA||Mago Anandamoyee | All Time Greats | Pannalal Bhattacharya||9|191|K||c|
+_pDrRZeN4SI|Chokher Jale Dhoabo|Chokher Jale Dhoabo||9|244|K||c|
+_v8l4GpdJkU||Amar Sadh Na Mitilo | Shyama Sangeet | Bengali Devotional Song | Pannalal Bhattacharya||9|199|K||c|
+ey_YXl1nuBA||Sadanandamoyee Kali with lyrics | Kumar Sanu | Kamalakanta||9|249|K||c|
+B15k1k19ifY||Amar Chetana Chaitanya Kore | Devotional Songs | Pannalal Bhattacharya||9|199|K||c|
+Yd2ScDZzpVY||Maa Tor Chokher Kajal | Ato Kare Dakchhi Tara | Sreekumar Chatterjee||9|315|K||c|
+cmQpEyrWwXo|Ma Anandomayee|Ma Anandomayee||13|1718|K||c|
+rEihiplFngk||Top 10 Shyama Sangeet | Krishnapada Das | Bengali Devotional Songs | Kali Songs||13|1881|K||c|
+JiYTMbBU3MY||Tara Mayer Gaan | Kali Songs | Ami Tarapithe Jabo | Ananya Bhattacharya | Devotional Songs||13|2299|K||c|
+ZfxK6Q8g9Ao|Ramprasadi Gaan|Ramprasadi Gaan||13|1793|K||c|
+1pXMhlZCRKQ||Kali Puja Special Shyama Sangeet | Ranga Jaba Ke Dilo | Ramkumar Chatterjee||13|2198|K||c|
+ZffFvCYDh9o||Neche Neche Aay Ma Shyama | Supriyo Shome | Shyama Sangeet | Kali Puja Song | Kali Pujor Gaan||13|157|K||c|
+MbNZx7_H3AU|Eley Maa Korunamoyi|Eley Maa Korunamoyi||10|1696|K||c|
+XRlWvG_F87s|Kali Bandana|Kali Bandana||10|1554|K||c|
+HJfMDC_8m2w|Amar Shyama Mayer Kole Chore|Amar Shyama Mayer Kole Chore||0|374|D||c|
+LaTEuNAXooM||Emon Manab Janam Aar Ki Hobe | Immortal Lalan | Arundhati Holme Chowdhury||9|205|K||f|
+Mhgzn0wiqF8|Pare Ke Jabi|Pare Ke Jabi||9|308|K||f|
+8s7PPuRwY3g||Chander Gaye Chand | Best Of Sahaj Ma | Bikram Ghosh  and Sahaj Ma | Lalan Fakir||9|386|K||f|
+uQIp7FkfBiQ||Ami Apar Hoye Boshe Achhi | Iman Chakraborty | Lalan Fakir||9|393|K||f|
+Juh4mtmYOo8||Sei Kalachand Na"Daie Eseche | Lalan Fakirer Gaan | Geetasree Chhabi Bandopadhyay||9|180|K||f|
+-pQ0bfKGHCQ||Baulana Lalan Fakir - Divine Folk Songs | Dine Dine Holo Amar | Sabe Bale Lalan Fakir | Bangla Gaan||9|2070|K||f|
+CYZ6QQjyDx4||Hori Din To Gelo Sandhya Holo | Bhakteegatha | Arati Mukherjee||9|223|K||f|
+AJd-W9Ph1v4||Khepa Tui Na Jene | Lalan Fakirer Gaan | Prahlad Brahmachari||9|161|K||f|
+rqpiETLz-3k||Sain Amar Kakhan Khele Ki Khela | Lalan Fakirer Gaan | Arundhati Holme Chowdhury||9|192|K||f|
+ST4-oCkrLlw||Je Din Hindu Musalman(Lalan Geeti) | Sagar Kuler Naiya | Malay Ghosh||9|310|K||f|
+uZSlIdIlW_U||Golemale Gole Male Pirit Koiro Na | Rai Jago | Purnadas Baul||9|205|K||f|
+wFvfKtIVwYQ||Kotha Achhe Re Sei Dindaradi Sain | Immortal Lalan | Prahlad Brahmachari | Lalan Fakir||9|218|K||f|
+1R7-fhHrOe4||Sei Klachand Na'Daye Eseche | Lalan Fakirer Gaan | Purnadas Baul | Lalan Fakir||9|259|K||f|
+pTg9WPy2G-w|Taar Churite Je Rekhechhi Mon|Taar Churite Je Rekhechhi Mon||9|209|K||f|
+DxqSGb2HQkw||Ami Kangal Dayal Guru | All Time Greats | Purnadas Baul, Manju Das | Lalan Fakir||9|198|K||f|
+1bnQ5l8Q5GY||Milan Habe Kato Dine | Best Of Sahaj Ma | Sarmistha Das Podder(Alias Sahaj Ma) | Lalan Fakir||9|349|K||f|
+uDcnOwrV8sQ||Folk Songs Of Lalan Fakir | Timeless Folk Songs Of Lalon Shah | Lalan Geeti||13|1572|K||f|
+G3IvGM-RXcs||Ami Opar Hoye Bose Achi | Bangla Folk Song | Lalan Geeti | Boga Taleb | Bengali Folk Song | Baul||13|59|K||f|
+DrSYRAp4F3U||Ami Opar Hoye Bose Achi | Bangla Folk Song | Lalan Geeti | Boga Taleb | Bengali Folk Song | Baul||13|58|K||f|
+gEVbaC0aK0k||Ami Opar Hoye Bose Achi | Bangla Folk Song | Lalan Geeti | Boga Taleb | Bengali Folk Song | Baul||13|60|K||f|
+I0swxAvjPk4||New Bengali folk song 🪕| Suddha Preme | Tribute to Lalan fakir | Dol folk band||13|274|K||f|
+Y_dPq9JrT04||Chander Gaye Chand Legeche | Timir Biswas | Fakira | Lalon Fakir Bengali Folk Songs||13|338|K||f|
+gNSpOqTATXg||Jharna Pradhan | Bengali Folk Songs | Amay Dubaili Re | Lalon Geeti | Hason Raja | Jhumur Songs||13|1914|K||f|
+eEFPLb6noWk|Ami Opar Hoye Boshe Achi|Ami Opar Hoye Boshe Achi||2|279|D||f|
+MLqTjKjL9PY|Sajiye Gujiye|Sajiye Gujiye||2|411|D||f|
+KQrO82i1yL8|Vromor Koiyo Giya|Vromor Koiyo Giya||2|347|D||f|
+ounCaIkH4Cc|Helay Khelay|Helay Khelay||2|361|D||f|
+CEQ0Ggls_ek|Beche Thakar Karon|Beche Thakar Karon||2|794|D||f|
+yMxl9ZAUkVc|Deho Matir Ghora|Deho Matir Ghora||2|319|D||f|
+IBdYS59ex9k|Premer Brindabone|Premer Brindabone||2|331|D||f|
+INqfCbR6Omc|Kanak Chapa|Kanak Chapa||2|326|D||f|
+uEKdCUJI-oU|Dorodi|Dorodi||2|465|D||f|
+UGBnTHz5eM8|Poraner Bondhu|Poraner Bondhu||2|327|D||f|
+XE2f3rNnJS0|Tor Prem Agune|Tor Prem Agune||2|199|D||f|
+l9Ek5hOq9ec|Ektara|Ektara||2|219|D||f|
+BQdCM0z4tpw|Ekti Tara Jolche|Ekti Tara Jolche||2|258|D||f|
+SRX-OSNHQH0|Bashir Surey|Bashir Surey||2|2166|D||f|
+fjLl-BkreNA||Milon Hobe Koto Dine||10|240|K||f|
+ywN_ojQx_nU||Milon Hobe Koto Dine | Durnibar Saha | Lalon Fakir | Bangla Folk | Shamik Guha Roy | Amara Muzik||10|279|K||f|
+JEjd45Pj4yc||Milon Hobe Koto Dine - Teaser | Durnibar | Shamik | Lalon Fakir | Bangla Folk | Amara Muzik Bengali||10|48|K||f|
+8L1UsrPhQh4|Spandan|Spandan||10|43|K||f|
+s2K_4Z0d-BE||Bengali folk song - in a new soundscape... Jar Bhabe Murechi.||10|60|K||f|
+HgApDSqFlP0|Ajkal|Ajkal||4|254|D||f|
+2KyMjn95yqk|Paliye Biye|Paliye Biye||4|1190|D||f|
+VXOVx4Ooo2U|Khoda Roy Adome Mishe|Khoda Roy Adome Mishe||0|371|D||f|
+EcSxz15h12w|Sob Loke Koy|Sob Loke Koy||0|243|D||f|
+LcPktAIunTg|O Khondo Mon|O Khondo Mon||0|389|D||f|
+tZ0skrEKe3E|Khachar Bhitor Ochin Pakhi|Khachar Bhitor Ochin Pakhi||0|292|D||f|
+AER7uHCXRhw|Manush Totto|Manush Totto||0|321|D||f|
+XpLhV9_Dbgw|Eneche Ek Nobin Gora|Eneche Ek Nobin Gora||0|373|D||f|
+PUo3H0lL2yU||Karo Robe Na | Shofi Mondol | New Bangla Folk Song 2019||0|371|D||f|
+NRmsHqyho70|Adom Gothlen Shai|Adom Gothlen Shai||0|302|D||f|
+JfGtFa5pYYY|Kobe Shadhur Choron Dhuli|Kobe Shadhur Choron Dhuli||0|353|D||f|
+6gqOTOPDbnk||Ek Haate Jodi Bajto Tali | Sagor Baul | FA Sumon | Lalon Shah | G Series | Bangla New Song 2020 | 4K||0|292|D||f|
+djb5RVWF2fo|Jat gelo Jat Gelo|Jat gelo Jat Gelo||0|329|D||f|
+mR24f3b3lPk|Robe Na A Dhon|Robe Na A Dhon||0|310|D||f|
+oyPiWr-N_bs|Chatok Bache Kemone|Chatok Bache Kemone||0|282|D||f|
+jPRVe0qTVTw||Amar Bela Je Jay | Kumar Bishwajit | Rabindra Sangeet||0|198|D||f|
+FRyYv67vrOQ|Ki Hobe Amar Goti|Ki Hobe Amar Goti||0|376|D||f|
+bjlnf_JqIik|Krishno Jane Radha Jane|Krishno Jane Radha Jane||0|277|D||f|
+3BxYnU-z4K4|Oi Choroner Dasher Joggo Noi|Oi Choroner Dasher Joggo Noi||0|396|D||f|
+JmH35i7luD8||Shiber Buker Theke |  Ramkumar Chatterjee | Shyamasudha Tarangini||9|255|K||c|
+d4twVaVrYJ4||Best of Rajanikanta Sen | HD Songs Jukebox||9|1635|K||c|
+0JfadS5oITM||Ami Akriti Adhom | Songs Of Rajanikanta Sen | Hemanta Mukherjee||9|190|K||c|
+rvwcSCe5lDA||Jamune Ei Ki Tumi Sei Jamune | Popular Bengali Songs Of Miss Angurbala | Angurbala Devi||9|178|K||c|
+FJsxxbYr84c||Oi Mahasindhur Opar Theke With Lyrics | Manna Dey | Dwijendralal Roy||9|246|K||c|
+aKD6UI1cx8k|হেমন্ত কণ্ঠে অতুলপ্রসাদী|Old Bengali Songs||9|859|K||c|
+d-ZOtdBI9dw||Anande Mate Giri Rajpuri | Bengali Devotional Song | Chandrabali Rudra Dutta||9|411|K||c|
+V_L7GIZyKN4|Ami To Tomare Chahini|Ami To Tomare Chahini||9|238|K||c|
+epbMy_9qLuM||Tomar Mahabishwe | Pathhaaraa Paakhee | Indrani Sen||9|218|K||c|
+71XnLaQOvAQ||Amay Sakal Rakame Kangal Koriya | Songs Of Rajanikanta-Vol2 | Arghya Sen||9|140|K||c|
+rWGwX67qUN8||Ekbar Gal Bhora Ma Dake | Amritabani | Nupurchhanda Ghosh||9|371|K||c|
+dwGXzPpN9Uw||Tara Kon Aparadhe | Shyamasudha Tarangini | Ramkumar Chatterjee||9|319|K||c|
+kafpFjQzOM8||Best of Poet Rajanikanta Sen - Vol 1 | Popular Bengali Songs||9|1757|K||c|
+upUC8ncd_HU||Eso Ma Eso Ma Uma | Bengali Folk Songs | Bishnupada Das||9|204|K||c|
+NSeQUawkQ4o||Aaji Agamonir Aabahane |  Aagamoni Gaan | Dhirendra Nath Das||9|209|K||c|
+vJqXrnDtKoA||Ami Akriti Adham | Purna Jyoti Tumi | Krishna Chattopadhyay||9|233|K||c|
+vV75kkRlKVw||Amay Sakal Rakame Kangal Koriye | Chintamoyee Tara Tumi | Pannalal Bhattacharya||9|198|K||c|
+OWj3IByX1jQ||Tumi Arup Swarup | All Time Greats-Krishna Chatterjee Vol 2 | Krishna Chatterjee||9|186|K||c|
+qkUMK59yvuI|Dekh Dekhi Mon Nayan Mude|Dekh Dekhi Mon Nayan Mude||9|190|K||c|
+uXUIHmGka54|পুরাতনী গানের জলসায়|Best Of Bengali Puratani Tappa||13|1378|K||c|
+Q8oBnzMlRnA|Ektukhani Pash Firechi|Ektukhani Pash Firechi||13|234|K||c|
+KWFrhX2XGjc||Mon Keno Tui | Best Of Ramkumar Chatterjee | Bengali Puratani Tappa||13|243|K||c|
+TmWa8BkyiY4||Bool Buley Gool | Best Of Ramkumar Chatterjee | Bengali Puratani Tappa||13|170|K||c|
+f6zoM5ncbOo|Ramkumar Chatterjee|Ramkumar Chatterjee||13|196|K||c|
+M_l1tXyhqFA||Kemon Kore Harer Ghare | Ramkumar Chatterjee | Bengali Puratani Agamoni Gaan | Old Bengali Song||13|176|K||c|
+WHBzr1Whf20||Shyam Nagar He | Bengali Tappa | Ramkumar Chatterjee | Old Bengali Song||13|253|K||c|
+IXHdtdXmGmQ||Uma Maa Tor Charon Tole||10|286|K||c|
+EEH3H1NplQ8||Emon Sadher Harinam With Narration | Ramkumar Chatterjee||9|243|K||c|
+UkjyWVgwrjU|Chaya Ghanaichhe Bone Bone|Chaya Ghanaichhe Bone Bone||9|376|K||c|
+Q2SKSdHVExc||Tara Tumi Kato Rup Jano Dhorite | Sanjivani Mantra | Ramkumar Chatterjee||9|263|K||c|
+Ku8JGNPPV7s||Jakhan Duchokh Bhore Nambe Andhar | Bal Re Jaba Bal | Ramkumar Chatterjee||9|286|K||c|
+f_br4vtDdEU||Danra Re Shaman Aar Kichhukhan | Bal Re Jaba Bal | Ramkumar Chatterjee||9|288|K||c|
+PPpHV3nGXOs||Moneri Basana Shyama | Shyama Mayer Charan Chhunye | Ramkumar Chatterjee||9|299|K||c|
+lbSvK4fahyw||Kanha Mera Brindaban | Ramkumar Chatterjee Bengali | Ramkumar Chatterjee||9|179|K||c|
+1emEApN5MkM||Koi Krishna Elo With Narration | Ramkumar Chatterjee||9|230|K||c|
+0zZCPDEDCQw||Bal Ma Ki Achare Ki Mantra Bichare | Chayanika Shyamasangeet | Ramkumar Chatterjee||9|304|K||c|
+z-IRVU_8Pe4||Best of Ramkumar Chatterjee | Popular Bengali Songs||9|2157|K||c|
+609rm608EnU|Jaha Kichhu Mamo Achhe|Jaha Kichhu Mamo Achhe||9|215|K||c|
+_SJ0k05sSMg||Ogo Tora Ke Jabi Pare | Rabindra Sangeet | Shreya Guhathakurta||9|259|K||c|
+g5C_mgXmtOI||Shlok | Sreekumar Chatterjee||9|168|K||c|
+67tCY3D_KtM||Mon Horiya Nile | Baithaki Mejaje | Ramkumar Chatterjee||9|306|K||c|
+cvy9vpbFi8k|Korechhi Pujar Aayojan|Korechhi Pujar Aayojan||9|309|K||c|
+qscKwGhEAhg||Charu Theme | Charulata | Various Artists||9|66|K||c|
+_h4sVnmkP8w||Jhir Jhir Jhir Jhir Jhiri Barashay | Dhananjay Bhattacharya||9|185|K||c|
+9ThEfwJmjZI||Bidhi Dilo Jadi | Bengali Tappa | Ramkumar Chatterjee | Old Bengali Song||13|200|K||c|
+zipbZ549Otw|Mon Churi Kore|Mon Churi Kore||13|189|K||c|
+mnM8_fH1Tho|রামকুমার চট্টোপাধ্যায়ের গান|Ektukhani Pash Firechi||13|239|K||c|
+p82Gj7WawEE|E Parabase Robe Ke|E Parabase Robe Ke||13|419|K||c|
+_xHfOQgCnbo||Maney Maney | Bengali Tappa | Ramkumar Chatterjee | Old Bengali Song||13|247|K||c|
+kqBs-jwVTJY||O Se Hok Na Kalo | Bengali Tappa | Ramkumar Chatterjee | Old Bengali Song||13|208|K||c|
+S0bCCWELeVc|Chiro Sakha He|Chiro Sakha He||13|304|K||c|
+vLWT6MdkrVE||Hason Rajar Kaljoyee Kichu Gaan   Bengali Folk Songs   Bangla Lokogeeti||13|1274|K||c|
+L10oPoDpKv0||Akash Amay Bhorlo Aloy  | Shimul Zaman | Nirjher| Rokon Emon||0|327|D||c|
+C_1RKThsNkg||Aasaar Aasaa Bhabe Aasaa | Kali Kali Bal Rasana - Ramprasadi Songs | Pannalal Bhattacharya||9|213|K||c|
+cv2X5_JPSTg||Abhoypade Pran Shonpechhi | Bhubanomohini | Raghab Chatterjee||9|314|K||c|
+eETfSNxIEoc||Mon Re Krishi Kaaj Jano Na (Part 1) | Shyama Sangeet Audio Jukebox | Ramprasad Sen||9|1959|K||c|
+HcdHyqbkkGw||Bhebe Dekh Mon Keu Karo Noy | All Time Greats | Pannalal Bhattacharya||9|191|K||c|
+BB2zB1qM41M||Apaar Sansar Nahi Parapar | Bal Re Jaba Bal | Pannalal Bhattacharya||9|195|K||c|
+0-vdJ28V7Sw||Ma Go Samay To Thakbe Na | All Time Gteats | Pannalal Bhattacharya||9|189|K||c|
+LMi5-LUTu8I||Sakali Tomari Ichchha | Mayer Payer Jaba | Pannalal Bhattacharya||9|192|K||c|
+gaWX5bAz-fc||Kali Kali Bal Rasana with Lyrics | Raghab Chatterjee | Bhubanomohini Raghab Chatterjee||9|320|K||c|
+0SpnljgcfN4||Tor Mato Ma Eto Apan | All Time Greats | Pannalal Bhattacharya||9|179|K||c|
+Y3cIUe3WLWU||Ami Mantro Tantro Kichhui Janine Ma | All Time Gteats | Pannalal Bhattacharya | Audi||9|208|K||c|
+jZnhFAspEVE|Sadanandamoyi Kali|Sadanandamoyi Kali||9|181|K||c|
+l0w1AbXMRuE|Ami Sdhu Roinu Baki|Ami Sdhu Roinu Baki||13|185|K||c|
+bf2nQYbXr00||Mor Pathiker Bujhi Enocho | Sagar Sen | Rabindra Sangeet | Tagore Song By Sagar Sen||13|164|K||c|
+wepPpix94E4||Aasaar Aasa Bhabe Aasa | Dhananjay Bhattacharya | Ramprasad Sen | Bengali Devotional Song||13|215|K||c|
+rT8m2CNmyGU||Kali Pujar Gaan | Maa Kali Song | Shyama Sangeet Special | Best Songs for Kali Puja||13|1640|K||c|
+eS0L3Jeh--Y|Tara Name Pagal Hoye|Tara Name Pagal Hoye||13|2147|K||c|
+8pRti_Luow0||Nana Ranger Bhaktigeeti | Bengali Devotional Songs | Kali & Shiva Songs | Bengali Songs||13|2227|K||c|
+WTYgpzJmwKo|Ami Jedin Jabo Chole|Ami Jedin Jabo Chole||2|386|D||c|
+0eXX1P0TQ5U|Sokoli Tomari Ichcha|Sokoli Tomari Ichcha||10|46|K||c|
+Mp_bTmf53Co|Amarey Thakur|Amarey Thakur||10|91|K||c|
+zF8DpJsEg3Q|Sedin Dujone|Sedin Dujone||0|330|D||c|`;
