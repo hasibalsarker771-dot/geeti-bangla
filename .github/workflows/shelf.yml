@@ -14,4 +14,4 @@ jobs:
       - run: python tools/shelf.py | tail -400
       - run: |
           git config user.name github-actions && git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add site/books tools/shelf-new.json tools/shelf-texts.json && (git diff --cached --quiet || (git commit -qm "More books on the shelf" && git pull -q --rebase && git push -q))
+          git add site/shelf site/books.js site/texts.js tools/shelf-new.json tools/shelf-texts.json && (git diff --cached --quiet || (git commit -qm "More books on the shelf" && git pull -q --rebase && git push -q))

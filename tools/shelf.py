@@ -64,12 +64,22 @@ for author,kind in AUTHORS:
         chars=sum(len(''.join(p[1])) for p in parts)
         if not parts or chars<4000:continue
         nid+=1;bid=f'b{nid:02d}'
-        os.makedirs('site/books',exist_ok=True)
-        open(f'site/books/{bid}.js','w',encoding='utf8').write(f'(window.BOOKS=window.BOOKS||{{}}).{bid}='+json.dumps(parts,ensure_ascii=False,separators=(',',':'))+';\n')
+        os.makedirs('site/shelf',exist_ok=True)
+        open(f'site/shelf/{bid}.js','w',encoding='utf8').write(f'(window.BOOKS=window.BOOKS||{{}}).{bid}='+json.dumps(parts,ensure_ascii=False,separators=(',',':'))+';\n')
         new.append([bid,w,author,kind,len(parts),chars])
         texts[bid]='|'.join(f'{i}~{p[0]}' for i,p in enumerate(parts))
         print('  +',bid,w,len(parts),'parts',chars,'chars',flush=True)
         have.add(w)
 json.dump(new,open('tools/shelf-new.json','w'),ensure_ascii=False)
 json.dump(texts,open('tools/shelf-texts.json','w'),ensure_ascii=False)
+if new:
+    b=open('site/books.js',encoding='utf8').read()
+    BL=json.loads(b[b.index('=')+1:b.rstrip().rstrip(';').rfind(']')+1])
+    ids={x[0] for x in BL};BL+=[x for x in new if x[0] not in ids]
+    open('site/books.js','w',encoding='utf8').write('window.BOOKLIST='+json.dumps(BL,ensure_ascii=False,separators=(',',':'))+';\n')
+    t=open('site/texts.js',encoding='utf8').read()
+    TX=json.loads(t[t.index('=')+1:t.rstrip().rstrip(';').rfind('}')+1])
+    TX.update({k:v for k,v in texts.items() if k not in TX})
+    open('site/texts.js','w',encoding='utf8').write('// Every poem, story and rhyme in the books here, by name.\nwindow.TEXTS='+json.dumps(TX,ensure_ascii=False,separators=(',',':'))+';\n')
+    print('shelf now',len(BL),'books')
 print('new books',len(new))
