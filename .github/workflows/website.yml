@@ -9,6 +9,8 @@ jobs:
     env: {REPO: '${{ github.repository }}'}
     steps:
       - uses: actions/checkout@v4
+      - name: No two scripts may claim the same name
+        run: node tools/clash.mjs
       - name: Fill in addresses
         env: {API: '${{ vars.GEETI_API }}', CONTACT: '${{ vars.GEETI_CONTACT }}'}
         run: node tools/config.mjs

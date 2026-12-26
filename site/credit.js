@@ -1,0 +1,43 @@
+// ---------- the gift register: who has given something to গীতি, and what came of it ----------
+const GREPO='hasibalsarker771-dot/geeti-bangla';
+const GH=(p,q={})=>fetch(`https://api.github.com/repos/${GREPO}/${p}?`+new URLSearchParams(q),
+  {headers:{accept:'application/vnd.github+json'},signal:AbortSignal.timeout(12000)}).then(r=>r.ok?r.json():Promise.reject(r.status));
+const GKIND={voice:['কণ্ঠ','A voice'],word:['শব্দ','A word'],dialect:['আঞ্চলিক কথা','Regional speech'],
+  fix:['ভুল ধরা','A correction'],story:['গল্প বা গান','A story or song'],song:['গান','A song']};
+const initials=s=>(s||'?').trim().replace(/^@/,'').slice(0,2);
+const stamp=(ok)=>h('span',{class:'stamp '+(ok?'took':'read')},ok?T('নেওয়া হয়েছে','Taken in'):T('দেখা হচ্ছে','Being read'));
+const mark=(login)=>{const c=h('span',{class:'mark'},initials(login));c.style.setProperty('--h',String([...String(login)].reduce((a,x)=>a+x.charCodeAt(0),0)%360));return c};
+function giftRow(it){
+  const kinds=(it.labels||[]).map(l=>l.name).filter(n=>GKIND[n]);
+  const took=(it.labels||[]).some(l=>l.name==='accepted')||it.state==='closed';
+  const when=new Date(it.created_at).toLocaleDateString(T('bn-BD','en-GB'),{day:'numeric',month:'short',year:'numeric'});
+  return h('a',{class:'gift',href:it.html_url,target:'_blank',rel:'noopener'},
+    mark(it.user?.login),
+    h('span',{class:'gt'},h('b',{},it.title.replace(/^\[গীতি\]\s*/,'')),
+      h('small',{},'@'+(it.user?.login||'')+(kinds.length?' · '+T(GKIND[kinds[0]][0],GKIND[kinds[0]][1]):''))),
+    h('span',{class:'gw'},when),stamp(took));
+}
+function creditPage(){
+  title(T('যাঁরা দিয়েছেন','The people who gave'),T('গীতি কারও একার নয়। যে যা দিয়েছেন — একটি কণ্ঠ, একটি শব্দ, একটি ভুল ধরা — সবই এখানে খোলা খাতায় লেখা থাকে।','গীতি belongs to no one person. Every gift — a voice, a word, a correction — is written in this open ledger.'));
+  const C=window.CREDIT||{people:[],total:0,accepted:0};
+  main.append(h('div',{class:'tally'},
+    ...[[C.people.length,T('জন','people')],[C.total,T('দান','gifts')],[C.accepted,T('সাইটে নেওয়া হয়েছে','taken into the site')]]
+      .map(([n,l])=>h('div',{},h('b',{},bn(String(n))),h('span',{},l)))));
+  if(C.people.length){
+    main.append(h('h2',{},T('নামের তালিকা','The roll')));
+    main.append(h('p',{class:'roll'},...C.people.flatMap((p,i)=>[
+      h('a',{href:'https://github.com/'+p[0],target:'_blank',rel:'noopener'},p[1]||('@'+p[0])),
+      p[2]>1?h('sup',{},bn(String(p[2]))):'',i<C.people.length-1?', ':'।'])));
+  }
+  main.append(h('h2',{},T('সবশেষ যা এসেছে','What has come in')));
+  const list=h('div',{class:'gifts'},h('p',{},T('খাতা খুলছে…','Opening the ledger…')));main.append(list);
+  GH('issues',{labels:'contribution',state:'all',per_page:'30',sort:'created',direction:'desc'})
+    .then(a=>{const l=a.filter(x=>!x.pull_request);
+      list.replaceChildren(...(l.length?l.map(giftRow):[h('p',{},T('এখনো কিছু আসেনি। প্রথমটা আপনারই হোক।','Nothing yet. Let the first one be yours.'))]))})
+    .catch(()=>{const r=(window.CREDIT||{}).rows||[];list.replaceChildren(...(r.length?r.map(giftRow):[h('p',{},T('খাতাটা এখন আনা গেল না। একটু পরে দেখুন।','Could not fetch the ledger just now. Try again shortly.'))]))});
+  main.append(h('div',{class:'wgo'},
+    h('a',{href:'#me-share'},T('আপনিও কিছু দিন','Give something too')),
+    h('a',{href:`https://github.com/${GREPO}/issues?q=label%3Acontribution`,target:'_blank',rel:'noopener'},T('পুরো খাতা GitHub-এ','The whole ledger on GitHub'))));
+  main.append(h('p',{class:'fine'},T('দান জমা পড়ে একটি খোলা ইস্যুতে, আপনার নিজের GitHub অ্যাকাউন্ট থেকে — তাই কে কী দিয়েছেন সবাই দেখতে পান, আর কৃতিত্বও থাকে আপনারই নামে।','A gift lands as an open issue from your own GitHub account, so everyone can see who gave what, and the credit stays yours.')));
+}
+TABS.library[1].push(sub('gave',T('যাঁরা দিয়েছেন','Who gave'),creditPage));
