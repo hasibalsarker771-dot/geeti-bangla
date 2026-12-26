@@ -191,6 +191,8 @@ Tube wells brought cholera down, and then arsenic was found in their water. Now 
 ];
 // a period picture with its caption and credit; HPIC is in history-pics.js
 const chPics=id=>(typeof HPIC!=='undefined'&&HPIC[id])||[];
+// the famine photograph shows the dead, so it is seen only inside the chapter
+const chThumb=id=>id!=='famine'&&chPics(id)[0];
 const licName=l=>{const cc=/^CC BY(-SA)? ([\d.]+)$/.exec(l);
   if(cc)return h('a',{href:`https://creativecommons.org/licenses/by${cc[1]?'-sa':''}/${cc[2]}/`,target:'_blank',rel:'noopener'},T(`সিসি বাই${cc[1]?'-এসএ':''} ${cc[2].replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d])}`,l));
   if(l==='GODL-India')return T('ভারত সরকারের উন্মুক্ত তথ্য লাইসেন্স','Government Open Data License, India');
@@ -202,7 +204,7 @@ function chaptersPage(){
   let last=-1;
   CHAPTERS.forEach((c,i)=>{const part=chPart(c[0]);
     if(part!==last){last=part;const P=CH_PARTS[part];main.append(h('h2',{},T(P[0],P[1])),h('p',{class:'chintro'},T(P[2],P[3])),h('div',{class:'chaps'}))}
-    const pic=chPics(c[0])[0];
+    const pic=chThumb(c[0]);
     main.lastElementChild.append(h('a',{class:'chap',href:'#history-chapters',onclick:e=>{e.preventDefault();chapterPage(i)}},
       pic?h('img',{src:'img/history/'+pic[0]+'-s.webp',alt:'',loading:'lazy',width:96,height:72}):h('span',{class:'cn'},num(i+1)),h('span',{},h('b',{},T(c[4],c[5])),h('small',{},T(c[2],c[3])))))});
   main.append(h('p',{class:'fine'},T('যেখানে সংখ্যা বা ব্যাখ্যা নিয়ে ইতিহাসবিদদের মত আলাদা, সেখানে সেটা বলে দেওয়া আছে। ভুল চোখে পড়লে জানাবেন।','Where historians differ on numbers or meaning, the text says so. If you find a mistake, please tell us.')));

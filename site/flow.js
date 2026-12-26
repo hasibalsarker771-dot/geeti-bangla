@@ -302,7 +302,7 @@ function flowPage(){
       const rails=LANES.map((L,l)=>{const[a,z]=S[l],on=only<0?(i>=a&&i<=z):l===only;return on?h('i',{class:'rail'+(i===a?' first':'')+(i===z?' last':''),style:`--l:${only<0?l:0};--c:${L[2]}`}):''});
       const w=noteRows(NOTES[id]?.w);
       return[h('li',{class:'fstep',id:'step-'+id,style:`--c:${LANES[lane][2]}`},h('div',{class:'rails','aria-hidden':'true'},...rails,h('i',{class:'dot',style:`--l:${only<0?lane:0}`})),
-        h('div',{class:'fbody'},h('p',{class:'fwhy'},T(bnw,enw)),chPics(id)[0]?h('img',{class:'fpic',src:'img/history/'+chPics(id)[0][0]+'-s.webp',alt:'',loading:'lazy'}):'',h('small',{},T(c[2],c[3])),
+        h('div',{class:'fbody'},h('p',{class:'fwhy'},T(bnw,enw)),chThumb(id)?h('img',{class:'fpic',src:'img/history/'+chThumb(id)[0]+'-s.webp',alt:'',loading:'lazy'}):'',h('small',{},T(c[2],c[3])),
           h('h2',{},h('a',{href:'#history-chapters',onclick:e=>{e.preventDefault();goChapter(id)}},T(c[4],c[5]))),
           w.length?h('ul',{class:'hwho'},...w.map(personLine)):''))]}));
   };

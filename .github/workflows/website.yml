@@ -10,7 +10,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: No two scripts may claim the same name
-        run: node tools/clash.mjs
+        run: node tools/clash.mjs && node tools/quotes.mjs
       - name: Pages a search engine can read
         run: node tools/pages.mjs
       - name: Fill in addresses

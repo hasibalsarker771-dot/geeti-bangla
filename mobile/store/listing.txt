@@ -2,7 +2,7 @@ APP NAME (30 characters at most)
 গীতি: Learn Bangla
 
 SHORT DESCRIPTION (80 at most)
-Learn Bangla free: letters, sound, dialects, 131 classic books and 29 games.
+Learn Bangla free: letters, sound, dialects, 200 classic books and 29 games.
 
 FULL DESCRIPTION
 গীতি takes you from the first Bangla letter to Bangla literature.
@@ -11,7 +11,7 @@ Learn: a 13-unit course through vowels, consonants, joined letters, sounds, word
 Practise: 29 short games for listening, reading, spelling and sentence building.
 Dialects: compare Standard Bangla with 18 regional forms, from Sylhet and Chittagong to Rajshahi and Medinipur.
 For native speakers: proverbs, idioms, synonyms, spelling, and সাধু and চলিত prose.
-Library: 131 complete classics, among them গীতাঞ্জলি, দেবদাস and আনন্দমঠ.
+Library: 200 classics, among them গীতাঞ্জলি, দেবদাস and আনন্দমঠ.
 Listen: Tagore in his own voice, and 38 of his stories read aloud.
 Music and history: a harmonium, taal practice, and the people, places and story of Bengal.
 A directory of 81 dictionaries, libraries, courses and archives.
@@ -19,6 +19,9 @@ A directory of 81 dictionaries, libraries, courses and archives.
 Use it without an account. Log in to keep your progress on every device and to share your voice, words and recordings.
 
 Audio is computer-generated. Dialect spellings are approximate.
+
+COPYRIGHT: © 2026 Al Hasib Rizon
+LICENCE: https://geeti-bangla.github.io/licence.html
 
 CATEGORY: Education      PRICE: Free      ADS: None
 PRIVACY POLICY: https://YOUR-ADDRESS/privacy.html

@@ -15,7 +15,7 @@ function timeline(){title(T('কালপঞ্জি','Timeline'),T('প্র�
   const draw=()=>out.replaceChildren(...TIMELINE.filter(r=>r.join(' ').toLowerCase().includes(q.value.toLowerCase())).map(([y,t])=>h('li',{},h('b',{},y),h('span',{},t))));q.oninput=draw;main.append(q,out);draw()}
 // which chapter's real picture stands for each age
 const ERA_PIC={'প্রাচীন বাংলা':'pala','সুলতানি ও মুঘল আমল':'sultans','ঔপনিবেশিক যুগ':'bubble','ভাষা আন্দোলন':'pakistan','মুক্তিযুদ্ধ':'genocide','স্বাধীন বাংলাদেশ':'since'};
-function eras(){title(T('যুগে যুগে','Era by era'),T('প্রতিটি যুগের সংক্ষিপ্ত কথা, সঙ্গে সেকালের একটি ছবি।','A short account of each age, with a picture of the time.'));
+function eras(){title(T('যুগে যুগে','Era by era'),T('প্রতিটি যুগের সংক্ষিপ্ত কথা, সঙ্গে একটি আসল ছবি।','A short account of each age, with a real picture.'));
   for(const[k,ken,txt,en]of ERAS){
     const real=chPics(ERA_PIC[k])[0],pic=real?chFig(real):window.eraArt?window.eraArt(k):null;
     const d=h('details',{class:'card gap era'},h('summary',{},T(k,ken)));
