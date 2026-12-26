@@ -6,6 +6,7 @@ const S='site/',R=process.env.REPO||'geeti-bangla/geeti-bangla.github.io',[RO,RN
 const w={};global.window=w;
 const load=f=>{try{eval(fs.readFileSync(S+f,'utf8'))}catch(e){}};
 ['config.js','data.js','books.js','writers-data.js'].forEach(load);
+const num=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]),bare=n=>n.replace(/ \([^)]*\)$/,'');
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const page=(file,title,desc,hash,body)=>{
   const html=`<!DOCTYPE html>
@@ -22,13 +23,13 @@ const page=(file,title,desc,hash,body)=>{
 </head>
 <body class="plain">
 <header><div class="bar"><a class="mark" href="./">গীতি</a></div></header>
-<main id="world"><div class="wrap">
+<main><div class="wrap">
 <h1>${esc(title)}</h1>
 <p class="lede">${esc(desc)}</p>
 ${body}
 <p class="wgo"><a href="./#${hash}">গীতিতে খুলুন — শুনে শুনে শিখুন</a></p>
 </div></main>
-<footer><p class="fine">গীতি — বিনামূল্যে বাংলা শেখা। <a href="./">পুরো সাইট</a> · <a href="privacy.html">গোপনীয়তা</a></p></footer>
+<footer><p class="fine">গীতি — বিনামূল্যে বাংলা শেখা। <a href="./">পুরো সাইট</a> · <a href="privacy.html">গোপনীয়তা</a> · <a href="licence.html">স্বত্ব ও লাইসেন্স</a></p><p class="fine">© ২০২৬ আল হাসিব রিজন। সর্বস্বত্ব সংরক্ষিত।</p></footer>
 </body></html>`;
   fs.writeFileSync(S+file,html);return file};
 const out=[];
@@ -49,8 +50,13 @@ if(D.dialect&&D.dialectNames){
 // 3. the books
 if(w.BOOKLIST){
   const B=w.BOOKLIST;
-  out.push(page('books.html','বাংলা ক্লাসিক বই, পুরোটা পড়ুন',`${B.length}টি স্বত্বমুক্ত বাংলা বই — শরৎচন্দ্র, বিভূতিভূষণ, মানিক, রবীন্দ্রনাথ, সুকুমার রায় আর অন্যরা।`,'library-books',
-   `<ul class="plainlist">${B.map(b=>`<li><b lang="bn">${esc(b[1])}</b> — ${esc(b[2])}</li>`).join('')}</ul>`))}
+  out.push(page('books.html','বাংলা ক্লাসিক বই, পুরোটা পড়ুন',`${num(B.length)}টি স্বত্বমুক্ত বাংলা বই — শরৎচন্দ্র, বিভূতিভূষণ, মানিক, রবীন্দ্রনাথ, সুকুমার রায় আর অন্যরা।`,'library-books',
+   `<ul class="plainlist">${B.map(b=>`<li><b lang="bn">${esc(bare(b[1]))}</b> — ${esc(b[2])}</li>`).join('')}</ul>`))}
+// 3b. the story of the Bangla book, straight from the page inside the app
+{const g=fs.readFileSync(S+'granth.js','utf8'),cut=(a,z)=>g.slice(g.indexOf(a),g.indexOf(z,g.indexOf(a)));
+ const [SRC,ERA]=new Function(cut('const W_BP','// [year in Bangla')+cut('const GBOOK','const srcLinks')+'return [GSRC,GBOOK]')();
+ out.push(page('book-history.html','বাংলা বইয়ের ইতিহাস','শিলালিপি থেকে ফোনের পর্দা: বাংলা লিপি, পুঁথি, ছাপাখানা, সংবাদপত্র ও গ্রন্থাগারের ইতিহাস, সূত্রসহ।','library-story',
+  ERA.map(([n,l])=>`<h2>${esc(n[0])}</h2>`+l.map(x=>`<h3>${esc(x[0])}: ${esc(x[2])}</h3><p>${esc(x[4])}</p><p class="fine">সূত্র: ${x[6].split(' ').map(k=>/^k\d+$/.test(SRC[k][2])?esc(SRC[k][0]):`<a href="${esc(SRC[k][2])}">${esc(SRC[k][0])}</a>`).join(' · ')}</p>`).join('')).join('')))}
 // 4. the writers
 if(w.WRITERS){
   const W=w.WRITERS;
@@ -78,7 +84,7 @@ out.push(page('kids.html','ছোটদের জন্য','ছোটদের 
 <p>দেশের বাইরে থাকা পরিবারের শিশুরা যাতে বাংলা অক্ষর আর শব্দের সঙ্গে পরিচিত হতে পারে, সেটাই এই ঘরের মূল উদ্দেশ্য।</p>`));
 fs.writeFileSync(S+'sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${[''].concat(out,['privacy.html']).map(u=>`  <url><loc>${BASE}${u}</loc></url>`).join('\n')}
+${[''].concat(out,['privacy.html','licence.html']).map(u=>`  <url><loc>${BASE}${u}</loc></url>`).join('\n')}
 </urlset>
 `);
 fs.writeFileSync(S+'robots.txt',`User-agent: *\nAllow: /\nSitemap: ${BASE}sitemap.xml\n`);

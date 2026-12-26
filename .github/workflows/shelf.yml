@@ -1,6 +1,9 @@
 # Fetches more out-of-copyright books from Bengali Wikisource into the library.
 name: More books
-on: {workflow_dispatch: {}}
+on:
+  workflow_dispatch:
+    inputs:
+      job: {description: 'shelf: more books by the listed authors. fill: missing chapters and the history books', type: choice, options: [shelf, fill], default: shelf}
 permissions: {contents: write}
 concurrency: {group: shelf, cancel-in-progress: true}
 jobs:
@@ -11,7 +14,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
-      - run: python tools/shelf.py | tail -400
+      - run: python tools/${{ inputs.job == 'fill' && 'shelf-fill' || 'shelf' }}.py | tail -400
       - run: |
           git config user.name github-actions && git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add site/shelf site/books.js site/texts.js tools/shelf-new.json tools/shelf-texts.json && (git diff --cached --quiet || (git commit -qm "More books on the shelf" && git pull -q --rebase && git push -q))
+          git add site/shelf site/books.js site/texts.js site/book-meta.js tools/shelf-new.json tools/shelf-texts.json && (git diff --cached --quiet || (git commit -qm "More books on the shelf" && git pull -q --rebase && git push -q))

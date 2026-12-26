@@ -6,7 +6,7 @@ const GKIND={voice:['কণ্ঠ','A voice'],word:['শব্দ','A word'],dia
   fix:['ভুল ধরা','A correction'],story:['গল্প বা গান','A story or song'],song:['গান','A song']};
 const initials=s=>(s||'?').trim().replace(/^@/,'').slice(0,2);
 const stamp=(ok)=>h('span',{class:'stamp '+(ok?'took':'read')},ok?T('নেওয়া হয়েছে','Taken in'):T('দেখা হচ্ছে','Being read'));
-const mark=(login)=>{const c=h('span',{class:'mark'},initials(login));c.style.setProperty('--h',String([...String(login)].reduce((a,x)=>a+x.charCodeAt(0),0)%360));return c};
+const mark=(login)=>{const c=h('span',{class:'initial'},initials(login));c.style.setProperty('--h',String([...String(login)].reduce((a,x)=>a+x.charCodeAt(0),0)%360));return c};
 // what someone attached to their gift, so it can be heard or seen here and not only on GitHub
 const SND=/https:\/\/[^\s)"']+\.(?:mp3|m4a|ogg|wav|webm|opus)/ig,IMG=/https:\/\/[^\s)"']+\.(?:png|jpe?g|webp|gif)/ig,ATT=/https:\/\/github\.com\/user-attachments\/assets\/[\w-]+/ig;
 function attached(body){

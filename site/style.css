@@ -314,7 +314,7 @@ body.kid .fine{font-size:.95rem}
 .gift .gt{display:flex;flex-direction:column;min-width:0}
 .gift .gt b{font-weight:600}
 .gift .gt small,.gift .gw{color:var(--soft);font-size:.85rem}
-.mark{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:.72rem;font-weight:700;
+.initial{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:.72rem;font-weight:700;
   background:hsl(var(--h) 46% 90%);color:hsl(var(--h) 60% 26%);border:1.5px solid hsl(var(--h) 46% 72%)}
 .stamp{font-size:.72rem;padding:3px 9px;border-radius:40px;white-space:nowrap;border:1.5px solid}
 .stamp.took{color:var(--green);border-color:var(--green)}
@@ -452,6 +452,23 @@ details.era summary{font-weight:600}
 .way[aria-pressed="true"]{border-color:var(--red,#d3152f);box-shadow:inset 0 0 0 1px var(--red,#d3152f)}
 .way[aria-pressed="true"] b{color:var(--red,#d3152f)}
 .laynote{margin:.1rem 0 .7rem;opacity:.8}
+
+/* the library guide, the story of the book, old voices */
+.gpath{display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:0 28px;margin:10px 0 34px}
+.gbook{display:block;align-self:start;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:14px 4px;color:var(--ink);font:inherit;cursor:pointer}
+.gbook:hover,.gbook:focus-visible{background:var(--mist)}
+.gbook b{display:block;font:400 1.25rem/1.45 var(--serif);color:var(--green)}
+.gbook small{display:block;color:var(--soft)}
+.gbook span{display:block;margin-top:4px;line-height:1.65}
+.time li div p{margin:4px 0 0;line-height:1.8;max-width:62ch}
+.gsrc{margin-top:6px!important}
+button.more{background:none;border:0;padding:0;font:inherit;color:var(--green);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.oldwords article{border-top:1px solid var(--line);padding:26px 0 30px;max-width:44rem}
+.oldwords h2{margin:4px 0 6px}
+.oldwords blockquote{margin:16px 0 10px;padding:4px 0 4px 20px;border-left:3px solid var(--sun);font:400 1.22rem/1.95 var(--serif)}
+.oldwords blockquote p{margin:0}
+.oldwords .by{color:var(--soft);margin:0 0 6px}
+.cover .a i{display:block;font-style:normal;margin-top:6px;border-top:1px solid rgba(255,255,255,.45);padding-top:5px;font-size:.92em}
 .wwork .wn{display:block;color:var(--soft);font-size:.9rem}
 .chaps{display:grid;max-width:40rem;border-top:1px solid var(--line)}
 .chap{display:grid;grid-template-columns:2.6rem 1fr;gap:12px;align-items:baseline;padding:14px 4px;border-bottom:1px dotted var(--line);color:inherit;text-decoration:none}
