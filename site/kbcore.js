@@ -70,5 +70,15 @@ function lev(a,b,lim){if(Math.abs(a.length-b.length)>lim)return 9;let p=[...Arra
 const SUF=/(গুলোর|গুলোকে|গুলো|গুলি|দেরকে|দের|েরা|রা|টির|টিকে|টি|টার|টাকে|টা|কে|ের|য়ের|র|তে|য়|ে|ও|ই)$/;
 function check(text){const bad=[];for(const w of new Set(text.normalize('NFC').match(/[\u0981-\u09e3]+/g)||[])){if(w.length<3||known(w)||known(w.replace(SUF,'')))continue;const k=skel(roman(w)),c=[];for(const i of KEY.get(k)||[])c.push([lev(w,WORDS[i],3),i]);if(c.length<4)for(let i=0;i<20000&&c.length<60;i++){const d=lev(w,WORDS[i],1);if(d<=1)c.push([d,i])}
     bad.push([w,[...new Set(c.filter(x=>x[0]<=3).sort((a,b)=>a[0]-b[0]||a[1]-b[1]).map(x=>WORDS[x[1]]))].slice(0,4)])}return bad}
-window.GKB={exact,suggest,next,learn,load,check,roman,ready:()=>!!WORDS,forget(){for(const k in user)delete user[k];try{localStorage.removeItem('geeti-kb')}catch{}}};
+// words that start with what has already been written in Bangla
+function bnSuggest(prefix,prev,max=6){if(!WORDS||!prefix)return next(prev,max);
+  const p=NFC(prefix),nx=prev&&RK.has(prev)?NEXT.get(RK.get(prev))||[]:[],out=[];
+  const lim=Math.min(WORDS.length,30000);
+  for(let i=0;i<lim;i++){const w=WORDS[i];if(w.length>p.length&&w.startsWith(p)){
+    const b=nx.indexOf(i),s=-Math.log(i+12)+(b>=0?3.2-.3*b:0)+Math.min(2.4,.9*Math.log1p(user[w]||0))-.08*(w.length-p.length);
+    out.push([w,s])}}
+  for(const w in user)if(w.length>p.length&&w.startsWith(p)&&!RK.has(w))out.push([w,.6+Math.min(2.4,.9*Math.log1p(user[w]))]);
+  out.sort((a,b)=>b[1]-a[1]);
+  return [...new Set(out.slice(0,max).map(x=>x[0]))]}
+window.GKB={exact,suggest,next,learn,load,check,roman,bnSuggest,ready:()=>!!WORDS,forget(){for(const k in user)delete user[k];try{localStorage.removeItem('geeti-kb')}catch{}}};
 })();
