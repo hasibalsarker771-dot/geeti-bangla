@@ -25,7 +25,7 @@
 3. **Log-in:** host the server (`server/DEPLOY.md`, or `render.yaml` on Render), then set the repository variables `GEETI_API` (its https address) and `GEETI_CONTACT`, and list the website's address in the server's `APP_ORIGINS`.
 
 ## Credits and rights
-**© 2026 Al Hasib Rizon. All rights reserved.** Free to use for learning, teaching and reading. Our code, design, writing, keyboard layouts and name may not be copied or sold without permission: see [LICENSE](LICENSE). Work by other people keeps its own licence: see [THIRD-PARTY.md](THIRD-PARTY.md).
+**© 2026 Al Hasib Rizon. All rights reserved.** Free to use for learning, teaching and reading. Our code, design, writing, keyboard layouts and name may not be copied or sold without permission: see [LICENSE](LICENSE). Words, dialects and voices that people contribute are open to everyone under CC BY 4.0. Work by other people keeps its own licence: see [THIRD-PARTY.md](THIRD-PARTY.md).
 
 - Books: [bongboi](https://github.com/eedeidk/bongboi), CC BY-NC 4.0, and [Bengali Wikisource](https://bn.wikisource.org/), CC BY-SA 4.0. **Do not sell this app or add advertising while they are included.**
 - Recordings stream from Wikimedia Commons: Tagore's voice and the anthem, public domain; stories read by Tisha Mukherjee and recorded by Paramanu Sarkar, CC BY-SA 4.0; instrumentals by Paramanu Sarkar, CC BY 4.0; Sukumar Ray read by Bodhisattwa, CC BY-SA 4.0; poems from LibriVox and Titodutta.

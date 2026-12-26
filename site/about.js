@@ -27,9 +27,9 @@ const ABOUT=[
    'A handful of people cannot keep a language alive. A language lives when its own people step forward. If you come, গীতি will succeed. If you do not, it will be one more website that nobody remembers.']],
  ['আপনার ভাষাটুকু দিন','Give us your Bangla',
   ['আপনার এলাকায় কথাটা কীভাবে বলে, একবার বলে রাখুন। নানির মুখের একটা প্রবাদ লিখে দিন। আমাদের একটা ভুল ধরিয়ে দিন। পাশে বসে মায়ের গলায় একটা গল্প রেকর্ড করুন, তাঁর অনুমতি নিয়ে।',
-   'পণ্ডিত হতে হবে না। আপনি বাংলায় কথা বলেন, এটুকুই যথেষ্ট। যা দেবেন তার স্বত্ব আপনারই থাকবে, আর নাম দিলে নামটাও থাকবে।'],
+   'পণ্ডিত হতে হবে না। আপনি বাংলায় কথা বলেন, এটুকুই যথেষ্ট। যা দেবেন তার স্বত্ব আপনারই থাকবে, আর নাম দিলে নামটাও থাকবে। আপনাদের দেওয়া শব্দ, আঞ্চলিক কথা আর কণ্ঠ কেউ আটকে রাখতে পারবে না, গীতিও না। ওগুলো সবার জন্য খোলা থাকবে।'],
   ['Tell us how it is said where you come from. Write down a proverb your grandmother used. Show us a mistake we have made. Sit beside your mother and, with her permission, record her telling a story.',
-   'You do not have to be a scholar. You speak Bangla, and that is enough. What you give stays yours, and if you leave your name, it stays with your gift.']]];
+   'You do not have to be a scholar. You speak Bangla, and that is enough. What you give stays yours, and if you leave your name, it stays with your gift. The words, regional speech and voices people give will not be locked away by anyone, গীতি included. They stay open to all.']]];
 const ABOUT_END=['আপনি যতদিন বলবেন, বাংলা ততদিন থাকবে।','As long as you speak it, Bangla will be here.'];
 // end of the words
 function aboutPage(){const i=ui==='bn'?0:1;title(ABOUT_HEAD[i],ABOUT_HEAD[2+i]);
