@@ -26,12 +26,13 @@ if DEV=='cpu':torch.set_num_threads(os.cpu_count())
 DT=torch.float32 if DEV=='cpu' else (torch.float16 if DEV=='cuda' else torch.float32)
 m=OmniVoice.from_pretrained('k2-fsa/OmniVoice',device_map=DEV,dtype=DT)
 print('device',DEV,'steps',STEPS,flush=True)
-# one sentence of the sample is enough to hold the voice, and a short sample is quicker to read from
+# the first sentence of the sample is enough to hold the voice, and a short sample is quicker to read from.
+# Cut in the pause after its last word: if the words and the sound do not match, the leftover slips into every clip.
 REFL='ষোলোই ডিসেম্বরে সারা দেশ বিজয়োল্লাসে মেতেছিল, অথচ তখনও রাজশাহী শহর হানাদারদের দখলে।'
 def ref(v):
     f=f'tools/speech/ref/{v}.wav'
     if v!='l':return f,REF
-    a,sr=sf.read(f);sf.write('ref-l.wav',a[:int(5.5*sr)],sr);return 'ref-l.wav',REFL
+    a,sr=sf.read(f);sf.write('ref-l.wav',a[:int(6.35*sr)],sr);return 'ref-l.wav',REFL
 P={v:m.create_voice_clone_prompt(ref_audio=ref(v)[0],ref_text=ref(v)[1]) for v in VS}
 def shape(w):
     """how long the voice itself lasts, and how high it sits"""
@@ -56,7 +57,8 @@ for n,(v,i) in enumerate(jobs):
     t=L[i];say=pace.spoken(t);want=pace.seconds(t);text=say if re.search('[।?!]$',say) else say+'।';best=None
     for a in range(TAKES):
         if time.time()>end and best is not None:break
-        torch.manual_seed(1000*a+i);w=np.asarray(m.generate(text=text,language='bn',voice_clone_prompt=P[v],num_step=STEPS,duration=want+.1)[0]).squeeze()
+        # before a whole sentence the voice takes a breath of about .58 s; leave room for it, it is trimmed later
+        torch.manual_seed(1000*a+i);w=np.asarray(m.generate(text=text,language='bn',voice_clone_prompt=P[v],num_step=STEPS,duration=want+.1+(.58 if ' ' in t else 0))[0]).squeeze()
         c,h=cer(say,w);d,f=shape(w);far=abs(math.log(d/want)),abs(math.log(f/pace.PITCH)) if f else .3
         # one letter gives the recogniser too little to go on, so its verdict counts for less
         mark=c*(.2 if len(nz(say))<3 else 1)+.4*far[0]+.6*far[1]
