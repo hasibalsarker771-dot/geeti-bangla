@@ -19,7 +19,7 @@ const page=(file,title,desc,hash,body)=>{
 <link rel="canonical" href="${BASE}${file}">
 <meta property="og:title" content="${esc(title)} — গীতি"><meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${BASE}${file}"><meta property="og:image" content="${BASE}icon-512.png">
-<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon-192.png"><link rel="stylesheet" href="style.css">
 </head>
 <body class="plain">
 <header><div class="bar"><a class="mark" href="./">গীতি</a></div></header>

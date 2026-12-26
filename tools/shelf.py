@@ -1,19 +1,25 @@
 # Brings more out-of-copyright Bangla books into the library, straight from Bengali Wikisource.
 # Only authors whose work is in the public domain are listed here.
-import json,os,re,sys,time,urllib.parse,urllib.request,unicodedata
+import json,os,re,sys,time,urllib.error,urllib.parse,urllib.request,unicodedata
 API='https://bn.wikisource.org/w/api.php'
 UA='geeti-bangla/1.0 (library build; contact via github.com/geeti-bangla/geeti-bangla.github.io)'
 AUTHORS=json.load(open('tools/shelf-authors.json'))
 import importlib.util
 _s=importlib.util.spec_from_file_location('shelf_order','tools/shelf-order.py');SO=importlib.util.module_from_spec(_s);_s.loader.exec_module(SO)
+PAUSE=2;last=[0]
 def api(**p):
     p.update(format='json',formatversion='2')
-    for a in range(4):
+    for a in range(7):
+        # Wikisource asks scripts to go slowly, one request at a time, and to wait as long as it says when it says stop
+        time.sleep(max(0,last[0]+PAUSE-time.time()));last[0]=time.time()
         try:
             q=urllib.request.Request(API+'?'+urllib.parse.urlencode(p),headers={'User-Agent':UA})
             return json.load(urllib.request.urlopen(q,timeout=45))
+        except urllib.error.HTTPError as e:
+            if e.code!=429 and e.code<500 or a==6:print('api fail',p.get('page') or p.get('titles'),e,flush=True);return {}
+            w=e.headers.get('Retry-After') or '';time.sleep(min(600,max(int(w) if w.isdigit() else 0,30*(a+1))))
         except Exception as e:
-            if a==3:print('api fail',p.get('page') or p.get('titles'),e,flush=True);return {}
+            if a==6:print('api fail',p.get('page') or p.get('titles'),e,flush=True);return {}
             time.sleep(3+3*a)
 def links(author):
     out=[];c=None

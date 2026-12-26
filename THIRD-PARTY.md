@@ -16,6 +16,7 @@ These parts are not covered by the [LICENSE](LICENSE) of গীতি. Each stay
 | Poems read aloud | streamed | LibriVox and Titodutta, Wikimedia Commons | as marked on each file |
 | Tagore's voice and the national anthem | streamed | Wikimedia Commons | Public domain |
 | Tiger photographs | `site/img/tiger*.webp` | Tisha Mukherjee, Dr. Raju Kasambe, Soumyajit Nandy, Wikimedia Commons. Changed: backgrounds removed | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| History pictures | `site/img/history/` | Wikimedia Commons. Maker, source and licence of each are listed in `site/history-pics.js` | Public domain, CC0, CC BY or CC BY-SA, as marked for each picture |
 | Small word pictures | `site/art.js` | [Microsoft Fluent Emoji](https://github.com/microsoft/fluentui-emoji) | MIT |
 | Icons | `site/art.js` | [Lucide](https://lucide.dev/) | ISC |
 | Fonts Tiro Bangla and Hind Siliguri | `site/*.woff2` | Tiro Typeworks; Indian Type Foundry | SIL Open Font License 1.1 |
