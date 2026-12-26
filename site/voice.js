@@ -16,12 +16,10 @@ const myVoice=()=>SPEAKERS[store.get('speaker','bd')]?store.get('speaker','bd'):
 // women first, so one voice carries as far as it can.
 const FEM='S';
 function voicesFor(t){const v=myVoice(),h=humans(t),west=h.filter(x=>x[0]==='T'),bd=h.filter(x=>x[0]!=='T'),out=[];
-  const one=nfc(t).replace(/[^\u0980-\u09ff]/g,'').length<2;// a letter on its own is best from a person
-  if(!one&&t in LINES)for(const x of[myLine(),...['l','w','m'].filter(v=>v!==myLine())])out.push(()=>clip(x,t));
+  if(t in LINES)for(const x of[myLine(),...['l','w','m'].filter(y=>y!==myLine())])out.push(()=>clip(x,t));
   if(v==='bd'||v==='wb'){const l=v==='bd'?[...bd,...west]:[...west,...bd];
     const she=l.filter(x=>x[0]===FEM),he=l.filter(x=>x[0]!==FEM);
     [...she,...he].slice(0,2).forEach(x=>out.push(()=>Promise.resolve(humanUrl(t,x))))}
-  if(one&&t in LINES)for(const x of[myLine(),...['l','w','m'].filter(v=>v!==myLine())])out.push(()=>clip(x,t));
   return out}
 let sayId=0;
 function playUrl(u,el,id){return new Promise((ok,no)=>{if(id!==sayId)return ok();player.pause();let late;

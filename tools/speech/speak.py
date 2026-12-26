@@ -46,7 +46,7 @@ for n,(v,i) in enumerate(jobs):
         torch.manual_seed(1000*a+i);w=np.asarray(m.generate(text=say,language='bn',voice_clone_prompt=P[v],num_step=STEPS,speed=SPEED)[0]).squeeze()
         c,h=cer(NAME.get(t,t),w)
         if best is None or c<best[0]:best=(c,h,w)
-        if c<=.02 or (len(nz(t))<4 and a):break
+        if c<=.02 or (len(nz(t))<4 and a>=3):break   # a letter is worth a few more tries
     c,h,w=best;f=f'clips/{v}-{i}';sf.write(f+'.wav',w,24000)
     subprocess.run(['ffmpeg','-y','-v','error','-i',f+'.wav','-af','silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.15,areverse,loudnorm=I=-18:TP=-2','-ar','24000','-ac','1','-b:a','48k','-map_metadata','-1',f+'.mp3'],check=True);os.remove(f+'.wav')
     out[f'{v}-{i}']=[round(c,3),a+1,h];print(n,len(jobs),v,i,round(c,2),a+1,t[:40],'|',h[:40],flush=True)
