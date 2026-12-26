@@ -1,5 +1,5 @@
 // ---------- the gift register: who has given something to গীতি, and what came of it ----------
-const GREPO='hasibalsarker771-dot/geeti-bangla';
+const GREPO=window.GEETI_REPO||'geeti-bangla/geeti-bangla.github.io';
 const GH=(p,q={})=>fetch(`https://api.github.com/repos/${GREPO}/${p}?`+new URLSearchParams(q),
   {headers:{accept:'application/vnd.github+json'},signal:AbortSignal.timeout(12000)}).then(r=>r.ok?r.json():Promise.reject(r.status));
 const GKIND={voice:['কণ্ঠ','A voice'],word:['শব্দ','A word'],dialect:['আঞ্চলিক কথা','Regional speech'],

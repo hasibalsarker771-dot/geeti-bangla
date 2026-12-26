@@ -1,7 +1,8 @@
 // Makes a few plain pages that a search engine can actually read, out of the site's own data.
 // The app itself lives behind # addresses, which search engines ignore.
 import fs from 'node:fs';
-const S='site/',BASE='https://hasibalsarker771-dot.github.io/geeti-bangla/';
+const S='site/',R=process.env.REPO||'geeti-bangla/geeti-bangla.github.io',[RO,RN]=R.split('/'),
+  BASE=RN.toLowerCase()===RO.toLowerCase()+'.github.io'?`https://${RN}/`:`https://${RO}.github.io/${RN}/`;
 const w={};global.window=w;
 const load=f=>{try{eval(fs.readFileSync(S+f,'utf8'))}catch(e){}};
 ['config.js','data.js','books.js','writers-data.js'].forEach(load);
@@ -60,4 +61,5 @@ fs.writeFileSync(S+'sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>
 ${[''].concat(out,['privacy.html']).map(u=>`  <url><loc>${BASE}${u}</loc></url>`).join('\n')}
 </urlset>
 `);
-console.log('made',out.join(', '),'and sitemap.xml');
+fs.writeFileSync(S+'robots.txt',`User-agent: *\nAllow: /\nSitemap: ${BASE}sitemap.xml\n`);
+console.log('made',out.join(', '),', sitemap.xml and robots.txt');

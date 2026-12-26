@@ -1,7 +1,7 @@
 # Finds more old Bangla recordings on Wikimedia Commons that are free to play, and adds them to the listening room.
 import json,re,hashlib,urllib.parse,urllib.request,unicodedata,time,os
 API='https://commons.wikimedia.org/w/api.php'
-UA='geeti-bangla/1.0 (library build; github.com/hasibalsarker771-dot/geeti-bangla)'
+UA='geeti-bangla/1.0 (library build; github.com/geeti-bangla/geeti-bangla.github.io)'
 CATS=['Category:Bengali-language songs','Category:Songs of Rabindranath Tagore','Category:Nazrul geeti',
  'Category:Music of Bangladesh','Category:Music of Bengal','Category:Baul songs','Category:Bengali folk music',
  'Category:Gramophone records of India','Category:Audio files of music of India','Category:Bengali-language audio files',

@@ -2,7 +2,7 @@
 # Only authors whose work is in the public domain are listed here.
 import json,os,re,sys,time,urllib.parse,urllib.request,unicodedata
 API='https://bn.wikisource.org/w/api.php'
-UA='geeti-bangla/1.0 (library build; contact via github.com/hasibalsarker771-dot/geeti-bangla)'
+UA='geeti-bangla/1.0 (library build; contact via github.com/geeti-bangla/geeti-bangla.github.io)'
 AUTHORS=json.load(open('tools/shelf-authors.json'))
 def api(**p):
     p.update(format='json',formatversion='2')

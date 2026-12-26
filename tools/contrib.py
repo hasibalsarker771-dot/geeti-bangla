@@ -1,6 +1,6 @@
 # Writes the list of what people have given to গীতি, so the site can show it without asking GitHub every visit.
 import json,os,urllib.request,urllib.parse
-REPO='hasibalsarker771-dot/geeti-bangla'
+REPO=os.environ.get('GITHUB_REPOSITORY') or 'geeti-bangla/geeti-bangla.github.io'
 TOK=os.environ.get('GH_TOKEN') or os.environ.get('GITHUB_TOKEN') or ''
 def api(path,**q):
     u=f'https://api.github.com/repos/{REPO}/{path}'+('?'+urllib.parse.urlencode(q) if q else '')

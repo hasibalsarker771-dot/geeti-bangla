@@ -3,7 +3,7 @@ import urllib.request,urllib.parse,json,io,os,time
 from PIL import Image
 from rembg import remove,new_session
 F=['Bengal tiger (Panthera tigris tigris) female 3 crop.jpg','Bengal tiger in Sanjay Dubri Tiger Reserve December 2024 by Tisha Mukherjee 11.jpg','Bengal tiger in Sanjay Dubri Tiger Reserve December 2024 by Tisha Mukherjee 15.jpg','Bengal tiger in Sanjay Dubri Tiger Reserve December 2024 by Tisha Mukherjee 04.jpg','Royal Bengal Tiger in the mangrove habitat of Sundarban National Park, West Bengal, India.jpg','Bengal Tigress in Sundarban.jpg','Royal Bengal Tiger walking down Mangrove Island in Sundarbans 1.jpg','Sundarbans Tigress West Bengal 14.jpg','080 Bengal tiger in Ranthambore National Park Photo by Giles Laurent.jpg','Tiger of Dhikala.jpg','Royal Bengal Tiger of Sundarban.jpg','Panthera tigris tigris Tidoba 20150306.jpg']
-U={'User-Agent':'GeetiBangla/1.0 (https://github.com/hasibalsarker771-dot/geeti-bangla)'}
+U={'User-Agent':'GeetiBangla/1.0 (https://github.com/geeti-bangla/geeti-bangla.github.io)'}
 get=lambda u:urllib.request.urlopen(urllib.request.Request(u,headers=U),timeout=60).read()
 os.makedirs('t',exist_ok=True);s=new_session('isnet-general-use');sheet=Image.new('RGB',(1600,1500),'#00614a')
 for i,f in enumerate(F):
