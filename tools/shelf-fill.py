@@ -17,8 +17,9 @@ WANT=[('সিরাজদ্দৌলা (অক্ষয়কুমার','�
  ('দেশের কথা','সখারাম গণেশ দেউস্কর'),('সিপাহী যুদ্ধের ইতিহাস','রজনীকান্ত গুপ্ত'),('জীবনের ঝরাপাতা','সরলা দেবী চৌধুরাণী'),('আমার জীবন (রাসসুন্দরী','রাসসুন্দরী দেবী'),('আমার জীবন','রাসসুন্দরী দেবী'),
  ('সেকাল আর একাল','রাজনারায়ণ বসু'),('কলিকাতা সেকালের ও একালের','হরিসাধন মুখোপাধ্যায়'),('পলাশির যুদ্ধ','নবীনচন্দ্র সেন'),('পলাশীর যুদ্ধ','নবীনচন্দ্র সেন'),
  ('বিষাদ-সিন্ধু','মীর মশাররফ হোসেন'),('জমীদার দর্পণ','মীর মশাররফ হোসেন'),('রাজা প্রতাপাদিত্য চরিত্র','রামরাম বসু'),('হুতোম প্যাঁচার নক্‌শা','কালীপ্রসন্ন সিংহ'),('হুতোম প্যাঁচার নক্সা','কালীপ্রসন্ন সিংহ'),
- ('মতিচূর','রোকেয়া সাখাওয়াত হোসেন'),('পদ্মরাগ','রোকেয়া সাখাওয়াত হোসেন'),('সংবাদপত্রে সেকালের কথা','ব্রজেন্দ্রনাথ বন্দ্যোপাধ্যায়'),('বাংলা সাময়িক-পত্র','ব্রজেন্দ্রনাথ বন্দ্যোপাধ্যায়')]
-KIND={'শশাঙ্ক':'Novel','ধর্ম্মপাল':'Novel','বেণের মেয়ে':'Novel','বিষাদ-সিন্ধু':'Novel','জমীদার দর্পণ':'Play','পলাশির যুদ্ধ':'Poetry','পলাশীর যুদ্ধ':'Poetry','মতিচূর':'Essays','পদ্মরাগ':'Novel','হুতোম প্যাঁচার নক্‌শা':'Stories','হুতোম প্যাঁচার নক্সা':'Stories','জীবনের ঝরাপাতা':'Memoir and travel','আমার জীবন (রাসসুন্দরী':'Memoir and travel','আমার জীবন':'Memoir and travel'}
+ ('মতিচূর','রোকেয়া সাখাওয়াত হোসেন'),('পদ্মরাগ','রোকেয়া সাখাওয়াত হোসেন'),('সংবাদপত্রে সেকালের কথা','ব্রজেন্দ্রনাথ বন্দ্যোপাধ্যায়'),('বাংলা সাময়িক-পত্র','ব্রজেন্দ্রনাথ বন্দ্যোপাধ্যায়'),
+ ('তিতাস একটি নদীর নাম','অদ্বৈত মল্লবর্মণ'),('অসাধু সিদ্ধার্থ','জগদীশ গুপ্ত'),('লঘু-গুরু','জগদীশ গুপ্ত'),('জাগরী','সতীনাথ ভাদুড়ী'),('ঢোঁড়াই চরিত মানস','সতীনাথ ভাদুড়ী'),('ইঁদুর','সোমেন চন্দ')]
+KIND={'তিতাস একটি নদীর নাম':'Novel','অসাধু সিদ্ধার্থ':'Novel','লঘু-গুরু':'Novel','জাগরী':'Novel','ঢোঁড়াই চরিত মানস':'Novel','ইঁদুর':'Stories','শশাঙ্ক':'Novel','ধর্ম্মপাল':'Novel','বেণের মেয়ে':'Novel','বিষাদ-সিন্ধু':'Novel','জমীদার দর্পণ':'Play','পলাশির যুদ্ধ':'Poetry','পলাশীর যুদ্ধ':'Poetry','মতিচূর':'Essays','পদ্মরাগ':'Novel','হুতোম প্যাঁচার নক্‌শা':'Stories','হুতোম প্যাঁচার নক্সা':'Stories','জীবনের ঝরাপাতা':'Memoir and travel','আমার জীবন (রাসসুন্দরী':'Memoir and travel','আমার জীবন':'Memoir and travel'}
 SKIP=re.compile(r'(নাম সূচী|নির্ঘণ্ট|বর্ণানুক্রমিক|শুদ্ধিপত্র)')
 def roots(prefix):
     r=S.api(action='query',list='allpages',apprefix=prefix,apnamespace=0,aplimit='max',apfilterredir='nonredirects')
@@ -33,7 +34,6 @@ def fetch(title):
             time.sleep(4);ls=S.text(s)
         if not ls:print('   no text:',s,flush=True);return None
         if len(''.join(ls))>60:parts.append([S.leaf(s),ls])
-        time.sleep(.15)
     return parts
 size=lambda parts:sum(len(''.join(p[1])) for p in parts)
 def booklist():
@@ -69,6 +69,12 @@ def main():
             br=re.search(r'\(([^)]*)\)',r)
             if br and re.search(r'[^\d০-৯,\s]',br[1]) and author.split()[-1] not in N(br[1]) and not re.search('খণ্ড|ভাগ|সংস্করণ',br[1]):print('   other author:',r);continue
             parts=fetch(r)
+            if parts and size(parts)<4000 and not S.subpages(r):
+                # a signpost page that only lists the editions: take the first edition by this author
+                l=[x['title'] for g in S.api(action='query',prop='links',titles=r,pllimit='max',plnamespace=0).get('query',{}).get('pages',[]) for x in g.get('links',[])]
+                l=[x for x in l if N(x).startswith(N(prefix)) and x!=r and KEY(x) not in have and '/' not in x];print('   signpost:',r,'→',l,flush=True)
+                l=[x for x in l if author.split()[-1] in N(x)] or l
+                if l:r=l[0];parts=fetch(r)
             if not parts or size(parts)<4000:print('   too little:',r,parts and size(parts),flush=True);continue
             # the header names the author; do not shelve a namesake's book under the wrong person
             top=N(' '.join(x for p in parts[:3] for x in p[1][:8]))
