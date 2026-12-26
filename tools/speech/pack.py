@@ -19,14 +19,6 @@ for v in VS:
             l.append(base64.b64encode(open(p,'rb').read()).decode() if ok else prev)
             if not ok and not prev:miss.append(f'{v}-{i}')
         open(f'{D}/{v}-{c//60}.js','w').write(f"window.CLIPS['{v}-{c//60}']="+json.dumps(l,separators=(',',':'))+';\n')
-have=[]
-for v in ('l','w','m'):
-    n=0
-    for c in range((len(L)+59)//60):
-        n+=sum(1 for x in old(v,c) if x)
-    if n>=len(L)*0.9:have.append(v)
-open(f'{D}/have.js','w').write('window.HAVEV='+json.dumps(have or ['l'],separators=(',',':'))+';\n')
-print('voices ready:',have)
 b=sorted(((s[0],k,L[int(k[2:])],s[2]) for k,s in S.items()),reverse=True)
 json.dump([x for x in b if x[0]>.1],open('tools/speech/unclear.json','w'),ensure_ascii=False,indent=0)
 print(len(S),'clips, average error',round(sum(s[0] for s in S.values())/max(1,len(S)),4),'exact',sum(s[0]<=.02 for s in S.values()),'missing',len(miss));print(*b[:60],sep='\n')
