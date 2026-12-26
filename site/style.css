@@ -376,3 +376,19 @@ figcaption{color:var(--soft);margin:8px 0 2px;max-width:34rem}
 .tongue b{font-family:var(--serif);font-size:1.1rem;display:block;margin-bottom:3px}
 .tongue p{margin:0;line-height:1.8}
 @media(max-width:620px){.tongue article{grid-template-columns:1fr}.tongue .tyr{font-weight:600}}
+
+/* the plain pages a search engine reads */
+body.plain .wrap{max-width:42rem;margin:0 auto;padding:24px 18px 60px}
+body.plain h1{font-family:var(--serif);line-height:1.2}
+body.plain .lede{color:var(--soft);font-size:1.05rem;margin:0 0 26px}
+body.plain h2{font-family:var(--serif);margin:30px 0 8px}
+body.plain h3{margin:24px 0 6px;font-size:1rem;color:var(--soft);font-weight:600}
+body.plain table{border-collapse:collapse;width:100%}
+body.plain td{padding:7px 10px 7px 0;border-bottom:1px dotted var(--line);vertical-align:baseline}
+body.plain td:first-child{font-family:var(--serif);font-size:1.25rem;width:3rem}
+.plainlist{list-style:none;padding:0;margin:0}
+.plainlist li{padding:7px 0;border-bottom:1px dotted var(--line);line-height:1.6}
+.plainlist b{font-weight:600;margin-right:10px}
+body.plain article{padding:14px 0;border-bottom:1px dotted var(--line)}
+body.plain article h2{margin:0 0 6px;font-size:1.15rem}
+body.plain footer{border-top:1px solid var(--line);padding:18px;text-align:center}

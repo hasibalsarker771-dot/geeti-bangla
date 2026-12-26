@@ -11,6 +11,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: No two scripts may claim the same name
         run: node tools/clash.mjs
+      - name: Pages a search engine can read
+        run: node tools/pages.mjs
       - name: Fill in addresses
         env: {API: '${{ vars.GEETI_API }}', CONTACT: '${{ vars.GEETI_CONTACT }}'}
         run: node tools/config.mjs

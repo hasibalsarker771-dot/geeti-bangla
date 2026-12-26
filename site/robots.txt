@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hasibalsarker771-dot.github.io/geeti-bangla/sitemap.xml

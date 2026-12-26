@@ -1,0 +1,63 @@
+// Makes a few plain pages that a search engine can actually read, out of the site's own data.
+// The app itself lives behind # addresses, which search engines ignore.
+import fs from 'node:fs';
+const S='site/',BASE='https://hasibalsarker771-dot.github.io/geeti-bangla/';
+const w={};global.window=w;
+const load=f=>{try{eval(fs.readFileSync(S+f,'utf8'))}catch(e){}};
+['config.js','data.js','books.js','writers-data.js'].forEach(load);
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const page=(file,title,desc,hash,body)=>{
+  const html=`<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(title)} — গীতি</title>
+<meta name="description" content="${esc(desc)}">
+<link rel="canonical" href="${BASE}${file}">
+<meta property="og:title" content="${esc(title)} — গীতি"><meta property="og:description" content="${esc(desc)}">
+<meta property="og:url" content="${BASE}${file}"><meta property="og:image" content="${BASE}icon-512.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="plain">
+<header><div class="bar"><a class="mark" href="./">গীতি</a></div></header>
+<main id="world"><div class="wrap">
+<h1>${esc(title)}</h1>
+<p class="lede">${esc(desc)}</p>
+${body}
+<p class="wgo"><a href="./#${hash}">গীতিতে খুলুন — শুনে শুনে শিখুন</a></p>
+</div></main>
+<footer><p class="fine">গীতি — বিনামূল্যে বাংলা শেখা। <a href="./">পুরো সাইট</a> · <a href="privacy.html">গোপনীয়তা</a></p></footer>
+</body></html>`;
+  fs.writeFileSync(S+file,html);return file};
+const out=[];
+// 1. the letters
+const D=w.D||{};
+if(D.vowels&&D.consonants){
+  const row=r=>`<tr><td lang="bn">${esc(r[0])}</td><td>${esc(r[1]||'')}</td><td>${esc(r[2]||'')}</td></tr>`;
+  out.push(page('alphabet.html','বাংলা বর্ণমালা','বাংলা বর্ণমালার সব স্বরবর্ণ ও ব্যঞ্জনবর্ণ, উচ্চারণসহ — ১১টি স্বরবর্ণ আর ৩৯টি ব্যঞ্জনবর্ণ।','learn-vowels',
+   `<h2>স্বরবর্ণ</h2><table><tbody>${D.vowels.map(row).join('')}</tbody></table>
+    <h2>ব্যঞ্জনবর্ণ</h2><table><tbody>${D.consonants.map(row).join('')}</tbody></table>`))}
+// 2. the dialects, with the same sentence said every way
+if(D.dialect&&D.dialectNames){
+  const N=D.dialectNames,rows=D.dialect.slice(0,14);
+  const tbl='<h2>অঞ্চলগুলো</h2><ul class="plainlist">'+N.map(n=>`<li><b>${esc(n[1])}</b> — ${esc(n[2]||'')}</li>`).join('')+'</ul>'+
+   rows.map(r=>`<h3>${esc(r.en)}</h3><ul class="plainlist">`+
+    N.filter(n=>r.t[n[0]]).map(n=>`<li><b>${esc(n[1])}</b> <span lang="bn">${esc(r.t[n[0]])}</span></li>`).join('')+'</ul>').join('');
+  out.push(page('dialects.html','বাংলার আঞ্চলিক ভাষা',`${N.length}টি অঞ্চলের কথ্য বাংলা পাশাপাশি — চট্টগ্রাম, সিলেট, রংপুর, বরিশাল, নোয়াখালী, ময়মনসিংহ, বগুড়া আর অন্যগুলো।`,'dialects',tbl))}
+// 3. the books
+if(w.BOOKLIST){
+  const B=w.BOOKLIST;
+  out.push(page('books.html','বাংলা ক্লাসিক বই, পুরোটা পড়ুন',`${B.length}টি স্বত্বমুক্ত বাংলা বই — শরৎচন্দ্র, বিভূতিভূষণ, মানিক, রবীন্দ্রনাথ, সুকুমার রায় আর অন্যরা।`,'library-books',
+   `<ul class="plainlist">${B.map(b=>`<li><b lang="bn">${esc(b[1])}</b> — ${esc(b[2])}</li>`).join('')}</ul>`))}
+// 4. the writers
+if(w.WRITERS){
+  const W=w.WRITERS;
+  out.push(page('writers.html','বাংলা সাহিত্যের লেখকেরা',`${W.length} জন লেখকের জীবন ও কাজ — মানিক, শরৎচন্দ্র, আহমদ ছফা, আখতারুজ্জামান ইলিয়াস, আবুল মনসুর আহমদ আর অন্যরা।`,'library-writers',
+   W.map(x=>`<article><h2 lang="bn">${esc(x[1])} <small>(${x[3]}–${x[4]||''})</small></h2><p>${esc(x[7])}</p><p class="fine">${x[9].map(y=>esc(y[0])+' ('+y[1]+')').join(' · ')}</p></article>`).join('')))}
+fs.writeFileSync(S+'sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${[''].concat(out,['privacy.html']).map(u=>`  <url><loc>${BASE}${u}</loc></url>`).join('\n')}
+</urlset>
+`);
+console.log('made',out.join(', '),'and sitemap.xml');
