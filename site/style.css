@@ -286,7 +286,7 @@ body.kid .fine{font-size:.95rem}
 .wrow .wyr{font-variant-numeric:tabular-nums;color:var(--soft);font-size:.9rem}
 .wrow small{color:var(--soft)}
 @media(max-width:620px){.wrow{grid-template-columns:1fr auto;row-gap:2px}.wrow small{grid-column:1/-1}}
-.whead{margin:14px 0 6px;padding-bottom:12px;border-bottom:2.5px solid var(--ink)}
+.whead{position:static;margin:14px 0 6px;padding:14px 0 12px;border-bottom:2.5px solid var(--ink)}
 .whead h1{margin:0 0 4px;font-family:var(--serif);line-height:1.15}
 .wmeta{margin:0;color:var(--soft);font-variant-numeric:tabular-nums}
 .wlife{max-width:34rem}
@@ -460,4 +460,3 @@ details.era summary{font-weight:600}
 .chap b{display:block;font:400 1.15rem/1.5 var(--serif)}
 .chap small{color:var(--soft)}
 .chapgo{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;max-width:40rem;margin:26px 0}
-.reading main>h1{padding-top:16px}
