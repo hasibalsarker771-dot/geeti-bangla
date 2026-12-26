@@ -57,6 +57,10 @@ if(w.BOOKLIST){
  const [SRC,ERA]=new Function(cut('const W_BP','// [year in Bangla')+cut('const GBOOK','const srcLinks')+'return [GSRC,GBOOK]')();
  out.push(page('book-history.html','বাংলা বইয়ের ইতিহাস','শিলালিপি থেকে ফোনের পর্দা: বাংলা লিপি, পুঁথি, ছাপাখানা, সংবাদপত্র ও গ্রন্থাগারের ইতিহাস, সূত্রসহ।','library-story',
   ERA.map(([n,l])=>`<h2>${esc(n[0])}</h2>`+l.map(x=>`<h3>${esc(x[0])}: ${esc(x[2])}</h3><p>${esc(x[4])}</p><p class="fine">সূত্র: ${x[6].split(' ').map(k=>/^k\d+$/.test(SRC[k][2])?esc(SRC[k][0]):`<a href="${esc(SRC[k][2])}">${esc(SRC[k][0])}</a>`).join(' · ')}</p>`).join('')).join('')))}
+// 3c. why গীতি exists, in both languages, from the page inside the app
+{const a=fs.readFileSync(S+'about.js','utf8'),[H,A,E]=new Function(a.slice(0,a.indexOf('// end of the words'))+'return [ABOUT_HEAD,ABOUT,ABOUT_END]')();
+ const words=i=>A.map(x=>`<h2>${esc(x[i])}</h2>`+x[2+i].map(p=>`<p>${esc(p)}</p>`).join('')).join('\n')+`<p class="last">${esc(E[i])}</p>`;
+ out.push(page('about.html',H[0],H[2],'about',`<p><a href="#en">In English</a></p><div class="about">${words(0)}</div><hr><section id="en" lang="en" class="about"><h1>${esc(H[1])}</h1><p>${esc(H[3])}</p>${words(1)}</section>`))}
 // 4. the writers
 if(w.WRITERS){
   const W=w.WRITERS;

@@ -477,3 +477,11 @@ button.more{background:none;border:0;padding:0;font:inherit;color:var(--green);t
 .chap b{display:block;font:400 1.15rem/1.5 var(--serif)}
 .chap small{color:var(--soft)}
 .chapgo{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;max-width:40rem;margin:26px 0}
+/* about */
+.about{max-width:40rem;margin:0 auto}
+.about h2{font-size:1.8rem;margin:3.2rem 0 .8rem}
+.about section:first-child h2{margin-top:1rem}
+.about p{color:var(--ink);font:400 1.2rem/1.95 var(--serif);max-width:none;margin:0 0 1.1em}
+.about .go{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 0}
+.about .last{font-size:clamp(1.6rem,1.2rem + 2vw,2.3rem);line-height:1.6;color:var(--alta);margin:3.4rem 0 1.6rem;text-wrap:balance}
+.about .fine{font:400 .95rem/1.6 var(--sans);color:var(--soft)}
