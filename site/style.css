@@ -426,3 +426,13 @@ body.plain footer{border-top:1px solid var(--line);padding:18px;text-align:cente
 .erapic{margin:.7rem auto 1rem;border-radius:.7rem;overflow:hidden;line-height:0;max-width:34rem}
 .erapic svg{width:100%;height:auto;display:block}
 details.era summary{font-weight:600}
+/* learning a layout */
+.tapme{border:2px solid var(--line);border-radius:.6rem;padding:1.1rem 1rem;margin:.6rem 0;min-height:4.4rem;cursor:text;outline-offset:3px}
+.tapme:focus{border-color:var(--red,#d3152f)}
+.drill{font-size:1.45rem;line-height:1.9;word-break:break-word}
+.drill .done{opacity:.35}
+.drill .now{background:var(--red,#d3152f);color:#fff;border-radius:.2rem;padding:0 .12em}
+.drill.bad .now{background:#8a1020}
+.chart .ck.lit{outline:2px solid var(--red,#d3152f);outline-offset:1px}
+.chart .ck.lit b{color:var(--red,#d3152f)}
+.chart .ck.shift u{background:var(--red,#d3152f);color:#fff;border-radius:.2rem}

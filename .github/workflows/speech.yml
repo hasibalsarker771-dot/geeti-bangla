@@ -5,7 +5,7 @@ permissions: {contents: write}
 concurrency: {group: speech, cancel-in-progress: true}
 jobs:
   speak:
-    strategy: {fail-fast: false, matrix: {s: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17]}}
+    strategy: {fail-fast: false, max-parallel: 6, matrix: {s: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17]}}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:

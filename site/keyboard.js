@@ -118,3 +118,59 @@ function kbWhy(){title(T('লেআউট কীভাবে সাজানো 
   main.append(h('p',{class:'wgo'},h('a',{href:'#keyboard-write'},T('লিখতে ফিরুন','Back to writing'))));
 }
 TABS.keyboard=['গীতি AI',[sub('write','গীতি AI',kbPage),sub('why',T('লেআউট কেন এমন','Why this layout'),kbWhy)]];
+
+// ---------- learning a layout: short drills, with the next key lit up ----------
+const DRILL=[
+ ['হোম রো','The home row','asdfghjkl;'],
+ ['উপরের সারি','The top row','qwertyuiop'],
+ ['নিচের সারি','The bottom row','zxcvbnm,./'],
+ ['শিফট','With Shift','QWERTYASDFGHJKL'],
+];
+function keyOf(L,ch){for(const k in L.map){const e=L.map[k];for(let i=0;i<3;i++)if(e[i]===ch)return{k,lv:i}}return null}
+function drillText(L,n){
+  // the letters this lesson covers, strung into runs that are pleasant to type
+  const set=[...DRILL[n][2]].map(c=>{const low=c.toLowerCase(),lv=c===low?0:1;const e=L.map[low];return e&&e[lv]?e[lv]:''}).filter(Boolean);
+  if(!set.length)return'';
+  const out=[];for(let i=0;i<14;i++){let w='';const len=2+Math.floor(Math.random()*3);
+    for(let j=0;j<len;j++)w+=set[Math.floor(Math.random()*set.length)];out.push(w)}
+  return out.join(' ')}
+function realText(){const W=window.KBM&&window.KBM.w?window.KBM.w.split(' '):[];
+  if(!W.length)return 'বাংলা আমার মায়ের ভাষা আমি বাংলায় কথা বলি';
+  const out=[];for(let i=0;i<12;i++)out.push(W[Math.floor(Math.random()*Math.min(1200,W.length))]);return out.join(' ')}
+function kbLearn(){
+  const L=fixed();
+  title(T('লেআউট শিখুন','Learn the layout'),T('ছোট ছোট পাঠ। পরের অক্ষরটি নিচের ছবিতে জ্বলে উঠবে।','Short lessons. The next key lights up on the chart below.'));
+  if(!L){main.append(h('p',{},T('আগে একটি লেআউট বেছে নিন — গীতি সহজ, গীতি দ্রুত, জাতীয় বা প্রভাত।','Pick a layout first — গীতি সহজ, গীতি দ্রুত, জাতীয় or প্রভাত.')),h('p',{class:'wgo'},h('a',{href:'#keyboard-write'},T('লেখার পাতায় যান','Go to the writing page'))));return}
+  main.append(h('p',{class:'lede'},L.bn+' — '+T(L.note[0],L.note[1])));
+  const lessons=[...DRILL.map((d,i)=>[T(d[0],d[1]),()=>drillText(L,i)]),[T('আসল শব্দ','Real words'),realText]];
+  let li=0,target='',pos=0,hits=0,miss=0,t0=0;
+  const line=h('div',{class:'drill bn'}),stat=small(''),chart=h('div',{class:'chart'});
+  const build=()=>{chart.replaceChildren();KEYROWS.forEach(r=>chart.append(h('div',{},...r.map(k=>{const e=L.map[k]||['','',''];
+    return h('div',{class:'ck','data-k':k},h('b',{class:'bn'},e[0]?lbl(e[0]):''),h('u',{class:'bn'},e[1]?lbl(e[1]):''),h('i',{},k.toUpperCase()))}))))};
+  const lightUp=()=>{chart.querySelectorAll('.ck').forEach(c=>c.classList.remove('lit','shift'));
+    const ch=target[pos];if(!ch||ch===' ')return;const kk=keyOf(L,ch);if(!kk)return;
+    const el=chart.querySelector(`.ck[data-k="${kk.k==='\\\\'?'\\\\\\\\':kk.k}"]`)||[...chart.querySelectorAll('.ck')].find(c=>c.dataset.k===kk.k);
+    if(el){el.classList.add('lit');if(kk.lv)el.classList.add('shift')}};
+  const paint=()=>{line.replaceChildren(h('span',{class:'done'},target.slice(0,pos)),h('span',{class:'now'},target[pos]===' '?'␣':(target[pos]||'')),h('span',{},target.slice(pos+1)));lightUp()};
+  const start=()=>{target=lessons[li][1]();pos=0;hits=0;miss=0;t0=0;paint();stat.textContent=T('লিখতে শুরু করুন।','Start typing.')};
+  const finish=()=>{const sec=(Date.now()-t0)/1000,cpm=Math.round(60*hits/Math.max(sec,1)),acc=Math.round(100*hits/Math.max(hits+miss,1));
+    const best=store.get('kbbest',{}),key=L.id+'-'+li;if(!best[key]||best[key][0]<cpm){best[key]=[cpm,acc];store.set('kbbest',best)}
+    stat.textContent=T(`শেষ। মিনিটে ${bn(String(cpm))} অক্ষর, ${bn(String(acc))}% ঠিক।`,`Done. ${cpm} letters a minute, ${acc}% right.`);
+    bump('typed')};
+  const hit=ch=>{if(!t0)t0=Date.now();
+    if(ch===target[pos]){hits++;pos++;if(pos>=target.length){paint();finish();return}paint()}
+    else{miss++;line.classList.add('bad');setTimeout(()=>line.classList.remove('bad'),140)}};
+  const pad=h('input',{class:'write',style:'opacity:.01;position:absolute;left:-9999px','aria-hidden':'true'});
+  const tap=h('div',{class:'tapme',tabindex:'0',role:'application','aria-label':T('এখানে চাপ দিয়ে লিখুন','Click here and type')},line);
+  tap.addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey)return;
+    if(e.key===' '){e.preventDefault();hit(' ');return}
+    if(e.key==='Backspace'){e.preventDefault();if(pos){pos--;paint()}return}
+    const k=CODE[e.code];if(!k)return;const t=fromLayout(L,k,level(e));if(!t)return;e.preventDefault();
+    for(const c of t)hit(c)});
+  const pickL=h('div',{class:'chips'},...lessons.map(([n],i)=>h('button',{class:'chip',type:'button','aria-pressed':String(i===0),onclick:()=>{li=i;[...pickL.children].forEach((x,j)=>x.setAttribute('aria-pressed',String(i===j)));start();tap.focus()}},n)));
+  main.append(pickL,tap,stat,h('div',{},btn(T('আবার','Again'),()=>{start();tap.focus()}),btn(T('নতুন লাইন','New line'),()=>{start();tap.focus()},'alt')),chart,pad);
+  build();start();
+  const best=store.get('kbbest',{});const mine=Object.entries(best).filter(([k])=>k.startsWith(L.id+'-'));
+  if(mine.length){h2(T('আপনার সেরা','Your best'));main.append(h('ul',{class:'plain'},...mine.map(([k,[c,a]])=>h('li',{},lessons[+k.split('-')[1]]?.[0]||k,' — ',h('b',{},bn(String(c))),T(' অক্ষর/মিনিট, ',' letters a minute, '),bn(String(a)),'%'))))}
+  setTimeout(()=>tap.focus(),60)}
+TABS.keyboard[1].splice(1,0,sub('learn',T('লেআউট শিখুন','Learn the layout'),kbLearn));
